@@ -1,1 +1,1 @@
-Welcome to the api wiki! Test.
+Welcome to the api wiki!
