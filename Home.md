@@ -13,10 +13,10 @@ This wiki is a living document that will evolve over time. Eventually you will f
 
 ##Table of Contents
 
-Visit our table of contents
+Visit our full [Table of Contents](Table of contents)
 
 ##Help and support
 
-If you have a question, feedback or feature request you should check out: [[Get in touch]].
+[[Get in touch]] if you have any questions, feeback or if you want to report issues and bugs.
 
 [website]: http://jumpstarter.io
