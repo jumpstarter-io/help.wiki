@@ -8,8 +8,8 @@ This wiki is a living document that will evolve over time. Eventually you will f
 
 | Getting Started            | Frequently Asked Questions              |  Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| Link1 | Link2       | Link3 |
-| Introducing Jumpstarter - A guide on how to get started | Answers to common questions | Insights in our unique cloud infrastructure |
+| [[Getting Started]] | Link2       | Link3 |
+| A complete guide on how to get started | Answers to common questions | Insights in our unique cloud infrastructure |
 
 ##Table of Contents
 
