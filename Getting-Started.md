@@ -10,7 +10,11 @@ The features of Jumpstarter include:
 * Peak protection: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
 ##Creating a project
+
+[[/images/create-project.gif]]
+
 Use one of our starters. If you can't find your favorite in the list, email team@jumpstarter.io with your request.
+
 
 ##Project Templating, Our unique duplicate functionality
 
