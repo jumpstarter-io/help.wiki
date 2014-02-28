@@ -17,6 +17,6 @@ Visit our full [Table of Contents](Table of contents)
 
 ##Help and support
 
-[[Get in touch]] if you have any questions, feeback or if you want to report issues and bugs.
+[[Contact Us]] if you have any questions, feeback or if you want to report issues and bugs.
 
 [website]: http://jumpstarter.io
