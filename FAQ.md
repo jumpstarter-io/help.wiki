@@ -104,18 +104,39 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 
 #### What can I build with Jumpstarter?
 #### Why can I only have a limited amount of projects running at once?
-#### Does Jumpstarter support email mailboxes for my domain names?
+### Does Jumpstarter support email mailboxes for my domain names?
+Nope! We suggest that you hook up your domain name to [Google Apps](http://www.google.com/enterprise/apps/business/) or similar. They handle email really well.
+
 #### Where are the Jumpstarter servers located?
 We have built our own cluster on top of Amazon WS and our datacenter is currently located in Ireland. 
 
 #### What happens when I take a project offline?
+When you take the project offline it will no longer responds to web requests. The source code and database will be kept intact and you may take the project online again at any point.
+
 #### Where do you store my data?
 Your data is stored within the European Union and subject to European data protection laws including the [European Data Protection Directive](https://en.wikipedia.org/wiki/Data_Protection_Directive)
 
 ***
 
-### Project Settings
-#### Troubleshooting: Outgoing Email Settings
+## Project Settings
+### Troubleshooting: Outgoing Email Settings
+
+_"I received an email verifying that the settings are correct, but my project still fails to send any emails."_
+
+Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generate the email header. This variable is not supported out of the box for NginX which will cause your project to not send out any emails at all. The solution is to add the server name variable manually in the NginX configuration. This is how you do it in Jumpstarter:
+
+1. Navigate to the Settings tab for the current project.
+2. Click Show Configuration under NginX Configuration.
+3. Add a new line with "server_name" followed by the domain you are using (YOUR-PROJECT-NAME.onjumpstarter.io or my-custom-domain.com)
+
+    server { 
+       listen 0.0.0.0; 
+       root /var/www; 
+       index index.php index.html index.htm;
+       server_name my-custom-domain.com; #Add this line
+       location / {﻿
+
+4. Click Save and you are good to go.
 
 ***
 ### SSH Keys
