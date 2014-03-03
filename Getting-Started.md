@@ -8,10 +8,10 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 
 The features of Jumpstarter include:
 
-* 1 second setups: Websites and applications can be set up and hosted in a fraction of a second, including frameworks.
-* Cloning: Instant cloning of entire web apps and sites, including files, database and source code.
-* Team collaboration: Instantly invite team members and share projects with others.
-* Peak protection: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
+* **1 second setups**: Websites and applications can be set up and hosted in a fraction of a second, including frameworks.
+* **Cloning**: Instant cloning of entire web apps and sites, including files, database and source code.
+* **Team collaboration**: Instantly invite team members and share projects with others.
+* **Peak protection**: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
 ##Create a project
 
