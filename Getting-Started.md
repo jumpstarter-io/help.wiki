@@ -23,8 +23,8 @@ It is really easy to create a new project, simply:
 
 1. Press the `New Project` button
 2. Select the Starter that best suits your project needs
-3. Give your project a name, or use the *Random Name* function
-4. Press the *Create project* button
+3. Give your project a name, or use the `Random Name` function
+4. Press the `Create project` button
 5. You now have a new project
 
 Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog.jumpstarter.io/vote-for-starters
@@ -35,12 +35,12 @@ Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
-You can easily duplicate your project, simply:
+You can easily duplicate your project in Jumpstarter. This is great for templating since it will make a exact copy of your project including files, database and configurations. To duplicate a project simply:
 
 1. Select the project you wish to duplicate
-2. Press the *Duplicate* button
-3. Give your project a name, or use the *Randomize* function
-4. Press the *Duplicate* button in the popup
+2. Press the `Duplicate` button
+3. Give your project a name, or use the `Randomize` function
+4. Press the `Duplicate` button in the popup
 5. Your project has been duplicated
 
 ##Archive a project
@@ -48,6 +48,8 @@ You can easily duplicate your project, simply:
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
+
+When you archive a project it is not running anymore and can't be accessed via it's url. No http requests will come through. The project files, the database and configurations will remain untouched and the project can be activated again at any time. You can still use the Duplicate feature, so we recommend that you archive a project if you only are using it as a template.
 
 It is really easy to take a project offline, simply:
 
