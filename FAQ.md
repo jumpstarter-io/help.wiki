@@ -116,7 +116,7 @@ Oh, the sky is not even the limit here. But to give you an idea people are using
 We will be adding more continuously. If you can't find your favorite Starter on Jumpstarter you can cast your vote here [http://blog.jumpstarter.io/vote-for-starters](http://blog.jumpstarter.io/vote-for-starters)
 
 ### Does Jumpstarter support email mailboxes for my domain names?
-We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our [Email Settings Wizard](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-configuring-email-settings).
+We are not experts on sending emails, fortunately there are people like [Mandrill](http://mandrill.com) and [Sendgrid](http://sendgrid.com) who are. Sign up and use our [Email Settings Wizard](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-configuring-email-settings).
 
 ### Where are the Jumpstarter servers located?
 We have built our own cluster on top of Amazon WS and our datacenter is currently located in Ireland. 
