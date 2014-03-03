@@ -113,7 +113,7 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 
 **A)** If you don't have a local git repo for your project:
 
-1. Create a folder
+1. Create a local folder on your machine
 2. Open a terminal and navigate to your project
 3. Type `git init`
 4. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
@@ -172,8 +172,8 @@ If you can't find the files proceed to Step 2, otherwise skip to Step 3.
 
 1. While still connected via SSH to your Jumpstarter project type: `pbcopy < ~/.ssh/id_rsa.pub` (this will copy your key to your clipboard)
 2. **On GitHub:** Navigate to your project settings
-3. **On GitHub: Click on `Deploy keys` -> `Add deploy key`
-4. **On GitHub: Add a title and paste the key in the text area below and click `Add Key`
+3. **On GitHub**: Click on `Deploy keys` -> `Add deploy key`
+4. **On GitHub**: Add a title and paste the key in the text area below and click `Add Key`
 
 **Step 4. Clone your private repository on your Jumpstarter project server**
 
@@ -182,6 +182,29 @@ If you can't find the files proceed to Step 2, otherwise skip to Step 3.
 2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
 
 ##Access your project via SSH
+
+**Mac OS X**
+
+1. **In Jumpstarter**: Navigate to your project
+2. **In Jumpstarter**: Click on the `Files` tab.
+3. **In Jumpstarter**: Click the `Connect via Terminal` button OR click the `Copy SSH Command` and open a terminal, paste from clip board and hit return.
+
+You can also just use the following command in a Terminal by manually entering your ssh username: `ssh SSH-USERNAME@ssh.jumpstarter.io`
+
+**Linux and Unix**
+
+1. **In Jumpstarter**: Navigate to your project
+2. **In Jumpstarter**: Click on the `Files` tab.
+3. **In Jumpstarter**: Click the `Copy SSH Command` and open a terminal, paste from clip board and hit return.
+
+You can also just use the following command in a Terminal by manually entering your ssh username: `ssh SSH-USERNAME@ssh.jumpstarter.io`
+
+**For Windows users**
+
+1. Download and install [PuTTy](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
+2. **In Jumpstarter**: Navigate to your project
+3. **In Jumpstarter**: Click on the `Files` tab.
+4. Enter the SSH details in PuTTY and connect.
 
 ##Add a SSH key to your Jumpstarter account
 
