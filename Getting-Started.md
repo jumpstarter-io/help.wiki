@@ -13,6 +13,11 @@ The features of Jumpstarter include:
 
 [[/images/create-project.gif]]
 
+1. Press the *New Project* button
+2. Select a Starter that suits your needs
+3. Give your project a name
+4. Press the *Create project* button
+
 Use one of our starters. If you can't find your favorite in the list, email team@jumpstarter.io with your request.
 
 
