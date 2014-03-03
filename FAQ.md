@@ -87,10 +87,10 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 
 ### How do I access my project's source code?
 
-There are more than one way to do this. We suggest you take a look in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-editupload-files-to-a-project). If you still need a hand, don't hesitate to contact support@jumpstarter.io
+There are more than one way to access your project's source code. We suggest you take a look in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-editupload-files-to-a-project). If you still need a hand, don't hesitate to contact support@jumpstarter.io
 
 ### How do I access my MySQL database?
-Check out our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-connect-to-a-project-database) to find out how. If you still need some help contact support@jumpstarter.io
+Check out our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-connect-to-a-project-database) to find out how to access your MySQL database. If you still need some help contact support@jumpstarter.io
 
 ### Can I update the source code without downtime?
 Yes. Jumpstarter is engineered to allow you to update the source code on the fly. We won't create downtime as we recompile your project's source code.
