@@ -33,7 +33,7 @@ You can easily duplicate your project, simply:
 4. Press the *Duplicate* button in the popup
 5. Your project has been duplicated
 
-##Archive a Project
+##Archive a project
 It is really easy to take a project offline, simply:
 
 1. Select the project you wish to take offline
@@ -42,7 +42,7 @@ It is really easy to take a project offline, simply:
 4. Press the Take Project Offline button
 5. Your project is no longer offline, but can easily go live later
 
-##Editing/Uploading files and content
+##Upload files to your project
 There are several ways to start building your project. We support the following ways:
 
 * Framework WYSIWYG
