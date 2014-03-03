@@ -13,21 +13,32 @@ The features of Jumpstarter include:
 
 [[/images/create-project.gif]]
 
+It is really easy to create a new project, simply:
 1. Press the *New Project* button
 2. Select the Starter that best suits your project needs
 3. Give your project a name, or use the *Random Name* function
 4. Press the *Create project* button
+5. You now have a new project
 
-If you can't find your favorite starter on Jumpstarter, simply e-mail your request to team@jumpstarter.io
+Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog.jumpstarter.io/vote-for-starters
 
 ##Duplicate a project
 
+You can easily duplicate your project, simply:
 1. Select the project you wish to duplicate
 2. Press the *Duplicate* button
 3. Give your project a name, or use the *Randomize* function
 4. Press the *Duplicate* button in the popup
+5. Your project has been duplicated
 
 ##Archive a Project
+It is really easy to take a project offline, simply:
+
+1. Select the project you wish to take offline
+2. Press the green switch with the Jumpstarter icon
+3. Enter OFFLINE in the popup
+4. Press the Take Project Offline button
+5. Your project is no longer offline, but can easily go live later
 
 ##Editing/Uploading files and content
 There are several ways to start building your project. We support the following ways:
