@@ -20,8 +20,8 @@ We run our cloud infrastructure on top of Amazon AWS and our data center is loca
 
 This image shows a simplified version of our architecture
 
-* **Load balancers** - Distributes load evenly over our routing layers 
-* **Routing** - Our routing proxy keeps track on what hosting server the project is currently running and routes the traffic inside our cluster.
+* **Load balancers** - Distributes load evenly between routing servers
+* **Routing** - Our routing proxy keeps track on which hosting server the project is currently running and routes the traffic accordingly.
 * **Hosting servers** - Computing unit where the project is running and serves the visitor.
 * **File System** - The project's files is stored on a securely distributed and highly available file system. No matter on which hosting server the project is running it can always access it's own files from anywhere in the cluster.
 
@@ -33,9 +33,9 @@ This image shows a simplified version of our architecture
 * CEPH. Redundant over 3 availability zones.
 
 #Security, monitoring and maintenance
-We always automatically update the technology stack and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
+We automatically update the technology stack and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
 
-Monitoring - pro active.
+Our internal logging system keeps track of the status of the cluster and all the projects in real time. It makes sure that the cluster is well balanced and that every project gets the resources it needs. If not, directed allocation occurs automatically and the project is moved to a larger server with enough available capacity. This happens without downtime and require no configuration from the user. When more servers is needed in the cluster (in any layer), our cloud software sets up more. Our logging systems allow us to stay proactive and we will get notified if something unusual happens, 24 hours a day and seven days a week.
 
 ##Technology Stacks
 We currently support PHP and MySQL but we will add more as soon as possible.
