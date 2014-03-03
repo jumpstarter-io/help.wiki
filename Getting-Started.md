@@ -58,6 +58,10 @@ There are several ways to edit your project. We support the following ways:
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
+###Git
+
+We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
+
 ##Databases - Connect via client
 Use Sequel Pro (Mac), MySQL Workbench (Win), HeidiSQL (win). Connect via SSH.
 
