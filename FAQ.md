@@ -99,7 +99,7 @@ Yes. Jumpstarter is engineered to allow you to update the source code on the fly
 Yes, you can. Jumpstarter fully supports persistent storage that you can use to write data to your project server. This is useful e.g. for file upload features such as the one built into WordPress. There is no configuration needed, it works out of the box.
 
 ### How do I use Git with Jumpstarter?
-We've put together a guide for you on [how to use Git with Jumpstarter](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-git---pushing-and-deploying-to-jumpstarter-via-terminal) Check it out and let us know if you still need some help at support@jumpstarter.io
+We've put together a guide for you on [how to use Git with Jumpstarter](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-git---pushing-and-deploying-to-jumpstarter-via-terminal). Check it out and let us know if you still need some help at support@jumpstarter.io
 
 ### Can I use Composer (and Drush) on Jumpstarter?
 
@@ -111,6 +111,9 @@ We've put together a guide for you on [how to use Git with Jumpstarter](https://
 Jumpstarter is a next-generation hosting platform which makes it super fast and really easy to create and launch websites. It’s based on an entirely reinvented file system technology, making the platform extremely fast, highly scalable and easy to use.
 
 ### What can I build with Jumpstarter?
+Oh, the sky is the limit here. But to give you an idea people are using Jumpstarter to build Web apps, mobile backends, corporate websites, blogs, portfolio sites,Facebook apps, e-commerce sites etc. on a number of different frameworks. 
+
+We will be adding more continuously. If you can't find your favorite Starter on Jumpstarter you can cast your vote here [http://blog.jumpstarter.io/vote-for-starters](http://blog.jumpstarter.io/vote-for-starters)
 
 ### Does Jumpstarter support email mailboxes for my domain names?
 Nope! We suggest that you hook up your domain name to [Google Apps](http://www.google.com/enterprise/apps/business/) or similar. They handle email really well.
