@@ -7,7 +7,7 @@ In this example we will use mydomain.com as an example.
 
 * Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
-    CNAME onjumpstarter.io
+`CNAME onjumpstarter.io`
 
 * Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
