@@ -42,3 +42,6 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 #### Where are the Jumpstarter servers located?
 ### What happens when I take a project offline?
 #### Where do you store my data?
+
+### Project Settings
+#### Troubleshooting: Outgoing Email Settings
