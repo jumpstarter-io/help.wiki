@@ -33,6 +33,8 @@ It is really easy to create a new project, simply:
 
 Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog.jumpstarter.io/vote-for-starters
 
+[Back to top](#top)
+
 <a name="duplicate"/>
 ##Duplicate a project
 
