@@ -40,7 +40,7 @@ It is really easy to take a project offline, simply:
 2. Press the green switch with the Jumpstarter icon
 3. Enter *OFFLINE* in the popup
 4. Press the *Take Project Offline* button
-5. Your project is no longer offline, but can easily go live later
+5. Your project is no longer offline, but can easily activate it again later
 
 ##Edit/Upload project files
 There are several ways to edit your project. We support the following ways:
