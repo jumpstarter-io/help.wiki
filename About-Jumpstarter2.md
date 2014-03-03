@@ -10,6 +10,7 @@ Benefits:
 * Distributed filesystem that is durable and highly available
 * Instant failover
 * Vertical Autoscaling
+* Instantly push updates to all projects
 
 We run our cloud infrastructure on top of Amazon AWS and our data center is located in Ireland.
 
@@ -32,8 +33,11 @@ This image shows a simplified version of our architecture
 * Push updates
 * CEPH. Redundant over 3 availability zones.
 
-#Security, monitoring and maintenance
-We automatically update the technology stack and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
+#Security, maintenance and monitoring
+
+Every project is assigned their own secure and isolated virtual server inside the Jumpstarter cluster. A project can't affect or access other projects within the infrastructure, simply because we don't store any information about the cluster on the hosting servers. This design is implemented to ensure reliability and to prevent back doors.
+
+We automatically update the technology stacks and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
 
 Our internal logging system keeps track of the status of the cluster and all the projects in real time. It makes sure that the cluster is well balanced and that every project gets the resources it needs. If not, directed allocation occurs automatically and the project is moved to a larger server with enough available capacity. This happens without downtime and require no configuration from the user. When more servers is needed in the cluster (in any layer), our cloud software sets up more. Our logging systems allow us to stay proactive and we will get notified if something unusual happens, 24 hours a day and seven days a week.
 
