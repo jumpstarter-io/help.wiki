@@ -157,6 +157,19 @@ Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generat
 6. Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Public Key
 7. Log into one of your Jumpstarter projects without entering a password to validate that it works!
 
+**Windows**
+1. Download PuTTygen
+2. (Parameters Panel) At the bottom panel you are able to choose what type of key to generate. Select SSH2 RSA
+3. (Actions Panel) Click the **Generate** button
+4. (Key Panel) Move the mouse around in order to generate the key until the progress bar is full
+5. (Key Panel) Enter a passphrase in **Key Passphrase** and confirm it in the field below **Confirm passphrase**
+6. (Actions Panel) Click the **Save private key** button. You have to save it in order for the public key to work
+7. (Key Panel) Right click in the field **Public key for pasting into…** and choose Select All
+8. (Key Panel) Right click again in the same text field and choose **Copy**
+9. Go to SSH Keys and paste the contents of your key, then click **Add Public Key**
+10. Log into one of your Jumpstarter projects without entering a password to validate that it works!
+
+
 ### Does Jumpstarter support DSA or ECDSA keys?
 ### What is an SSH key?
 
