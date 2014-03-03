@@ -1,3 +1,4 @@
+<a name="top"/>
 Welcome to the ultimate guide to get started with Jumpstarter. We constantly strive to keep this documentation up to date and easy to understand. If you have any question, additions or complaints don't hesitate to [[Contact Us]].
 
 <a name="introduction"/>
