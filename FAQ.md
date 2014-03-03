@@ -41,7 +41,7 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
 
 Contact support@jumpstarter.io if you have any trouble or questions.
 
-#### How do I redirect mydomain.com to www.mydomain.com?
+### How do I redirect mydomain.com to www.mydomain.com?
 First of all you need to point your domain to Jumpstarter (we will use mydomain.com in this example). If you haven't done that please follow this guide: "How do I point my existing domain name to Jumpstarter?"
 Make sure you've used the above procedure at your domain name provider for both mydomain.com and www.mydomain.com. Note that it can take up to 12-24 hours for domain name changes to propagate over internet.
 Add mydomain.com and www.mydomain.com under the Domains tab for your project in Jumpstarter. If everything is configured correctly  the status indicator will turn green.
@@ -51,17 +51,18 @@ Now you only need to change the NginX configuration for your project. Navigate t
        listen       80;
        server_name  mydomain.com;
        return       301 http://www.mydomain.com$request_uri;
-}﻿
+   }﻿
 
 ﻿Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
-server { 
-    listen 0.0.0.0; 
-    root /var/www; 
-    index index.php index.html index.htm;
-    server_name www.mydomain.com;
- 
-    location / {
-﻿Hit the Save button and your project will restart. Done!
+
+    server { 
+       listen 0.0.0.0; 
+       root /var/www; 
+       index index.php index.html index.htm;
+       server_name www.mydomain.com;
+       location / {
+
+﻿Hit the _Save_ button and your project will restart. Done!
 
 
 #### My domain is showing a warning sign. What does this mean?
