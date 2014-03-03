@@ -122,10 +122,7 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 1. Open a terminal and navigate to your project
 2. Type `git init`
 3. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
-
-```shell
-    git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
-```
+`git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git`
 
 Everyime you want to push and deploy to Jumpstarter simply
 
