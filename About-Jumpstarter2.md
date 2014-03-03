@@ -39,6 +39,6 @@ Monitoring - pro active.
 We currently support PHP and MySQL but we will add more as soon as possible.
 
 **PHP and MySQL**
-All projects come with the latest release of nginx, php, mariadb. Check out our [php.ini][http://phpini.onjumpstarter.io/] for more in depth information.
+All projects come with the latest release of nginx, php, mariadb. Check out our [php.ini](http://phpini.onjumpstarter.io/) for more in depth information.
 
 [team]:http://jumpstarter.io/team
