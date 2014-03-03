@@ -89,6 +89,7 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 3. Copy the sFTP details one by one and enter it to FileZilla OR press the *Copy SFTP Details* button and paste it in Filezilla.
 4. FileZilla: Click `Quick Connect`
 5. FileZilla: Navigate to _/var/www_
+6. FileZilla: Upload or download files
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
