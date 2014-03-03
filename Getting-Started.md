@@ -58,6 +58,9 @@ Buying a domain. Use IWantMyName.
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
 
 ##Collaboration: Inviting Team Members
+1. Go to the Team section
+2. Add the email address of the person you would like to invite
+3. Click Send Email Invitation
 
 ##NginX
 
