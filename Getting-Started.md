@@ -19,7 +19,7 @@ The features of Jumpstarter include:
 4. Press the *Create project* button
 
 If you can't find your favorite starter on Jumpstarter, simply e-mail your request to team@jumpstarter.io
-[[Missing_starter]]
+[[Add_this_starter]]
 
 ##Duplicate a project
 
