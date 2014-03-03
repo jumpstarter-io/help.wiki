@@ -88,6 +88,8 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 
 ### How do I access my project's source code?
 
+There are more than one way to do this. We suggest you take a look in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-editupload-files-to-a-project). If you still need a hand, contact support@jumpstarter.io
+
 ### How do I access my MySQL database?
 
 ### Can I update the source code without downtime?
