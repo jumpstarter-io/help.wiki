@@ -168,14 +168,14 @@ If you can't find the files proceed to Step 2, otherwise skip to Step 3.
 4. Type `ssh-add id_rsa`
 5. Enter a passphrase (same one twice)
 
-**Step 3. Add your newly generated SSH key as deploy key to your GitHub project***
+**Step 3. Add your newly generated SSH key as deploy key to your GitHub project**
 
 1. While still connected via SSH to your Jumpstarter project type: `pbcopy < ~/.ssh/id_rsa.pub` (this will copy your key to your clipboard)
 2. **On GitHub:** Navigate to your project settings
 3. **On GitHub: Click on `Deploy keys` -> `Add deploy key`
 4. **On GitHub: Add a title and paste the key in the text area below and click `Add Key`
 
-**Step 4. Clone your private repository on your Jumpstarter project server***
+**Step 4. Clone your private repository on your Jumpstarter project server**
 
 1. **On GitHub:** Copy the clone link from GitHub for your repository.
 2. Connect via SSH to your Jumpstarter project and navigate to /var/www: `cd /var/www`
