@@ -42,7 +42,7 @@ It is really easy to take a project offline, simply:
 4. Press the *Take Project Offline* button
 5. Your project is no longer offline, but can easily activate it again later
 
-##Edit/Upload project files
+##Edit/Upload files to a project
 There are several ways to edit your project. We support the following ways:
 
 * Framework WYSIWYG (some frameworks, like [Wordpress](http://wordpress.org) and [Drupal](http://drupal.org), have built in editors)
@@ -62,8 +62,29 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 
 We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
 
-##Databases - Connect via client
-Use Sequel Pro (Mac), MySQL Workbench (Win), HeidiSQL (win). Connect via SSH.
+##Connect to a project database
+All projects include a MySQL database. Follow these steps to connect to your database:
+
+1. Select a project
+2. Visit the *Files* tab
+3. Use a database admin tool of your choice to create an SSH tunnel to Jumpstarter. See two suggestions below.
+
+###Connect via Mac
+
+1. Download and install [Sequel Pro](http://sequelpro.com/)
+2. Click New Connection Window and set the connection method to SSH
+3. Enter the MySQL hostname 127.0.0.1, port 3306 and username root
+4. Enter the SSH host, user and password for your Jumpstarter project
+5. Connect
+ 
+
+###Connect via Windows
+
+1. Download and install [MySQL Workbench](http://www.mysql.com/products/workbench/)
+2. Click New Connection and select the connection method Standard TCP/IP over SSH
+3. Enter the SSH hostname, username and password for your Jumpstarter project
+4. Enter the MySQL hostname 127.0.0.1, port 3306 and username root
+5. Connect
 
 ##Custom Domains
 Add custom domains. Set them up according to these instructions.
