@@ -95,17 +95,49 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 
 ###Git - Pushing and deploying to Jumpstarter
 
-On Jumpstarter:
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
 
-On your local machine:
+**On Jumpstarter:**
+
+1. Navigate to your project
+2. Click the `Git` tab
+3. Initialize a bare repo by clicking the `Git init` button
+
+**On your local machine:**
+
+**A)** If you don't have a Git repo you want to use do the following to set everything up:
+
+1. Create a folder
+2. Open a terminal and navigate to your project
+3. Type `git init`
+4. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
+
+    git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
+
+4. Add files to your folder
+5. Commit your files
+
+**B)** If you already have a Git repo you want to use do the following to set everything up:
+
+1. Open a terminal and navigate to your project
+2. Type `git init`
+3. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
+
+    git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
+
+Everyime you want to push and deploy to Jumpstarter simply
 
 ```shell
-git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
 git push production +master:refs/heads/master
-git push --set-upstream production master
 ```
 
-We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
+For your convenience you can also use the following command to be able to push directly to Jumpstarter for every `git push`
+
+```shell
+git push --set-upstream production master
+```
 
 ###Clone a GitHub project
 
