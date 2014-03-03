@@ -25,7 +25,7 @@ If you can't find your favorite starter on Jumpstarter, simply e-mail your reque
 1. Select the project you wish to duplicate
 2. Press the *Duplicate* button
 3. Give your project a name, or use the *Randomize* function
-4. Press the *Duplicate* button
+4. Press the *Duplicate* button in the popup
 
 ##Archive a Project
 
