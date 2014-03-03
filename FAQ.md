@@ -20,14 +20,11 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
 2. Add mydomain.com and www.mydomain.com under the Domains tab for your project in Jumpstarter. If everything is configured correctly  the status indicator will turn green. 
 
 3. Now you only need to change the NginX configuration for your project. Navigate to the Settings tab in Jumpstarter and click the "Show configuration" under the NginX Configuration section. To redirect www to your real domain you will add the following lines (marked with bold, change mydomain.com to your real domain) at the top of the configuration:
-
     server {
-       listen 0.0.0.0;
-       root /var/www;
-       index index.php index.html index.htm;
-       server_name mydomain.com;
- 
-    location / {
+       listen       80;
+       server_name  www.mydomain.com;
+       return       301 http://mydomain.com$request_uri;
+   }﻿
 
 ﻿4. Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
 
