@@ -1,4 +1,4 @@
-Welcome to the ultimate guide to get started with Jumpstarter. We constantly strive to keep this documentation up to date and easy to understand. If you have anything question, additions or complaints please [[Contact Us]].
+Welcome to the ultimate guide to get started with Jumpstarter. We constantly strive to keep this documentation up to date and easy to understand. If you have any question, additions or complaints don't hesitate to [[Contact Us]].
 
 ##Introduction
 ###What is Jumpstarter?
