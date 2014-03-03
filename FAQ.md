@@ -44,6 +44,8 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 #### Why can I only have a limited amount of projects running at once?
 #### Does Jumpstarter support email mailboxes for my domain names?
 #### Where are the Jumpstarter servers located?
+We have built our own cluster on top of Amazon WS and our datacenter is currently located in Ireland. 
+
 #### What happens when I take a project offline?
 #### Where do you store my data?
 
