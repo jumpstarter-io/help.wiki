@@ -137,9 +137,11 @@ _"I received an email verifying that the settings are correct, but my project st
 
 Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generate the email header. This variable is not supported out of the box for NginX which will cause your project to not send out any emails at all. The solution is to add the server name variable manually in the NginX configuration. This is how you do it in Jumpstarter:
 
-1. Navigate to the Settings tab for the current project.
-2. Click Show Configuration under NginX Configuration.
-3. Add a new line with "server_name" followed by the domain you are using (YOUR-PROJECT-NAME.onjumpstarter.io or my-custom-domain.com)
+Navigate to the Settings tab for the current project.
+
+Click Show Configuration under NginX Configuration.
+
+Add a new line with "server_name" followed by the domain you are using (YOUR-PROJECT-NAME.onjumpstarter.io or my-custom-domain.com)
 
     server { 
        listen 0.0.0.0; 
@@ -148,9 +150,10 @@ Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generat
        server_name my-custom-domain.com; #Add this line
        location / {﻿
 
-4. Click Save and you are good to go.
+Click _Save_ and you are good to go.
 
-***
+
+
 ## SSH Keys
 
 ### How do I generate a public SSH key?
@@ -158,7 +161,7 @@ Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generat
 1. Open the terminal
 2. Type the following command to generate an SSH key 
 
-    ssh-keygen -t rsa
+`ssh-keygen -t rsa`
 
 3. Keep pressing enter until the key is generated
 4. Type the following command to view the newly generated SSH key
