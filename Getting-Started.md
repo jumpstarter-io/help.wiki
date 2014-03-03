@@ -42,11 +42,11 @@ It is really easy to take a project offline, simply:
 4. Press the Take Project Offline button
 5. Your project is no longer offline, but can easily go live later
 
-##Upload files to your project
-There are several ways to start building your project. We support the following ways:
+##Edit/Upload project files
+There are several ways to edit your project. We support the following ways:
 
-* Framework WYSIWYG
-* sFTP
+* Framework WYSIWYG (some frameworks, like Wordpress and Drupal, have built in editors)
+* sFTP (for example [Filezilla](https://filezilla-project.org/))
 * Direct connect your favorite editor
 * Git
 * SVN
