@@ -39,9 +39,7 @@ Further down in your configuration you should also state your primary domain nam
        server_name mydomain.com;
        location / {
 
-﻿Hit the _Save_ button and your project will restart. Done!
-
-Contact support@jumpstarter.io if you have any trouble or questions.
+﻿Hit the _Save_ button and your project will restart. Done! Contact support@jumpstarter.io if you have any trouble or questions.
 
 ### How do I redirect mydomain.com to www.mydomain.com?
 First of all you need to point your domain to Jumpstarter (we will use mydomain.com in this example). If you haven't done that please follow this guide: "How do I point my existing domain name to Jumpstarter?"
@@ -67,12 +65,12 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
        server_name www.mydomain.com;
        location / {
 
-﻿Hit the _Save_ button and your project will restart. Done!
-Contact support@jumpstarter.io if you have any trouble or questions.
+﻿Hit the _Save_ button and your project will restart. Done! Contact support@jumpstarter.io if you have any trouble or questions.
 
 
 ### My domain is showing a warning sign. What does this mean?
 This means you need to configure the domain to point towards Jumpstarter:
+
 Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
     CNAME domains.jumpstarter.io
@@ -80,7 +78,7 @@ Login to the control panel of your DNS provider (most likely the place where you
 Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
 ### Can I buy domain names using Jumpstarter?
-Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains at the following page they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
+Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains [at the following page](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
 
 ***
 
