@@ -80,7 +80,8 @@ Check Jumpstarter again to see the status of the domain, a green checkmark will 
 ### Can I buy domain names using Jumpstarter?
 Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains [at the following page](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
 
-***
+
+
 
 ## Files and Database
 
@@ -89,13 +90,16 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 There are more than one way to do this. We suggest you take a look in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-editupload-files-to-a-project). If you still need a hand, don't hesitate to contact support@jumpstarter.io
 
 ### How do I access my MySQL database?
-Check out our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-connect-to-a-project-database) and find out how. If you still need some help contact support@jumpstarter.io
+Check out our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-connect-to-a-project-database) to find out how. If you still need some help contact support@jumpstarter.io
 
 ### Can I update the source code without downtime?
+Yes. Jumpstarter is engineered to allow you to update the source code on the fly. We won't create downtime as we recompile your project's source code.
 
 ### Can I use my Jumpstarter project server for persistent storage?
+Yes, you can. Jumpstarter fully supports persistent storage that you can use to write data to your project server. This is useful e.g. for file upload features such as the one built into WordPress. There is no configuration needed, it works out of the box.
 
 ### How do I use Git with Jumpstarter?
+We've put together a guide for you on [how to use Git with Jumpstarter](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-git---pushing-and-deploying-to-jumpstarter-via-terminal) Check it out and let us know if you still need some help at support@jumpstarter.io
 
 ### Can I use Composer (and Drush) on Jumpstarter?
 
