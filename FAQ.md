@@ -1,5 +1,7 @@
 ### Domain Names
 
+***
+
 #### How do I point my existing domain name to Jumpstarter?
 
 #### How do I redirect www.mydomain.com to mydomain.com?
