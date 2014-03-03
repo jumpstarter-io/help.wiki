@@ -7,6 +7,12 @@
 #### How do I redirect mydomain.com to www.mydomain.com?
 
 #### My domain is showing a warning sign. What does this mean?
+This means you need to configure the domain to point towards Jumpstarter:
+Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
+
+CNAME domains.jumpstarter.io
+
+Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
 #### Can I buy domain names using Jumpstarter?
 Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains at the following page they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
