@@ -16,14 +16,14 @@ We run our cloud infrastructure on top of Amazon AWS and our data center is loca
 <a name="architecture" />
 ##Architecture
 
-[![IMAGE ALT TEXT HERE](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)
+[![Jumpstarter Architecture](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)]
 
-This image shows a simplified version of our architecture and different roles.
+This image shows a simplified version of our architecture
 
-**Load balancers** - Distributes load evenly over our routing layers 
-**Routing** - Our routing proxy keeps track on what hosting server the project is currently running and routes the traffic inside our cluster.
-**Hosting servers** - Where the project is currently running.
-**File System** - The project's files is stored on a securely distributed and highly available file system. No matter on which hosting server the project is running it can access it's own files.
+* **Load balancers** - Distributes load evenly over our routing layers 
+* **Routing** - Our routing proxy keeps track on what hosting server the project is currently running and routes the traffic inside our cluster.
+* **Hosting servers** - Computing unit where the project is running and serves the visitor.
+* **File System** - The project's files is stored on a securely distributed and highly available file system. No matter on which hosting server the project is running it can always access it's own files from anywhere in the cluster.
 
 <a name="filesystem" />
 #File System
