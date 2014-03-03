@@ -45,7 +45,7 @@ It is really easy to take a project offline, simply:
 ##Edit/Upload project files
 There are several ways to edit your project. We support the following ways:
 
-* Framework WYSIWYG (some frameworks, like Wordpress and Drupal, have built in editors)
+* Framework WYSIWYG (some frameworks, like [Wordpress](http://wordpress.org) and [Drupal](http://drupal.org), have built in editors)
 * sFTP (for example [Filezilla](https://filezilla-project.org/))
 * Direct connect your favorite editor
 * Git
