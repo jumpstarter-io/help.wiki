@@ -65,13 +65,14 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
        location / {
 
 ﻿Hit the _Save_ button and your project will restart. Done!
+Contact support@jumpstarter.io if you have any trouble or questions.
 
 
 #### My domain is showing a warning sign. What does this mean?
 This means you need to configure the domain to point towards Jumpstarter:
 Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
-CNAME domains.jumpstarter.io
+    CNAME domains.jumpstarter.io
 
 Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
