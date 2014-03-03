@@ -98,6 +98,7 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 On Jumpstarter:
 
 On your local machine:
+
     git remote add production **SSHUSERNAME**@ssh.jumpstarter.io:/home/http/repo.git
     git push production +master:refs/heads/master
     git push --set-upstream production master
