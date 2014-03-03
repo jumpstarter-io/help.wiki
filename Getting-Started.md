@@ -9,7 +9,7 @@ The features of Jumpstarter include:
 * Team collaboration: Instantly invite team members and share projects with others.
 * Peak protection: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
-##Creating a project
+##Create a project
 
 [[/images/create-project.gif]]
 
@@ -27,7 +27,7 @@ If you can't find your favorite starter on Jumpstarter, simply e-mail your reque
 3. Give your project a name, or use the *Randomize* function
 4. Press the *Duplicate* button
 
-##Archiving Projects
+##Archive a Project
 
 ##Editing/Uploading files and content
 There are several ways to start building your project. We support the following ways:
