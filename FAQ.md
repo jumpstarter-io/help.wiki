@@ -5,11 +5,11 @@ In this example we will use mydomain.com as an example.
 
 In Jumpstarter: Navigate to the Domains tab. Enter your domain name (e.g. mydomain.com) and click **Add Domain to Project**
 
-- Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
+Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
     CNAME onjumpstarter.io
 
-- Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
+Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
 Repeat for www.mydomain.com* if you also want the www.domain.com to be pointed to Jumpstarter.
 
@@ -18,11 +18,11 @@ Repeat for www.mydomain.com* if you also want the www.domain.com to be pointed t
 ### How do I redirect www.mydomain.com to mydomain.com?
 First of all you need to point your domain to Jumpstarter (we will use mydomain.com in this example). If you haven't done that please follow this guide: ["How do I point my existing domain name to Jumpstarter?"](https://github.com/jumpstarter-io/api/wiki/FAQ#wiki-how-do-i-point-my-existing-domain-name-to-jumpstarter)
 
-1. Make sure you've used the above procedure at your domain name provider for both mydomain.com and www.mydomain.com. Note that it can take up to 12-24 hours for domain name changes to propagate over internet.
+Make sure you've used the above procedure at your domain name provider for both mydomain.com and www.mydomain.com. Note that it can take up to 12-24 hours for domain name changes to propagate over internet.
 
-2. Add mydomain.com and www.mydomain.com under the Domains tab for your project in Jumpstarter. If everything is configured correctly  the status indicator will turn green. 
+Add mydomain.com and www.mydomain.com under the Domains tab for your project in Jumpstarter. If everything is configured correctly  the status indicator will turn green. 
 
-3. Now you only need to change the NginX configuration for your project. Navigate to the Settings tab in Jumpstarter and click the "Show configuration" under the NginX Configuration section. To redirect www to your real domain you will add the following lines (marked with bold, change mydomain.com to your real domain) at the top of the configuration:
+Now you only need to change the NginX configuration for your project. Navigate to the Settings tab in Jumpstarter and click the "Show configuration" under the NginX Configuration section. To redirect www to your real domain you will add the following lines (marked with bold, change mydomain.com to your real domain) at the top of the configuration:
     
     server {
        listen       80;
@@ -30,7 +30,7 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
        return       301 http://mydomain.com$request_uri;
    }﻿
 
-﻿4. Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
+Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
 
     server { 
        listen 0.0.0.0; 
