@@ -99,8 +99,8 @@ On Jumpstarter:
 
 On your local machine:
 
-```Batchfile
-    git remote add production **SSHUSERNAME**@ssh.jumpstarter.io:/home/http/repo.git
+```batchfile
+    git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
     git push production +master:refs/heads/master
     git push --set-upstream production master
 ```
