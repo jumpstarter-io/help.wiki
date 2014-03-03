@@ -30,15 +30,17 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
     location / {
 
 ﻿Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
-server { 
-    listen 0.0.0.0; 
-    root /var/www; 
-    index index.php index.html index.htm;
-    server_name mydomain.com;
+
+    server { 
+       listen 0.0.0.0; 
+       root /var/www; 
+       index index.php index.html index.htm;
+       server_name mydomain.com;
  
     location / {
-﻿Hit the Save button and your project will restart. Done!
-Contact the support if you have any trouble or questions.
+
+﻿Hit the _Save_ button and your project will restart. Done!
+[Contact the support](support@jumpstarter.io) if you have any trouble or questions.
 
 #### How do I redirect mydomain.com to www.mydomain.com?
 
