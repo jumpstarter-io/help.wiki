@@ -22,23 +22,19 @@ We run our cloud infrastructure on top of Amazon AWS and our data center is loca
 
 #Filesystem
 
+* Distributed filesystem that is durable and highly available
+* Push updates
+* CEPH. Redundant over 3 availability zones.
 
 #Security, monitoring and maintenance
-We always update the technology stack and the operating system as soon as security update (minor) is available. We also release new versions (major) of the technology stacks for new projects when stable releases are available. However, we will not update the technology stack in your existing projects if it threatens compatibility with your code.
+We always automatically update the technology stack and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
 
 Monitoring - pro active.
 
 ##Technology Stacks
-We currently support PHP and MySQL but there are more languages on the way. First out is NodeJS.
+We currently support PHP and MySQL but we will add more as soon as possible.
 
 **PHP and MySQL**
-All projects come with the latest release of nginx, php, mariadb.
-
-
-
-##Unique features
-* **1 second install**
-* **Peak Protection**
-* 
+All projects come with the latest release of nginx, php, mariadb. Check out our php.ini for more in depth information.
 
 [team]:http://jumpstarter.io/team
