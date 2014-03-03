@@ -10,8 +10,9 @@ The features of Jumpstarter include:
 * Peak protection: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
 ##Create a project
-
-[[/images/create-project.gif]]
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
 
 It is really easy to create a new project, simply:
 
