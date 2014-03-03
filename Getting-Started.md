@@ -46,10 +46,10 @@ It is really easy to take a project offline, simply:
 There are several ways to edit your project. We support the following ways:
 
 * Framework WYSIWYG (some frameworks, like [Wordpress](http://wordpress.org) and [Drupal](http://drupal.org), have built in editors)
-* sFTP (for example [Filezilla](https://filezilla-project.org/))
-* Direct connect your favorite editor
-* Git
-* SVN
+* sFTP (e.g. [Filezilla](https://filezilla-project.org/))
+* Direct connect your favorite editor (e.g. [Coda](https://panic.com/coda/), [TextWrangler](http://www.barebones.com/products/textwrangler/), [Sublime2](http://www.sublimetext.com/2))
+* Git (via terminal or client)
+* SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
 
 ###Framework WYSIWYG
 ###sFTP
