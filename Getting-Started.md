@@ -14,6 +14,7 @@ The features of Jumpstarter include:
 * Peak protection: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
 ##Create a project
+
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
@@ -30,6 +31,10 @@ Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog
 
 ##Duplicate a project
 
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 You can easily duplicate your project, simply:
 
 1. Select the project you wish to duplicate
@@ -39,6 +44,11 @@ You can easily duplicate your project, simply:
 5. Your project has been duplicated
 
 ##Archive a project
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 It is really easy to take a project offline, simply:
 
 1. Select the project you wish to take offline
@@ -57,6 +67,11 @@ There are several ways to edit your project. We support the following ways:
 * SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
 
 ###sFTP
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 1. Select the project you wish to transfer files to
 2. Visit the *Files* tab
 3. Press the *Connect via Terminal* button to launch a terminal OR press the *Copy SFTP Details* button to connect via your favorite sFTP client
@@ -68,6 +83,11 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
 
 ##Connect to a project database
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 All projects include a MySQL database. Follow these steps to connect to your database:
 
 1. Select a project
@@ -75,6 +95,10 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 3. Use a database admin tool of your choice to create an SSH tunnel to Jumpstarter. See two suggestions below.
 
 ###Connect via Mac
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
 
 1. Download and install [Sequel Pro](http://sequelpro.com/)
 2. Click New Connection Window and set the connection method to SSH
@@ -84,6 +108,10 @@ All projects include a MySQL database. Follow these steps to connect to your dat
  
 
 ###Connect via Windows
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
 
 1. Download and install [MySQL Workbench](http://www.mysql.com/products/workbench/)
 2. Click New Connection and select the connection method Standard TCP/IP over SSH
@@ -96,9 +124,18 @@ Add custom domains. Set them up according to these instructions.
 Buying a domain. Use IWantMyName.
 
 ##Configuring Email Settings
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
 
 ##Collaboration: Inviting Team Members
+
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
 
 You can easily add new team members to your project, simply:
 
