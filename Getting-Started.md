@@ -1,3 +1,5 @@
+Welcome to the ultimate guide to get started with Jumpstarter. We constantly strive to keep this documentation up to date and easy to understand. If you have anything question, additions or complaints please [[Contact Us]].
+
 ##Introduction
 ###What is Jumpstarter?
 <a href="https://vimeo.com/88052095" target="blank">
