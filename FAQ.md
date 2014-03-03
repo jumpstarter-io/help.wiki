@@ -30,3 +30,15 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 #### How do I use Git with Jumpstarter?
 
 #### Can I use Composer (and Drush) on Jumpstarter?
+
+### General Questions
+
+#### What is Jumpstarter?
+Jumpstarter is a next-generation hosting platform which makes it super fast and really easy to create and launch websites. It’s based on an entirely reinvented file system technology, making the platform extremely fast, highly scalable and easy to use.
+
+#### What can I build with Jumpstarter?
+#### Why can I only have a limited amount of projects running at once?
+#### Does Jumpstarter support email mailboxes for my domain names?
+#### Where are the Jumpstarter servers located?
+### What happens when I take a project offline?
+#### Where do you store my data?
