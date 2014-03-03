@@ -103,7 +103,8 @@ We've put together a guide for you on [how to use Git with Jumpstarter](https://
 
 ### Can I use Composer (and Drush) on Jumpstarter?
 
-***
+
+
 
 ## General Questions
 
@@ -111,7 +112,7 @@ We've put together a guide for you on [how to use Git with Jumpstarter](https://
 Jumpstarter is a next-generation hosting platform which makes it super fast and really easy to create and launch websites. It’s based on an entirely reinvented file system technology, making the platform extremely fast, highly scalable and easy to use.
 
 ### What can I build with Jumpstarter?
-Oh, the sky is the limit here. But to give you an idea people are using Jumpstarter to build Web apps, mobile backends, corporate websites, blogs, portfolio sites,Facebook apps, e-commerce sites etc. on a number of different frameworks. 
+Oh, the sky is not even the limit here. But to give you an idea people are using Jumpstarter to build web apps, mobile backends, corporate websites, blogs, portfolio sites,Facebook apps, e-commerce sites etc. on a number of different frameworks. 
 
 We will be adding more continuously. If you can't find your favorite Starter on Jumpstarter you can cast your vote here [http://blog.jumpstarter.io/vote-for-starters](http://blog.jumpstarter.io/vote-for-starters)
 
@@ -127,7 +128,8 @@ When you take the project offline it will no longer responds to web requests. Th
 ### Where do you store my data?
 Your data is stored within the European Union and subject to European data protection laws including the [European Data Protection Directive](https://en.wikipedia.org/wiki/Data_Protection_Directive)
 
-***
+
+
 
 ## Project Settings
 ### Troubleshooting: Outgoing Email Settings
