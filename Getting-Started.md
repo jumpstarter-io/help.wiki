@@ -93,7 +93,14 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
-###Git
+###Git - Pushing and deploying to Jumpstarter
+
+On Jumpstarter:
+
+On your local machine:
+    git remote add production **SSHUSERNAME**@ssh.jumpstarter.io:/home/http/repo.git
+    git push production +master:refs/heads/master
+    git push --set-upstream production master
 
 We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
 
