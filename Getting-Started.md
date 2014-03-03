@@ -109,7 +109,7 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 
 **Setup**
 
-**A)** If you don't have a Git repo you want to use do the following to set everything up:
+**A)** If you don't have a local git repo for your project:
 
 1. Create a folder
 2. Open a terminal and navigate to your project
@@ -119,11 +119,10 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 4. Add files to your folder
 5. Commit your files
 
-**B)** If you already have a Git repo you want to use do the following to set everything up:
+**B)** If you already have a local git repo for your project:
 
 1. Open a terminal and navigate to your project
-2. Type `git init`
-3. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
+2. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
 `git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git`
 
 **Pushing to Jumpstarter**
@@ -142,11 +141,49 @@ git push --set-upstream production master
 
 ###Clone a GitHub project
 
+####Public GitHub repository
+
+1. Copy the clone link from GitHub for the repository you want to clone.
+2. Connect via SSH to your Jumpstarter project and navigate to /var/www: `cd /var/www`
+2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
+
+
+####Private GitHub repository
+
+**Step 1. Check if your project already has a SSH key**
+
+1. Connect to your project via SSH.
+2. Type the following command `cd ~/.ssh && ls -la`
+3. Check the list for `id_rsa.pub` or `id_dsa.pub`
+
+If you can't find the files proceed to Step 2, otherwise skip to Step 3.
+
+**Step 2. Generating a new SSH key**
+
+1. Connect to your project via SSH (skip if you already are connected)
+2. Type the following command, make sure you change the email address to your own `ssh-keygen -t rsa -C "your@email.com"`
+3. Press enter when prompted with _Enter file in which to save the key (/home/http/.ssh/id_rsa):_
+4. Type `ssh-add id_rsa`
+5. Enter a passphrase (same one twice)
+
+**Step 3. Add your newly generated SSH key as deploy key to your GitHub project***
+
+1. While still connected via SSH to your Jumpstarter project type: `pbcopy < ~/.ssh/id_rsa.pub` (this will copy your key to your clipboard)
+2. **On GitHub:** Navigate to your project settings
+3. **On GitHub: Click on `Deploy keys` -> `Add deploy key`
+4. **On GitHub: Add a title and paste the key in the text area below and click `Add Key`
+
+**Step 4. Clone your private repository on your Jumpstarter project server***
+
+1. **On GitHub:** Copy the clone link from GitHub for your repository.
+2. Connect via SSH to your Jumpstarter project and navigate to /var/www: `cd /var/www`
+2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
+
 ##Access your project via SSH
 
 ##Add a SSH key to your Jumpstarter account
 
-A secure and user friendly way is to add your SSH key to your Jumpstarter account. Then you no longer need to enter your Jumpstarter password everytime you connect to any of your projects via SSH or SFTP from your machine.
+A more secure and user friendly way to access your projects is to add your SSH key to your Jumpstarter account. Then you no longer need to enter your Jumpstarter password everytime you connect to any of your projects via SSH or SFTP from your machine.
 
 ##Connect to a project database
 
