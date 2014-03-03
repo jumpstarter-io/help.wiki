@@ -60,7 +60,11 @@ It is really easy to take a project offline, simply:
 5. Your project is no longer online, but you can easily activate it again later
 
 ##Edit/Upload files to a project
-There are several ways to edit your project. We support the following ways:
+
+Your content resides in the following folder on the server:
+`/var/www`
+
+There are several ways to edit and upload files to your project. We support the following ways:
 
 * Framework WYSIWYG (some frameworks, like [Wordpress](http://wordpress.org) and [Drupal](http://drupal.org), have built in editors)
 * sFTP (e.g. [Filezilla](https://filezilla-project.org/))
@@ -68,21 +72,35 @@ There are several ways to edit your project. We support the following ways:
 * Git (via terminal or client)
 * SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
 
+###Framework WYSIWYG
+
+Please refer to the official documentations of your current framework/starter and their community for insights about their editor.
+
 ###sFTP
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
-1. Select the project you wish to transfer files to
-2. Visit the *Files* tab
-3. Press the *Connect via Terminal* button to launch a terminal OR press the *Copy SFTP Details* button to connect via your favorite sFTP client
+We recommend you to use a sFTP client called [Filezilla](https://filezilla-project.org/) (Mac OSx, Windows, Linux). Visit their homepage in order to download.
+
+1. Jumpstarter: Select the project you wish to transfer files to
+2. Jumpstarter: Visit the `Files` tab
+3. Copy the sFTP details one by one and enter it to FileZilla OR press the *Copy SFTP Details* button and paste it in Filezilla.
+4. FileZilla: Click `Quick Connect`
+5. FileZilla: Navigate to _/var/www_
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
 ###Git
 
 We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
+
+###Clone a GitHub project
+
+##Access your project via SSH
+
+##Add SSH key
 
 ##Connect to a project database
 
