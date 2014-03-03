@@ -1,13 +1,9 @@
 Read more about the team and our history on our [Team page][team].
 
 ##Technology - Under the hood
-Jumpstarter is built on the premise to create a easy-to-use next generation hosting platform that is fast, scalable, reliable and cost-efficienct. That is not something you can do over night. We accomplished what we wanted by combining cutting edge technology with great hardware, based on two years of research and development. On top we built a customized cloud infrastructure software in C (from the ground up) that makes it all possible and a web client that our users can interact with. Jumpstarter are an alternative far away from deficient shared hosting solutions, but with the benefits of having your own private server.
+Jumpstarter is built on the premise to create an easy-to-use next generation hosting platform that is fast, scalable, reliable and cost-efficienct. That is not done over night. We reached our goal by combining cutting edge technology with great hardware, based on two years of research and development. On top, we built a customized cloud infrastructure software in C (from the ground up) that makes it all connected and a web client that our users can interact with. By doing so we are giving the power of the cloud to anyone.
 
-Usually it takes hours (sometimes days) to setup and configure a cloud server for your web project. On top of that you also have to spend time and energy on making sure it's secure and maintained. With Jumpstarter you can set up a server in less than 1 second and from then on we will make sure the operating system and technology stack is up to date, monitored and secure. Our secret ingredients are our custom built Filesystem and Architecture.
-
-In Jumpstarter all projects gets their own isolated virtual server.
-
-
+Usually it takes hours (sometimes days) to setup and configure a cloud server for your web project. On top of that you also have to spend time and energy on making sure it's secure and maintained. With Jumpstarter you can set up a server in less than 1 second and from then on we will make sure the operating system and technology stack is up to date, monitored and secure. This way you as a developer can focus on building great projects and forget about infrastructure. We are experts in cloud infrastructure so you don't have to be. Jumpstarter is perfect if you don't want to spend time and money or if you simply don't have the experience to set up a cloud yourself. Our secret ingredients are our custom built Filesystem and Architecture.
 
 Benefits:
 * Single instance
@@ -21,6 +17,10 @@ Jumpstarter gives you the power of the cloud without have to
 A simplified overview of Jumpstarter
 
 * Load balancers.
+
+#Filesystem
+
+#Security
 
 
 ##Technology Stacks
