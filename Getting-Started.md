@@ -60,7 +60,7 @@ We are not experts on sending emails, fortunately there are people who are. Mand
 ##Collaboration: Inviting Team Members
 1. Go to the Team section
 2. Add the email address of the person you would like to invite
-3. Click Send Email Invitation
+3. Press the Send Email Invitation button.
 
 ##NginX
 
