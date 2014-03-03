@@ -6,10 +6,10 @@ This wiki is a living document that will evolve over time. Eventually you will f
 
 ##Quick navigation
 
-| Getting Started            | Frequently Asked Questions              |  Technical Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[Getting Started]] | Link2       | Link3 |
-| A complete guide on how to get started | Answers to common questions | Insights in our unique cloud infrastructure |
+| Getting Started            | About Jumpstarter | Frequently Asked Questions |              
+|----------------------------|---------------------------------|---------------------------------|
+| [[Getting Started]] | [[About Jumpstarter]] | [[FAQ]] | 
+| A complete guide on how to get started | In depth information about the service | Answers to common questions |
 
 ##Table of Contents
 
