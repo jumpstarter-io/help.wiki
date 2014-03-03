@@ -14,7 +14,7 @@ Benefits:
 We run our cloud infrastructure on top of Amazon AWS and our data center is located in Ireland.
 
 ##Architecture
-[[/images/logo-jumpstarter.jpg]]
+[[/images/architecture.png]]
 
 * Load balancers.
 * Routing
