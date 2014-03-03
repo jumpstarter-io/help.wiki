@@ -12,6 +12,7 @@ Jumpstarter uses innovative technology to provide a user experience that is fric
 * No need to spend time writing a distributed application.
 * The cluster adapts to give your application more resources when you need it. Will transparently move your application to more capable hardware during traffic spikes without interruption.
 
+## The Jumpstarter Technology
 ### Our Core
 The core of Jumpstarter consists of three layers. The real time Routing layer transfers the traffic to the right destination with minimal interruption. The hosting layer is responsible for starting completely isolated containers for each project that is launched on Jumpstarter and the Storage layer is built to assure that your data stays safe using replication and durability.
 
