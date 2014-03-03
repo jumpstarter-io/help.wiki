@@ -14,12 +14,14 @@ Benefits:
 We run our cloud infrastructure on top of Amazon AWS and our data center is located in Ireland.
 
 ##Architecture
-[[/images/architecture.png]]
+[[/images/architecture.png]]([[/images/architecture.png]])
 
-* Load balancers.
-* Routing
-* Hosting servers
-* File system
+This image shows a simplified version of our architecture and different roles.
+
+**Load balancers** - Distributes load evenly over our routing layers 
+**Routing** - Our routing proxy keeps track on what hosting server the project is currently running and routes the traffic inside our cluster.
+**Hosting servers** - Where the project is currently running.
+**File system** - The project's files is stored on a securely distributed and highly available file system. No matter on which hosting server the project is running it can access it's own files.
 
 #Filesystem
 
