@@ -193,7 +193,8 @@ Imagine logging into your Jumpstarter projects without EVER using a password.
 
 SSH keys allows you to do just that. It's a way of authenticating logins without using a password. This is extremely convenient when you have multiple Jumpstarter projects that you need to access frequently and want to avoid the pain of entering a password each time.
 
-***
+
+
 ## Team Collaboration
 
 ### Can I add any email address to my project team?
