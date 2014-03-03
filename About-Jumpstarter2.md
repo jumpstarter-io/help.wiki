@@ -14,7 +14,8 @@ Benefits:
 We run our cloud infrastructure on top of Amazon AWS and our data center is located in Ireland.
 
 ##Architecture
-[[/images/architecture.png]][https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png]
+
+[![IMAGE ALT TEXT HERE](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)
 
 This image shows a simplified version of our architecture and different roles.
 
