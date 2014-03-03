@@ -93,7 +93,7 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
-###Git - Pushing and deploying to Jumpstarter
+###Git - Pushing and deploying to Jumpstarter via terminal
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
