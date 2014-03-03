@@ -253,8 +253,6 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 2. Visit the *Files* tab
 3. Use a database admin tool of your choice to create an SSH tunnel to Jumpstarter. See two suggestions below.
 
-[Back to top](#top)
-
 ###Connect via Mac
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
