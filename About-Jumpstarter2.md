@@ -8,20 +8,25 @@ Usually it takes hours (sometimes days) to setup and configure a cloud server fo
 Benefits:
 * Single instance
 * Distributed filesystem that is durable and highly available
-* 
+* Instant failover
+* Vertical Autoscaling
 
 We run our cloud infrastructure on top of Amazon AWS and our data center is located in Ireland.
 
 ##Architecture
-Jumpstarter gives you the power of the cloud without have to 
-A simplified overview of Jumpstarter
 
 * Load balancers.
+* Routing
+* Hosting servers
+* File system
 
 #Filesystem
 
-#Security
 
+#Security, monitoring and maintenance
+We always update the technology stack and the operating system as soon as security update (minor) is available. We also release new versions (major) of the technology stacks for new projects when stable releases are available. However, we will not update the technology stack in your existing projects if it threatens compatibility with your code.
+
+Monitoring - pro active.
 
 ##Technology Stacks
 We currently support PHP and MySQL but there are more languages on the way. First out is NodeJS.
