@@ -68,7 +68,7 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
 Contact support@jumpstarter.io if you have any trouble or questions.
 
 
-#### My domain is showing a warning sign. What does this mean?
+### My domain is showing a warning sign. What does this mean?
 This means you need to configure the domain to point towards Jumpstarter:
 Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
@@ -76,44 +76,44 @@ Login to the control panel of your DNS provider (most likely the place where you
 
 Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
-#### Can I buy domain names using Jumpstarter?
+### Can I buy domain names using Jumpstarter?
 Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains at the following page they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
 
 ***
 
-### Files and Database
+## Files and Database
 
-#### How do I access my project's source code?
+### How do I access my project's source code?
 
-#### How do I access my MySQL database?
+### How do I access my MySQL database?
 
-#### Can I update the source code without downtime?
+### Can I update the source code without downtime?
 
-#### Can I use my Jumpstarter project server for persistent storage?
+### Can I use my Jumpstarter project server for persistent storage?
 
-#### How do I use Git with Jumpstarter?
+### How do I use Git with Jumpstarter?
 
-#### Can I use Composer (and Drush) on Jumpstarter?
+### Can I use Composer (and Drush) on Jumpstarter?
 
 ***
 
-### General Questions
+## General Questions
 
-#### What is Jumpstarter?
+### What is Jumpstarter?
 Jumpstarter is a next-generation hosting platform which makes it super fast and really easy to create and launch websites. It’s based on an entirely reinvented file system technology, making the platform extremely fast, highly scalable and easy to use.
 
-#### What can I build with Jumpstarter?
-#### Why can I only have a limited amount of projects running at once?
+### What can I build with Jumpstarter?
+
 ### Does Jumpstarter support email mailboxes for my domain names?
 Nope! We suggest that you hook up your domain name to [Google Apps](http://www.google.com/enterprise/apps/business/) or similar. They handle email really well.
 
-#### Where are the Jumpstarter servers located?
+### Where are the Jumpstarter servers located?
 We have built our own cluster on top of Amazon WS and our datacenter is currently located in Ireland. 
 
-#### What happens when I take a project offline?
+### What happens when I take a project offline?
 When you take the project offline it will no longer responds to web requests. The source code and database will be kept intact and you may take the project online again at any point.
 
-#### Where do you store my data?
+### Where do you store my data?
 Your data is stored within the European Union and subject to European data protection laws including the [European Data Protection Directive](https://en.wikipedia.org/wiki/Data_Protection_Directive)
 
 ***
@@ -139,11 +139,26 @@ Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generat
 4. Click Save and you are good to go.
 
 ***
-### SSH Keys
+## SSH Keys
 
-#### How do I generate a public SSH key?
-#### Does Jumpstarter support DSA or ECDSA keys?
-#### What is an SSH key?
+### How do I generate a public SSH key?
+**Mac/Unix/Linux**
+1. Open the terminal
+2. Type the following command to generate an SSH key 
+
+    ssh-keygen -t rsa
+
+3. Keep pressing enter until the key is generated
+4. Type the following command to view the newly generated SSH key
+
+    cat  ~/.ssh/id_rsa.pub
+
+5. Copy the entire contents of the file
+6. Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Public Key
+7. Log into one of your Jumpstarter projects without entering a password to validate that it works!
+
+### Does Jumpstarter support DSA or ECDSA keys?
+### What is an SSH key?
 
 ***
 ### Team Collaboration
