@@ -13,13 +13,14 @@ Repeat for www.mydomain.com* if you also want the www.domain.com to be pointed t
 *Please note: If you want both www.mydomain.com and mydomain.com to point to your project you shall also complete this guide: ["How do I redirect www.mydomain.com to mydomain.com?"](https://github.com/jumpstarter-io/api/wiki/FAQ#wiki-how-do-i-redirect-wwwmydomaincom-to-mydomaincom)
 
 ### How do I redirect www.mydomain.com to mydomain.com?
-First of all you need to point your domain to Jumpstarter (we will use mydomain.com in this example). If you haven't done that please follow this guide: "How do I point my existing domain name to Jumpstarter?"
+First of all you need to point your domain to Jumpstarter (we will use mydomain.com in this example). If you haven't done that please follow this guide: ["How do I point my existing domain name to Jumpstarter?"](https://github.com/jumpstarter-io/api/wiki/FAQ#wiki-how-do-i-point-my-existing-domain-name-to-jumpstarter)
 
 1. Make sure you've used the above procedure at your domain name provider for both mydomain.com and www.mydomain.com. Note that it can take up to 12-24 hours for domain name changes to propagate over internet.
 
 2. Add mydomain.com and www.mydomain.com under the Domains tab for your project in Jumpstarter. If everything is configured correctly  the status indicator will turn green. 
 
 3. Now you only need to change the NginX configuration for your project. Navigate to the Settings tab in Jumpstarter and click the "Show configuration" under the NginX Configuration section. To redirect www to your real domain you will add the following lines (marked with bold, change mydomain.com to your real domain) at the top of the configuration:
+    
     server {
        listen       80;
        server_name  www.mydomain.com;
@@ -41,6 +42,7 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
 Contact support@jumpstarter.io if you have any trouble or questions.
 
 #### How do I redirect mydomain.com to www.mydomain.com?
+
 
 #### My domain is showing a warning sign. What does this mean?
 This means you need to configure the domain to point towards Jumpstarter:
