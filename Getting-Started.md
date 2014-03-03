@@ -54,7 +54,7 @@ There are several ways to edit your project. We support the following ways:
 ###sFTP
 1. Select the project you wish to transfer files to
 2. Visit the *Files* tab
-3. Press the *Connect via Terminal* button to launch a terminal OR press the *Copy SFTP Details* to connect via your favorite sFTP client
+3. Press the *Connect via Terminal* button to launch a terminal OR press the *Copy SFTP Details* button to connect via your favorite sFTP client
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
@@ -73,9 +73,14 @@ Buying a domain. Use IWantMyName.
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
 
 ##Collaboration: Inviting Team Members
-1. Go to the Team section
-2. Add the email address of the person you would like to invite
-3. Press the Send Email Invitation button.
+
+You can easily add new team members to your project, simply:
+
+1. Select the project you wish to invite members to
+2. Visit the *Team* tab
+3. Enter the e-mail that you want to send an invite to
+4. Press the *Send Email Invitation* button
+5. You have now sent an invite to a team member
 
 ##NginX
 
