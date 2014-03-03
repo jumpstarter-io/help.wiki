@@ -51,3 +51,10 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 
 ### Project Settings
 #### Troubleshooting: Outgoing Email Settings
+
+***
+### SSH Keys
+
+#### How do I generate a public SSH key?
+#### Does Jumpstarter support DSA or ECDSA keys?
+#### What is an SSH key?
