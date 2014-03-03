@@ -1,5 +1,6 @@
 Welcome to the ultimate guide to get started with Jumpstarter. We constantly strive to keep this documentation up to date and easy to understand. If you have any question, additions or complaints don't hesitate to [[Contact Us]].
 
+<a name="introduction"/>
 ##Introduction
 ###What is Jumpstarter?
 <a href="https://vimeo.com/88052095" target="blank">
@@ -15,6 +16,7 @@ The features of Jumpstarter include:
 * **Team collaboration**: Instantly invite team members and share projects with others.
 * **Peak protection**: Jumpstarter automatically gives projects more server power when sites and applications experience traffic spikes, by using an innovative resource allocation system.
 
+<a name="create"/>
 ##Create a project
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -31,6 +33,7 @@ It is really easy to create a new project, simply:
 
 Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog.jumpstarter.io/vote-for-starters
 
+<a name="duplicate"/>
 ##Duplicate a project
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -45,6 +48,7 @@ You can easily duplicate your project in Jumpstarter. This is great for templati
 4. Press the `Duplicate` button in the popup
 5. Your project has been duplicated
 
+<a name="archive"/>
 ##Archive a project
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -61,6 +65,7 @@ It is really easy to take a project offline, simply:
 4. Press the *Take Project Offline* button
 5. Your project is no longer online, but you can easily activate it again later
 
+<a name="edit"/>
 ##Edit/Upload files to a project
 
 Your content resides in the following folder on the server:
@@ -74,10 +79,12 @@ There are several ways to edit and upload files to your project. We support the 
 * Git (via terminal or client)
 * SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
 
+<a name="wysiwyg"/>
 ###Framework WYSIWYG
 
 Please refer to the official documentations of your current framework/starter and their community for insights about their editor.
 
+<a name="sftp"/>
 ###sFTP
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -95,6 +102,7 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
+<a name="git"/>
 ###Git - Pushing and deploying to Jumpstarter via terminal
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -140,7 +148,7 @@ For your convenience you can also use the following command to be able to push d
 ```shell
 git push --set-upstream production master
 ```
-
+<a name="github"/>
 ###Clone a GitHub project
 
 ####Public GitHub repository
@@ -181,6 +189,7 @@ If you can't find the files proceed to Step 2, otherwise skip to Step 3.
 2. Connect via SSH to your Jumpstarter project and navigate to /var/www: `cd /var/www`
 2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
 
+<a name="ssh"/>
 ##Access your project via SSH
 
 **Mac OS X**
@@ -206,10 +215,12 @@ You can also just use the following command in a Terminal by manually entering y
 3. **In Jumpstarter**: Click on the `Files` tab.
 4. Enter the SSH details in PuTTY and connect.
 
+<a name="sshkey"/>
 ##Add a SSH key to your Jumpstarter account
 
 A more secure and user friendly way to access your projects is to add your SSH key to your Jumpstarter account. Then you no longer need to enter your Jumpstarter password everytime you connect to any of your projects via SSH or SFTP from your machine.
 
+<a name="database"/>
 ##Connect to a project database
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -247,10 +258,12 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 4. Enter the MySQL hostname 127.0.0.1, port 3306 and username root
 5. Connect
 
+<a name="domain"/>
 ##Custom Domains
 Add custom domains. Set them up according to these instructions.
 Buying a domain. Use IWantMyName.
 
+<a name="email"/>
 ##Configuring Email Settings
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -259,6 +272,7 @@ Buying a domain. Use IWantMyName.
 
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
 
+<a name="collaboration"/>
 ##Collaboration: Inviting Team Members
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -273,6 +287,8 @@ You can easily add new team members to your project, simply:
 4. Press the *Send Email Invitation* button
 5. You have now sent an invite to a team member
 
+<a name="nginx"/>
 ##NginX
 
+<a name="migrate"/>
 ##Moving existing project to Jumpstarter
