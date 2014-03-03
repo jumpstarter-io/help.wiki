@@ -29,7 +29,7 @@ First of all you need to point your domain to Jumpstarter (we will use mydomain.
  
     location / {
 
-﻿Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
+﻿4. Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
 
     server { 
        listen 0.0.0.0; 
