@@ -48,6 +48,7 @@ We have built our own cluster on top of Amazon WS and our datacenter is currentl
 
 #### What happens when I take a project offline?
 #### Where do you store my data?
+Your data is stored within the European Union and subject to European data protection laws including the [European Data Protection Directive](https://en.wikipedia.org/wiki/Data_Protection_Directive)
 
 ***
 
