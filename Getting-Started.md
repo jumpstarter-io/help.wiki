@@ -18,7 +18,7 @@ The features of Jumpstarter include:
 3. Give your project a name
 4. Press the *Create project* button
 
-If you can't find your favorite starter on Jumpstarter, email team@jumpstarter.io with your request.
+If you can't find your favorite starter on Jumpstarter, simply e-mail your request to team@jumpstarter.io
 
 
 ##Project Templating, Our unique duplicate functionality
