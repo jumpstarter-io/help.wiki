@@ -3,15 +3,15 @@
 ### How do I point my existing domain name to Jumpstarter?
 In this example we will use mydomain.com as an example.
 
-* In Jumpstarter: Navigate to the Domains tab. Enter your domain name (e.g. mydomain.com) and click **Add Domain to Project**
+- In Jumpstarter: Navigate to the Domains tab. Enter your domain name (e.g. mydomain.com) and click **Add Domain to Project**
 
-* Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
+- Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
     CNAME onjumpstarter.io
 
-* Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
+- Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
-* Repeat for www.mydomain.com* if you also want the www.domain.com to be pointed to Jumpstarter.
+- Repeat for www.mydomain.com* if you also want the www.domain.com to be pointed to Jumpstarter.
 
 *Please note: If you want both www.mydomain.com and mydomain.com to point to your project you shall also complete this guide: ["How do I redirect www.mydomain.com to mydomain.com?"](https://github.com/jumpstarter-io/api/wiki/FAQ#wiki-how-do-i-redirect-wwwmydomaincom-to-mydomaincom)
 
