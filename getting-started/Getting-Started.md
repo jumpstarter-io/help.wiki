@@ -51,6 +51,8 @@ You can easily duplicate your project in Jumpstarter. This is great for templati
 4. Press the `Duplicate` button in the popup
 5. Your project has been duplicated
 
+[Back to top](#top)
+
 <a name="archive"/>
 ##Archive a project
 
@@ -68,6 +70,8 @@ It is really easy to take a project offline, simply:
 4. Press the *Take Project Offline* button
 5. Your project is no longer online, but you can easily activate it again later
 
+[Back to top](#top)
+
 <a name="edit"/>
 ##Edit/Upload files to a project
 
@@ -81,6 +85,8 @@ There are several ways to edit and upload files to your project. We support the 
 * Direct connect your favorite editor (e.g. [Coda](https://panic.com/coda/), [TextWrangler](http://www.barebones.com/products/textwrangler/), [Sublime2](http://www.sublimetext.com/2))
 * Git (via terminal or client)
 * SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
+
+[Back to top](#top)
 
 <a name="wysiwyg"/>
 ###Framework WYSIWYG
@@ -104,6 +110,8 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 6. FileZilla: Upload or download files
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
+
+[Back to top](#top)
 
 <a name="git"/>
 ###Git - Pushing and deploying to Jumpstarter via terminal
@@ -151,6 +159,9 @@ For your convenience you can also use the following command to be able to push d
 ```shell
 git push --set-upstream production master
 ```
+
+[Back to top](#top)
+
 <a name="github"/>
 ###Clone a GitHub project
 
@@ -192,6 +203,8 @@ If you can't find the files proceed to Step 2, otherwise skip to Step 3.
 2. Connect via SSH to your Jumpstarter project and navigate to /var/www: `cd /var/www`
 2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
 
+[Back to top](#top)
+
 <a name="ssh"/>
 ##Access your project via SSH
 
@@ -218,10 +231,14 @@ You can also just use the following command in a Terminal by manually entering y
 3. **In Jumpstarter**: Click on the `Files` tab.
 4. Enter the SSH details in PuTTY and connect.
 
+[Back to top](#top)
+
 <a name="sshkey"/>
 ##Add a SSH key to your Jumpstarter account
 
 A more secure and user friendly way to access your projects is to add your SSH key to your Jumpstarter account. Then you no longer need to enter your Jumpstarter password everytime you connect to any of your projects via SSH or SFTP from your machine.
+
+[Back to top](#top)
 
 <a name="database"/>
 ##Connect to a project database
@@ -236,6 +253,8 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 2. Visit the *Files* tab
 3. Use a database admin tool of your choice to create an SSH tunnel to Jumpstarter. See two suggestions below.
 
+[Back to top](#top)
+
 ###Connect via Mac
 
 <a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
@@ -247,7 +266,6 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 3. Enter the MySQL hostname 127.0.0.1, port 3306 and username root
 4. Enter the SSH host, user and password for your Jumpstarter project
 5. Connect
- 
 
 ###Connect via Windows
 
@@ -261,10 +279,14 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 4. Enter the MySQL hostname 127.0.0.1, port 3306 and username root
 5. Connect
 
+[Back to top](#top)
+
 <a name="domain"/>
 ##Custom Domains
 Add custom domains. Set them up according to these instructions.
 Buying a domain. Use IWantMyName.
+
+[Back to top](#top)
 
 <a name="email"/>
 ##Configuring Email Settings
@@ -274,6 +296,8 @@ Buying a domain. Use IWantMyName.
  alt="See it in action" title="See it in action" align="right" /></a>
 
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
+
+[Back to top](#top)
 
 <a name="collaboration"/>
 ##Collaboration: Inviting Team Members
@@ -290,8 +314,12 @@ You can easily add new team members to your project, simply:
 4. Press the *Send Email Invitation* button
 5. You have now sent an invite to a team member
 
+[Back to top](#top)
+
 <a name="nginx"/>
 ##NginX
+
+[Back to top](#top)
 
 <a name="migrate"/>
 ##Moving existing project to Jumpstarter
