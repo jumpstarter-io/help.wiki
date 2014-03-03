@@ -1,7 +1,5 @@
 ### Domain Names
 
-***
-
 #### How do I point my existing domain name to Jumpstarter?
 
 #### How do I redirect www.mydomain.com to mydomain.com?
@@ -19,6 +17,8 @@ Check Jumpstarter again to see the status of the domain, a green checkmark will 
 #### Can I buy domain names using Jumpstarter?
 Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains at the following page they will automatically be connected to your Jumpstarter account. We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
 
+***
+
 ### Files and Database
 
 #### How do I access my project's source code?
@@ -33,6 +33,8 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 
 #### Can I use Composer (and Drush) on Jumpstarter?
 
+***
+
 ### General Questions
 
 #### What is Jumpstarter?
@@ -44,6 +46,8 @@ Jumpstarter is a next-generation hosting platform which makes it super fast and 
 #### Where are the Jumpstarter servers located?
 ### What happens when I take a project offline?
 #### Where do you store my data?
+
+***
 
 ### Project Settings
 #### Troubleshooting: Outgoing Email Settings
