@@ -8,7 +8,7 @@
 
 ### My domain is showing a warning sign. What does this mean?
 
-### Can I buy domain names using Jumpstarter?
+#### Can I buy domain names using Jumpstarter?
 Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By purchasing your domains at the following page they will automatically be connected to your Jumpstarter account.
 
 We're working on a seamless integration so that you can buy domains directly from within Jumpstarter.
