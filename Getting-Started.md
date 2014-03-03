@@ -19,14 +19,14 @@ The features of Jumpstarter include:
 4. Press the *Create project* button
 
 If you can't find your favorite starter on Jumpstarter, simply e-mail your request to team@jumpstarter.io
-[[Add_this_starter]]
 
 ##Duplicate a project
 
 1. Select the project you wish to duplicate
 2. Press the *Duplicate* button
 3. Give your project a name, or use the *Randomize* function
-4. 
+4. Press the *Duplicate* button
+
 ##Archiving Projects
 
 ##Editing/Uploading files and content
