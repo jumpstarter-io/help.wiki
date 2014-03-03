@@ -199,5 +199,3 @@ SSH keys allows you to do just that. It's a way of authenticating logins without
 
 ### Can I add any email address to my project team?
 Sure you can! Read more about how to add team members to your projects in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-collaboration-inviting-team-members)
-
-#### I get "User does not exist" when trying to add a team member. What's wrong?
