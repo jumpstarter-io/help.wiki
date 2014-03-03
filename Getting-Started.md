@@ -99,13 +99,15 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
-**On Jumpstarter:**
+####On Jumpstarter:
 
 1. Navigate to your project
 2. Click the `Git` tab
 3. Initialize a bare repo by clicking the `Git init` button
 
-**On your local machine:**
+####On your local machine:
+
+**Setup**
 
 **A)** If you don't have a Git repo you want to use do the following to set everything up:
 
@@ -124,13 +126,15 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 3. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
 `git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git`
 
-Everyime you want to push and deploy to Jumpstarter simply
+**Pushing to Jumpstarter**
+
+Everyime you want to push and deploy to Jumpstarter simply type
 
 ```shell
 git push production +master:refs/heads/master
 ```
 
-For your convenience you can also use the following command to be able to push directly to Jumpstarter for every `git push`
+For your convenience you can also use the following command to be able to push directly to Jumpstarter for every `git push` here on.
 
 ```shell
 git push --set-upstream production master
