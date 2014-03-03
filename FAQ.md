@@ -159,6 +159,7 @@ Click _Save_ and you are good to go.
 ### How do I generate a public SSH key?
 **Mac/Unix/Linux**
 1. Open the terminal
+
 2. Type the following command to generate an SSH key 
 
 `ssh-keygen -t rsa`
@@ -166,7 +167,7 @@ Click _Save_ and you are good to go.
 3. Keep pressing enter until the key is generated
 4. Type the following command to view the newly generated SSH key
 
-    cat  ~/.ssh/id_rsa.pub
+`cat  ~/.ssh/id_rsa.pub`
 
 5. Copy the entire contents of the file
 6. Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Public Key
