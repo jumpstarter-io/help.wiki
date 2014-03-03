@@ -171,7 +171,12 @@ Some frameworks (i.e. Wordpress) uses a SERVER_NAME variable in order to generat
 
 
 ### Does Jumpstarter support DSA or ECDSA keys?
+Not yet. For performance reasons we have a custom implementation of SSH and need to add each algorithm separately.
+
 ### What is an SSH key?
+Imagine logging into your Jumpstarter projects without EVER using a password.
+
+SSH keys allows you to do just that. It's a way of authenticating logins without using a password. This is extremely convenient when you have multiple Jumpstarter projects that you need to access frequently and want to avoid the pain of entering a password each time.
 
 ***
 ### Team Collaboration
