@@ -100,9 +100,9 @@ On Jumpstarter:
 On your local machine:
 
 ```shell
-    git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
-    git push production +master:refs/heads/master
-    git push --set-upstream production master
+git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git
+git push production +master:refs/heads/master
+git push --set-upstream production master
 ```
 
 We are soon adding a function that will make it really easy to setup and access your project files using Git. Stay tuned!
