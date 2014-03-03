@@ -21,7 +21,7 @@ The features of Jumpstarter include:
 
 It is really easy to create a new project, simply:
 
-1. Press the *New Project* button
+1. Press the ´New Project´ button
 2. Select the Starter that best suits your project needs
 3. Give your project a name, or use the *Random Name* function
 4. Press the *Create project* button
