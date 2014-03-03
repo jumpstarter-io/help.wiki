@@ -38,8 +38,8 @@ It is really easy to take a project offline, simply:
 
 1. Select the project you wish to take offline
 2. Press the green switch with the Jumpstarter icon
-3. Enter OFFLINE in the popup
-4. Press the Take Project Offline button
+3. Enter *OFFLINE* in the popup
+4. Press the *Take Project Offline* button
 5. Your project is no longer offline, but can easily go live later
 
 ##Edit/Upload project files
@@ -51,14 +51,12 @@ There are several ways to edit your project. We support the following ways:
 * Git (via terminal or client)
 * SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))
 
-###Framework WYSIWYG
 ###sFTP
-###Direct connect your favorite editor
-###Git
-Via Terminal
+1. Select the project you wish to transfer files to
+2. Visit the *Files* tab
+3. Press the *Connect via Terminal* button to launch a terminal OR press the *Copy SFTP Details* to connect via your favorite sFTP client
 
-Via client
-###SVN
+You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
 
 ##Databases - Connect via client
 Use Sequel Pro (Mac), MySQL Workbench (Win), HeidiSQL (win). Connect via SSH.
