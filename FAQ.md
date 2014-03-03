@@ -61,3 +61,9 @@ Your data is stored within the European Union and subject to European data prote
 #### How do I generate a public SSH key?
 #### Does Jumpstarter support DSA or ECDSA keys?
 #### What is an SSH key?
+
+***
+### Team Collaboration
+
+#### Can I add any email address to my project team?
+#### I get "User does not exist" when trying to add a team member. What's wrong?
