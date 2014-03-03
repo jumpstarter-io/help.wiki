@@ -179,7 +179,9 @@ Imagine logging into your Jumpstarter projects without EVER using a password.
 SSH keys allows you to do just that. It's a way of authenticating logins without using a password. This is extremely convenient when you have multiple Jumpstarter projects that you need to access frequently and want to avoid the pain of entering a password each time.
 
 ***
-### Team Collaboration
+## Team Collaboration
 
-#### Can I add any email address to my project team?
+### Can I add any email address to my project team?
+Sure you can! Read more about how to add team members to your projects in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-collaboration-inviting-team-members)
+
 #### I get "User does not exist" when trying to add a team member. What's wrong?
