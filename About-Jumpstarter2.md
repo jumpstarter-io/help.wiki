@@ -17,7 +17,7 @@ We run our cloud infrastructure on top of Amazon AWS and our data center is loca
 <a name="architecture" />
 ##Architecture
 
-![Jumpstarter Architecture](https://raw.github.com/wiki/jumpstarter-io/api/images/architecture.png)
+![Jumpstarter Architecture](https://raw.github.com/wiki/jumpstarter-io/help/images/architecture.png)
 
 This image shows a simplified version of our architecture
 
