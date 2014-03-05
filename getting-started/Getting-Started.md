@@ -20,7 +20,7 @@ The features of Jumpstarter include:
 <a name="create"/>
 ##Create a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -39,7 +39,7 @@ Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog
 <a name="duplicate"/>
 ##Duplicate a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/duplicate.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -56,7 +56,7 @@ You can easily duplicate your project in Jumpstarter. This is great for templati
 <a name="archive"/>
 ##Archive a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/archive.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -96,7 +96,7 @@ Please refer to the official documentations of your current framework/starter an
 <a name="sftp"/>
 ###sFTP
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/sftp.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -115,10 +115,6 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 
 <a name="git"/>
 ###Git - Pushing and deploying to Jumpstarter via terminal
-
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a>
 
 ####On Jumpstarter:
 
@@ -242,11 +238,6 @@ A more secure and user friendly way to access your projects is to add your SSH k
 
 <a name="database"/>
 ##Connect to a project database
-
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a>
-
 All projects include a MySQL database. Follow these steps to connect to your database:
 
 1. Select a project
@@ -255,7 +246,7 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 
 ###Connect via Mac
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/sequel.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -266,10 +257,6 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 5. Connect
 
 ###Connect via Windows
-
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a>
 
 1. Download and install [MySQL Workbench](http://www.mysql.com/products/workbench/)
 2. Click New Connection and select the connection method Standard TCP/IP over SSH
@@ -286,10 +273,13 @@ Buying a domain. Use IWantMyName.
 
 [Back to top](#top)
 
+
+
+
 <a name="email"/>
 ##Configuring Email Settings
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/email.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
@@ -300,7 +290,7 @@ We are not experts on sending emails, fortunately there are people who are. Mand
 <a name="collaboration"/>
 ##Collaboration: Inviting Team Members
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create-project.gif" target="blank">
+<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/team.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
