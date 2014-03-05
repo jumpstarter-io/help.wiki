@@ -5,7 +5,7 @@ Welcome to the ultimate guide to get started with Jumpstarter. We constantly str
 ##Introduction
 ###What is Jumpstarter?
 <a href="https://vimeo.com/88052095" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/video.jpg"
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/video.jpg"
  alt="This is Jumpstarter" title="This is Jumpstarter" align="center" /></a>
 
 Jumpstarter is a next-generation hosting platform which makes it super fast and really easy to create and launch websites. It’s based on an entirely reinvented file system technology, making the platform extremely fast, highly scalable and easy to use.
