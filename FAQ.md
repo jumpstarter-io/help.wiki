@@ -83,6 +83,22 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 
 
 
+## Pricing and Plans
+
+### What are requests?
+Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. There are many ways to lower your requests without losing any content, which will make your website faster too!
+
+### What happens if I get a traffic spike. Do I have to pay extra?
+If you get a temporary traffic spike, such as from publications, we would not charge you extra. We want you to be in the spotlight, and to succeed. However if you were exceeding your requests EVERY month, then we'd ask you to upgrade.
+
+### What happens if I want to leave the service?
+We'd be sorry to see you go but that's no problem! Just let us know by the end of the month and we'll not charge you again. Your domain or apps are not in any way locked in with us. We don't like services that lock you in, and we'd never do it to you.
+
+### What if I need more local storage?
+No problem at all! Contact us and we’ll see what we can do for you.
+
+
+
 ## Files and Database
 
 ### How do I access my project's source code?
@@ -127,7 +143,8 @@ When you take the project offline it will no longer responds to web requests. Th
 ### Where do you store my data?
 Your data is stored within the European Union and subject to European data protection laws including the [European Data Protection Directive](https://en.wikipedia.org/wiki/Data_Protection_Directive)
 
-
+### What happens if PHP or my framework release a new version?
+We automatically update the technology stacks and the operating system when a security update (minor) is available and when stable releases are available. However, we will not update the technology stack (major) in your existing projects if it threatens compatibility with your code.
 
 
 ## Project Settings
