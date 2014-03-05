@@ -15,9 +15,7 @@
 - [Connect to a project database](#database)  
 - [External Domain Name](#domain)  
 - [Configuring Email Settings](#email)  
-- [Team Collaboration](#collaboration)  
-- [NginX](#nginx)  
-- [Moving project to Jumpstarter](#migrate)  
+- [Team Collaboration](#collaboration) 
 
 **Need help?**  
 - [[Contact Us]]
