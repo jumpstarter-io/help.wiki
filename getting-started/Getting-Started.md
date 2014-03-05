@@ -20,8 +20,8 @@ The features of Jumpstarter include:
 <a name="create"/>
 ##Create a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/create.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/create.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 It is really easy to create a new project, simply:
@@ -39,8 +39,8 @@ Can't find your favorite starter on Jumpstarter? Cast your vote here http://blog
 <a name="duplicate"/>
 ##Duplicate a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/duplicate.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/duplicate.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 You can easily duplicate your project in Jumpstarter. This is great for templating since it will make a exact copy of your project including files, database and configurations. To duplicate a project simply:
@@ -56,8 +56,8 @@ You can easily duplicate your project in Jumpstarter. This is great for templati
 <a name="archive"/>
 ##Archive a project
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/archive.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/archive.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 When you archive a project it is not running anymore and can't be accessed via it's url. No http requests will come through. The project files, the database and configurations will remain untouched and the project can be activated again at any time. You can still use the Duplicate feature, so we recommend that you archive a project if you only are using it as a template.
@@ -96,8 +96,8 @@ Please refer to the official documentations of your current framework/starter an
 <a name="sftp"/>
 ###sFTP
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/sftp.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/sftp.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 We recommend you to use a sFTP client called [Filezilla](https://filezilla-project.org/) (Mac OSx, Windows, Linux). Visit their homepage in order to download.
@@ -246,8 +246,8 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 
 ###Connect via Mac
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/sequel.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/sequel.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 1. Download and install [Sequel Pro](http://sequelpro.com/)
@@ -279,8 +279,8 @@ Buying a domain. Use IWantMyName.
 <a name="email"/>
 ##Configuring Email Settings
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/email.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/email.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
@@ -290,8 +290,8 @@ We are not experts on sending emails, fortunately there are people who are. Mand
 <a name="collaboration"/>
 ##Collaboration: Inviting Team Members
 
-<a href="https://raw.github.com/wiki/jumpstarter-io/api/images/team.gif" target="blank">
-<img src="https://raw.github.com/wiki/jumpstarter-io/api/images/play.jpg"
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/team.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 You can easily add new team members to your project, simply:
