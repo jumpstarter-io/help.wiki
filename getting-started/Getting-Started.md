@@ -238,10 +238,7 @@ You can easily add external domains to your project. In this example we will use
 3. Enter _mydomain.com_ in the form and click `Add domain`.
 4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
 5. If you already own the domain you have to change the DNS settings at your domain name provider according to the information in Jumpstarter.
-6. If you don't own the domain you can buy it from Jumpstarter via our partner [IWantMyName.com](https://iwantmyname.com/partner/search?_r=Jumpstarter)
-
-Add custom domains. Set them up according to these instructions.
-Buying a domain. Use IWantMyName.
+6. You can always buy the domain from Jumpstarter via our partner [IWantMyName.com](https://iwantmyname.com/services/developer/jumpstarter-custom-domain). By using the link the domain will be automatically configured when purchased.
 
 [Back to top](#top)
 
