@@ -11,10 +11,6 @@ This wiki is a living document that will evolve over time. Eventually you will f
 | [[Getting Started]] | [[About Jumpstarter]] | [[FAQ]] | 
 | A complete guide on how to get started | In depth information about the service | Answers to common questions |
 
-##Table of Contents
-
-Visit our full [Table of Contents](Table of contents)
-
 ##Help and support
 
 [[Contact Us]] if you have any questions, feeback or if you want to report issues and bugs.
