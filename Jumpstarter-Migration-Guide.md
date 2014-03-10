@@ -56,7 +56,10 @@ Need more help?
 
 ## 5) Migrate your old database
 
-Follow these steps to connect to your [Jumpstarter database](Getting-Started#wiki-connect-to-a-project-database). 
+You now have a backup of your old project (a SQL dump file). Follow these steps to connect to your [Jumpstarter database](Getting-Started#wiki-connect-to-a-project-database), and then import your SQL dump file. This will re-create your old database on Jumpstarter.
+
+* [How to import a SQL dump file using Sequel Pro for Mac](http://www.sequelpro.com/docs/category/working-with-sql)
+* [How to import a SQL dump file using MySQL Workbench for PC](http://dev.mysql.com/doc/workbench/en/wb-mysql-connections-navigator-management-data-import-restore.html)
 
 ## 6) Setup your domain
 
