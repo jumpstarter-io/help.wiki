@@ -31,7 +31,7 @@ The second step is to make a local backup of your old project files:
 2. Connect to your old project with your FTP client
 3. Backup your old project to a local folder
 
-Need more help? 
+Further reading:
 * [How to backup files using FileZilla](https://wiki.filezilla-project.org/Using)
 * [Does your site have cPanel? How to backup using Backup Wizard](http://docs.cpanel.net/twiki/bin/view/AllDocumentation/CpanelDocs/BackupWizard)
 
@@ -51,13 +51,14 @@ The next step is to make a local backup of your old database. You can either do 
 6. Check the SAVE FILE AS box
 7. Hit GO
 
-Need more help? 
+Further reading:
 * [How to backup MySQL database using PHPMyAdmin](https://www.youtube.com/watch?v=ifPJzlqq1rQ)
 
 ## 5) Migrate your old database
 
 You now have a backup of your old project (a SQL dump file). Follow these steps to connect to your [Jumpstarter database](Getting-Started#wiki-connect-to-a-project-database), and then import your SQL dump file. This will re-create your old database on Jumpstarter.
 
+Further reading:
 * [How to import a SQL dump file using Sequel Pro for Mac](http://www.sequelpro.com/docs/category/working-with-sql)
 * [How to import a SQL dump file using MySQL Workbench for PC](http://dev.mysql.com/doc/workbench/en/wb-mysql-connections-navigator-management-data-import-restore.html)
 
