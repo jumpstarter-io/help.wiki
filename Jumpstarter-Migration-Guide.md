@@ -28,15 +28,40 @@ The first step is to [sign-up for Jumpstarter](http://jumpstarter.io), and [crea
 The second step is to make a local backup of your old project files:
 
 1. Install a FTP client on your computer (e.g. [FileZilla](https://filezilla-project.org/))
-2. Connect to your old site with your FTP client
-3. Backup your old project files to a local folder 
+2. Connect to your old project with your FTP client
+3. Backup your old project to a local folder
 
 Need more help? 
 * [How to backup files using FileZilla](https://wiki.filezilla-project.org/Using)
-* [Does your site have cPanel? How to backup your site using Backup Wizard](http://docs.cpanel.net/twiki/bin/view/AllDocumentation/CpanelDocs/BackupWizard)
+* [Does your site have cPanel? How to backup using Backup Wizard](http://docs.cpanel.net/twiki/bin/view/AllDocumentation/CpanelDocs/BackupWizard)
 
 ## 3) Migrate your old files
+
+At this stage you should have a local backup of your project files. We recommend that you follow these steps to [transfer your files](Getting-Started#wiki-editupload-files-to-a-project) to Jumpstarter. The easiest method is [sFTP](Getting-Started#wiki-sftp). 
+
 ## 4) Backup your old database
+
+The next step is to make a local backup of your old database. You can either do this using PHPMyAdmin or a MySQL client. We recommend inexperienced users to use PHPMyAdmin:
+
+1. Login to phpMyAdmin
+2. Click on your database name
+3. Click on the tab labeled EXPORT
+4. Select all tables you want to backup (usually all)
+5. Default settings usually work, just make sure SQL is checked
+6. Check the SAVE FILE AS box
+7. Hit GO
+
+Need more help? 
+* [How to backup MySQL database using PHPMyAdmin](https://www.youtube.com/watch?v=ifPJzlqq1rQ)
+
 ## 5) Migrate your old database
+
+Follow these steps to connect to your [Jumpstarter database](Getting-Started#wiki-connect-to-a-project-database). 
+
 ## 6) Setup your domain
+
+coming soon!
+
 ## 7) Setup your e-mail
+
+coming soon!
