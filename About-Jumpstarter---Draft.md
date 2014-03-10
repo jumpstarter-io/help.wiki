@@ -29,11 +29,11 @@ This image shows a simplified version of our architecture
 <a name="filesystem" />
 #File System
 
-* Distributed filesystem that is durable and highly available
-* Push updates
-* CEPH. Redundant over 3 availability zones.
-* Snapshot / recovery
-* Copy on write
+Your files and database is stored in a Ceph cluster. Ceph is a distributed object storage system. We are leveraging its block device capability to give each project three disks with 10GB storage capacity, one each for DB, www and local files (/home, /var/log and /var/run). All your data is replicated across three availability zones to minimize risk of data loss and downtime.
+
+It is possible to take snapshots of you projects* in case you regret an update and want to revert changes quickly. The cloning ability allows you to quickly make a copy of your project to make changes or use it as a base for a completely new project.
+
+\* upcoming feature
 
 #Security, maintenance and monitoring
 
