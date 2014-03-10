@@ -32,6 +32,8 @@ This image shows a simplified version of our architecture
 * Distributed filesystem that is durable and highly available
 * Push updates
 * CEPH. Redundant over 3 availability zones.
+* Snapshot / recovery
+* Copy on write
 
 #Security, maintenance and monitoring
 
