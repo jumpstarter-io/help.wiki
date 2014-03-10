@@ -22,8 +22,17 @@ Before you migrate your project, please ensure that you have the following:
 7. Setup your e-mail
 
 ## 1) Create a project on Jumpstarter
-The first step is to [sign-up for Jumpstarter](http://jumpstarter.io), and [create a new project](Getting-Started#wiki-create-a-project).
+The first step is to [sign-up for Jumpstarter](http://jumpstarter.io), and [create a new project](Getting-Started#wiki-create-a-project). Select the Starter that makes sense for the project you are moving. For example select the Wordpress Starter, if you are moving a Wordpress site.
+
 ## 2) Backup your old files
+The second step is to make a local backup of your old project files:
+1. Install a FTP client on your computer (e.g. [FileZilla](https://filezilla-project.org/))
+2. Connect to your old site with your FTP client
+3. Backup your old project files to a local folder 
+
+* [How to backup files using FileZilla](https://wiki.filezilla-project.org/Using)
+* [Does your site have cPanel? How to backup your site using Backup Wizard](http://docs.cpanel.net/twiki/bin/view/AllDocumentation/CpanelDocs/BackupWizard)
+
 ## 3) Migrate your old files
 ## 4) Backup your old database
 ## 5) Migrate your old database
