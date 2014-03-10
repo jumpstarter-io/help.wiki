@@ -22,7 +22,7 @@ Before you migrate your project, please ensure that you have the following:
 7. Setup your e-mail
 
 ## 1) Create a project on Jumpstarter
-[test](Getting-Started#wiki-create-a-project)
+The first step is to [sign-up for Jumpstarter](http://jumpstarter.io), and [create a new project](Getting-Started#wiki-create-a-project).
 ## 2) Backup your old files
 ## 3) Migrate your old files
 ## 4) Backup your old database
