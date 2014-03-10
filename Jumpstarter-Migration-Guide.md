@@ -26,10 +26,12 @@ The first step is to [sign-up for Jumpstarter](http://jumpstarter.io), and [crea
 
 ## 2) Backup your old files
 The second step is to make a local backup of your old project files:
+
 1. Install a FTP client on your computer (e.g. [FileZilla](https://filezilla-project.org/))
 2. Connect to your old site with your FTP client
 3. Backup your old project files to a local folder 
 
+Need more help? 
 * [How to backup files using FileZilla](https://wiki.filezilla-project.org/Using)
 * [Does your site have cPanel? How to backup your site using Backup Wizard](http://docs.cpanel.net/twiki/bin/view/AllDocumentation/CpanelDocs/BackupWizard)
 
