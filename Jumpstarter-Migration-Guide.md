@@ -6,10 +6,10 @@ Before you migrate your project, please ensure that you have the following:
 
 1. FTP client for transferring files (e.g. FileZilla https://filezilla-project.org/)
 2. PHPMyAdmin or a MySQL client
-3. File access to your old site `*`
-4. Database access to your old site `*`
+3. File access to your old site \*
+4. Database access to your old site \*
 
-`*` Contact your old hosting provider if you don’t have login details to your old account. 
+\* Contact your old hosting provider if you don’t have login details to your old account. 
 
 # Step-by-step migration guide
 
