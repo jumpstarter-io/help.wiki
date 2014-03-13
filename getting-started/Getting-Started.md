@@ -285,7 +285,7 @@ You can easily add external domains to your project. In this example we will use
 
 Follow these instructions to use your current domain with Jumpstarter:
 
-1. Select the project on Jumpstarter you want to add the domain to.
+1. Select the project you want to add the domain to.
 2. Click on the `Domains` tab.
 3. Enter _mydomain.com_ in the form and click `Add domain`.
 4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
@@ -301,11 +301,11 @@ You now have to change your domain's DNS records to point to Jumpstarter.
 | :-------------: |:-------------:| :-----:| :-----:|
 | www |	86400 |	CNAME |	mydomain.com. or @ |
 | mail | 86400 | CNAME | mydomain.com. or @ |
-\4. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
+
+Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
 
 Note: It can take hours for your DNS changes to take affect.
 
-Further reading:
 * [Guides for the most common domain hosts](https://support.google.com/a/topic/1615038)
 
 [Back to top](#top)
@@ -313,11 +313,16 @@ Further reading:
 <a name="email"/>
 ##Configuring Email Settings
 
+
 <a href="https://raw.github.com/wiki/jumpstarter-io/help/images/email.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
 
 We are not experts on sending emails, fortunately there are people who are. Mandrill, Sendgrid. Sign up and use our Email Settings Wizard.
+
+1. Select the project you want to configure e-mail for
+2. Click on the `Settings` tab
+3. Click on the `Email settings wizard` button
 
 [Back to top](#top)
 
