@@ -230,7 +230,7 @@ You can also just use the following command in a Terminal by manually entering y
 [Back to top](#top)
 
 <a name="sshkey"/>
-##Add a SSH key to your Jumpstarter account
+##Add an SSH key to your Jumpstarter account
 
 A more secure and user friendly way to access your projects is to add your SSH key to your Jumpstarter account. Then you no longer need to enter your Jumpstarter password everytime you connect to any of your projects via SSH or SFTP from your machine.
 
