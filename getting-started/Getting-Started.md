@@ -116,6 +116,11 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 <a name="git"/>
 ###Git - Pushing and deploying to Jumpstarter via terminal
 
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/gitpushdeploy.png"
+ alt="This is Jumpstarter" title="This is Jumpstarter" align="center" />
+
+You can use git to push and deploy to Jumpstarter from a local repo.
+
 ####On Jumpstarter:
 
 1. Navigate to your project
