@@ -116,8 +116,45 @@ You can connect using your Jumpstarter password, but we recommend you to add an 
 <a name="git"/>
 ###Git - Pushing and deploying to Jumpstarter via terminal
 
-We will soon release functionality that makes it easy to push and deploy to Jumpstarter via git. Stay tuned.
+####On Jumpstarter:
 
+1. Navigate to your project
+2. Click the `Git` tab
+3. Initialize a bare repo by clicking the `Git init` button
+
+####On your local machine:
+
+**Setup**
+
+**A)** If you don't have a local git repo for your project:
+
+1. Create a local folder on your machine
+2. Open a terminal and navigate to your project
+3. Type `git init`
+4. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
+`git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git`
+4. Add files to your folder
+5. Commit your files
+
+**B)** If you already have a local git repo for your project:
+
+1. Open a terminal and navigate to your project
+2. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project.
+`git remote add production SSHUSERNAME@ssh.jumpstarter.io:/home/http/repo.git`
+
+**Pushing to Jumpstarter**
+
+Everytime you want to push and deploy to Jumpstarter simply type
+
+```shell
+git push production +master:refs/heads/master
+```
+
+For your convenience you can also use the following command to be able to push directly to Jumpstarter for every `git push` here on.
+
+```shell
+git push --set-upstream production master
+``` 
 [Back to top](#top)
 
 <a name="github"/>
