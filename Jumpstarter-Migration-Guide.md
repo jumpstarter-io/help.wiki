@@ -8,6 +8,7 @@ Before you migrate your project, please ensure that you have the following:
 2. PHPMyAdmin or a MySQL client \*
 3. File access to your old site \*
 4. Database access to your old site \*
+5. Login to your current domain hosting service
 
 \* Contact your old hosting provider if you don’t have the login details to your old account, or don't know if PHPMyAdmin is installed
 
@@ -64,28 +65,25 @@ Further reading:
 
 ## 6) Setup your domain
 
-[Follow these steps](Getting-Started#wiki-custom-domains) to setup your domain. You can either add a new domain, or use your existing one. To use an existing domain you will have to change its CNAME record to onjumpstarter.io. 
-
-Your domain has a hosting service that stores the domain's DNS records. 
+Your current domain has a hosting service that stores your domain's DNS records. 
 
 1. Login to your account at your domain host
 
-2. Find the page for updating your domain's DNS records.
-
-This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
+2. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
 
 3. Locate the CNAME records for your domain. You may already have one or more records resembling:
  
-| Name / Host / Alias        | Time to Live (TTL)           | Record Type  | Value / Answer / Destination |
-| ------------- |:-------------:| -----:| -----:|
+| Name / Host / Alias | Time to Live (TTL) | Record Type  | Value / Answer / Destination |
+| :-------------: |:-------------:| :-----:| :-----:|
 | www |	86400 |	CNAME |	yourdomain.com. or @ |
 | mail | 86400 | CNAME | yourdomain.com. or @ |
 
-Add a CNAME record with the correct values for your desired use case. Or modify an existing CNAME record if the one you want to change is already there. To find out exactly what values to enter, see CNAME record values.
-Save your changes and wait until they take effect.
+4. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
 
+Keep in mind that it may take up to 24 hours for your changes to take effect across the internet. 
 
 Further reading:
+[Changing CNAME instructions for common domain hosts](https://support.google.com/a/topic/1615038)
 
 ## 7) Setup your e-mail
 
