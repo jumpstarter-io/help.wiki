@@ -268,6 +268,7 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 <a name="domain"/>
 ##Custom Domains
 
+<a name="newdomain"/>
 ### Add a new domain
 
 You can easily add external domains to your project. In this example we will use the domain mydomain.com Login to Jumpstarter and simply:
@@ -281,6 +282,7 @@ You can easily add external domains to your project. In this example we will use
 
 [Back to top](#top)
 
+<a name="olddomain"/>
 ### Use an existing domain
 
 Follow these instructions to use your current domain with Jumpstarter:
@@ -313,7 +315,6 @@ Note: It can take hours for your DNS changes to take affect.
 <a name="email"/>
 ##Configuring Email Settings
 
-
 <a href="https://raw.github.com/wiki/jumpstarter-io/help/images/email.gif" target="blank">
 <img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a>
@@ -323,6 +324,7 @@ We are not experts on sending emails, fortunately there are people who are. Mand
 1. Select the project you want to configure e-mail for
 2. Click on the `Settings` tab
 3. Click on the `Email settings wizard` button
+4. Follow the wizard instructions
 
 [Back to top](#top)
 

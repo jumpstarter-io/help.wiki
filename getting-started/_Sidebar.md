@@ -14,6 +14,8 @@
 - [SSH key](#sshkey)  
 - [Connect to a project database](#database)  
 - [External Domain Name](#domain)  
+	- [New domain](#newdomain)  
+	- [Existing domain](#olddomain)  
 - [Configuring Email Settings](#email)  
 - [Team Collaboration](#collaboration) 
 
