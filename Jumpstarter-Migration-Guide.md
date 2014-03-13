@@ -65,25 +65,29 @@ Further reading:
 
 ## 6) Setup your domain
 
-Your current domain has a hosting service that stores your domain's DNS records. 
+Follow these instructions to use your current domain with Jumpstarter:
 
-1. Login to your account at your domain host
+1. Select the project on Jumpstarter you want to add the domain to.
+2. Click on the `Domains` tab.
+3. Enter _mydomain.com_ in the form and click `Add domain`.
+4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
+5. If you already own the domain you have to change the DNS settings at your domain name provider according to the information in Jumpstarter.
 
-2. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
+You now have to change your domain's DNS records to point to Jumpstarter.
 
-3. Locate the CNAME records for your domain. You may already have one or more records resembling:
- 
+6. Login to your account at your current domain host
+7. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
+8. Locate the CNAME records for your domain. You may already have one or more records resembling:
 | Name / Host / Alias | Time to Live (TTL) | Record Type  | Value / Answer / Destination |
 | :-------------: |:-------------:| :-----:| :-----:|
 | www |	86400 |	CNAME |	yourdomain.com. or @ |
 | mail | 86400 | CNAME | yourdomain.com. or @ |
+9. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
 
-4. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
-
-Keep in mind that it may take up to 24 hours for your changes to take effect across the internet. 
+Note: It can take hours for your DNS changes to take affect.
 
 Further reading:
-* [Changing CNAME instructions for common domain hosts](https://support.google.com/a/topic/1615038)
+* [Guides for the most common domain hosts](https://support.google.com/a/topic/1615038)
 
 ## 7) Setup your e-mail
 
