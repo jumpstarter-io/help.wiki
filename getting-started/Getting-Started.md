@@ -268,6 +268,8 @@ All projects include a MySQL database. Follow these steps to connect to your dat
 <a name="domain"/>
 ##Custom Domains
 
+### Add a new domain
+
 You can easily add external domains to your project. In this example we will use the domain mydomain.com Login to Jumpstarter and simply:
 
 1. Select the project you want to add the domain to.
@@ -279,8 +281,35 @@ You can easily add external domains to your project. In this example we will use
 
 [Back to top](#top)
 
+### Use an existing domain
 
+Follow these instructions to use your current domain with Jumpstarter:
 
+1. Select the project on Jumpstarter you want to add the domain to.
+2. Click on the `Domains` tab.
+3. Enter _mydomain.com_ in the form and click `Add domain`.
+4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
+5. If you already own the domain you have to change the DNS settings at your domain name provider according to the information in Jumpstarter.
+
+You now have to change your domain's DNS records to point to Jumpstarter.
+
+6. Login to your account at your current domain host
+7. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
+8. Locate the CNAME records for your domain. You may already have one or more records resembling:
+
+| Name / Host / Alias | Time to Live (TTL) | Record Type  | Value / Answer / Destination |
+| :-------------: |:-------------:| :-----:| :-----:|
+| www |	86400 |	CNAME |	mydomain.com. or @ |
+| mail | 86400 | CNAME | mydomain.com. or @ |
+
+9. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
+
+Note: It can take hours for your DNS changes to take affect.
+
+Further reading:
+* [Guides for the most common domain hosts](https://support.google.com/a/topic/1615038)
+
+[Back to top](#top)
 
 <a name="email"/>
 ##Configuring Email Settings
