@@ -76,14 +76,10 @@ This page is commonly called DNS Management, Name Server Management, or Advanced
 
 3. Locate the CNAME records for your domain. You may already have one or more records resembling:
  
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-Name / Host / Alias	Time to Live (TTL)	Record Type	Value / Answer / Destination
-www	86400	CNAME	yourdomain.com. or @
-mail	86400	CNAME	yourdomain.com. or @
+| Name / Host / Alias        | Time to Live (TTL)           | Record Type  | Value / Answer / Destination |
+| www |	86400 |	CNAME |	yourdomain.com. or @ |
+| mail | 86400 | CNAME | yourdomain.com. or @ |
+
 Add a CNAME record with the correct values for your desired use case. Or modify an existing CNAME record if the one you want to change is already there. To find out exactly what values to enter, see CNAME record values.
 Save your changes and wait until they take effect.
 
