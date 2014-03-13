@@ -26,5 +26,5 @@ Like our [Facebook page][facebook] to stay up to date with the latest informatio
 
 [jumpstarter-twitter]: https://twitter.com/jumpstarterio
 [facebook]: http://facebook.com/jumpstarterio
-[issue]: https://github.com/jumpstarter-io/api/issues?direction=desc&sort=created&state=open
+[issue]: https://github.com/jumpstarter-io/help/issues?direction=desc&sort=created&state=open
 [email]: mailto:team@jumpstarter.io
