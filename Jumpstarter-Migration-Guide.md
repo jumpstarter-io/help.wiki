@@ -77,6 +77,7 @@ This page is commonly called DNS Management, Name Server Management, or Advanced
 3. Locate the CNAME records for your domain. You may already have one or more records resembling:
  
 | Name / Host / Alias        | Time to Live (TTL)           | Record Type  | Value / Answer / Destination |
+| ------------- |:-------------:| -----:| -----:|
 | www |	86400 |	CNAME |	yourdomain.com. or @ |
 | mail | 86400 | CNAME | yourdomain.com. or @ |
 
