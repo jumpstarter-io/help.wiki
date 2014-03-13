@@ -83,7 +83,7 @@ Your current domain has a hosting service that stores your domain's DNS records.
 Keep in mind that it may take up to 24 hours for your changes to take effect across the internet. 
 
 Further reading:
-[Changing CNAME instructions for common domain hosts](https://support.google.com/a/topic/1615038)
+* [Changing CNAME instructions for common domain hosts](https://support.google.com/a/topic/1615038)
 
 ## 7) Setup your e-mail
 
