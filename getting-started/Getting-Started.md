@@ -301,7 +301,6 @@ You now have to change your domain's DNS records to point to Jumpstarter.
 | :-------------: |:-------------:| :-----:| :-----:|
 | www |	86400 |	CNAME |	mydomain.com. or @ |
 | mail | 86400 | CNAME | mydomain.com. or @ |
-
 9. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
 
 Note: It can take hours for your DNS changes to take affect.
