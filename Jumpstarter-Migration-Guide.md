@@ -78,10 +78,12 @@ You now have to change your domain's DNS records to point to Jumpstarter.
 6. Login to your account at your current domain host
 7. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
 8. Locate the CNAME records for your domain. You may already have one or more records resembling:
+
 | Name / Host / Alias | Time to Live (TTL) | Record Type  | Value / Answer / Destination |
 | :-------------: |:-------------:| :-----:| :-----:|
-| www |	86400 |	CNAME |	yourdomain.com. or @ |
-| mail | 86400 | CNAME | yourdomain.com. or @ |
+| www |	86400 |	CNAME |	mydomain.com. or @ |
+| mail | 86400 | CNAME | mydomain.com. or @ |
+
 9. Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to onjumpstarter.io
 
 Note: It can take hours for your DNS changes to take affect.
@@ -91,4 +93,4 @@ Further reading:
 
 ## 7) Setup your e-mail
 
-coming soon!
+[Follow these steps to configure your e-mail on Jumpstarter.](Getting-Started#wiki-configuring-email-settings)
