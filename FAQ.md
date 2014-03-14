@@ -30,13 +30,13 @@ Now you only need to change the NginX configuration for your project. Navigate t
        return       301 http://mydomain.com$request_uri; 
     }﻿
 
-Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
+Further down in your configuration you should also state your primary domain name. Add the following line (change mydomain.com to your real domain) to the existing configuration. Like so:
 
     server { 
        listen 0.0.0.0; 
        root /var/www; 
        index index.php index.html index.htm;
-       **server_name mydomain.com;**
+       server_name mydomain.com; #Add this line
        location / {
 
 ﻿Hit the _Save_ button and your project will restart. Done! Contact support@jumpstarter.io if you have any trouble or questions.
@@ -56,13 +56,13 @@ Now you only need to change the NginX configuration for your project. Navigate t
        return       301 http://www.mydomain.com$request_uri;
    }﻿
 
-﻿Further down in your configuration you should also state your primary domain name. Add the following line (marked with bold, change mydomain.com to your real domain) to the existing configuration. Like so:
+﻿Further down in your configuration you should also state your primary domain name. Add the following line (change mydomain.com to your real domain) to the existing configuration. Like so:
 
     server { 
        listen 0.0.0.0; 
        root /var/www; 
        index index.php index.html index.htm;
-       **server_name www.mydomain.com;**
+       server_name www.mydomain.com; #Add this line
        location / {
 
 ﻿Hit the _Save_ button and your project will restart. Done! Contact support@jumpstarter.io if you have any trouble or questions.
