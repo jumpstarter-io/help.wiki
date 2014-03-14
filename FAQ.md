@@ -131,6 +131,15 @@ Oh, the sky is not even the limit here. But to give you an idea people are using
 
 We will be adding more continuously. If you can't find your favorite Starter on Jumpstarter you can cast your vote here [http://blog.jumpstarter.io/vote-for-starters](http://blog.jumpstarter.io/vote-for-starters)
 
+### How does Jumpstarter compare to a VPS?
+Jumpstarter has many of the VPS benefits while you do not have to maintain
+your own operating system, failing hardware or even scaling. Our goal is to reduce the time 
+and energy you would normally put into tasks that are not building awesome web projects.
+
+In order to be scale your projects we have to move their containers, this means all your ssh
+connections can go down at any time. This is however a rare event and only means that you
+shouldn't be working in the container shell when avoidable.
+
 ### Does Jumpstarter support email mailboxes for my domain names?
 We are not experts on sending emails, fortunately there are people like [Mandrill](http://mandrill.com) and [Sendgrid](http://sendgrid.com) who are. Sign up and use our [Email Settings Wizard](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-configuring-email-settings).
 
