@@ -136,15 +136,11 @@ You can use git to push and deploy to Jumpstarter from a local repo.
 1. Create a new local folder on your machine
 2. Open a terminal and navigate to your new folder
 3. Type `git init`
-4. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project. Note that this is different from the username prefix on your account page as it consists of your prefix and project id. Ex: 
-    * prefix: 'myaccount'
-    * project id: 'testproject'
-    * SSHUSERNAME: myaccount-testproject
-
+4. Add a reference to Jumpstarter with the following command. Replace the SSHUSERNAME with the SSH username from your project. Note that this is different from the username prefix on your account page as it consists of your prefix and project id. (E.g prefix: 'myaccount', project id: 'testproject' = SSHUSERNAME: myaccount-testproject)
 `git remote add production SSHUSERNAME@ssh.jumpstarter.io:/var/www-git/repo.git`
-4. Add files to your folder
-5. Commit your files. E.g: `git commit -am  "<commit message>"`
-6. Make your first push. `git push production +master:refs/heads/master`
+5. Add files to your folder
+6. Commit your files. E.g: `git commit -am  "<commit message>"`
+7. Make your first push. `git push production +master:refs/heads/master`
 
 **B)** If you already have a local git repo for your project:
 
