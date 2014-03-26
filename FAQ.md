@@ -123,7 +123,7 @@ Since you can only access your database from within your project or externally v
 
 ### How do I change my MySQL password?
 
-Changing the password will not provide any extra security, explained here. However, some CMS requires a MySQL password. This is how you change it.
+Changing the password will not provide any extra security, explained [here](https://github.com/jumpstarter-io/help/wiki/FAQ#why-does-my-project-dont-have-any-mysql-password). However, some CMSs and frameworks requires a MySQL password. This is how you change it.
 
 1. Login to Jumpstarter and navigate to your project.
 2. Connect through SSH via a terminal.
