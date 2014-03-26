@@ -117,9 +117,19 @@ Yes, you can. Jumpstarter fully supports persistent storage that you can use to 
 ### How do I use Git with Jumpstarter?
 We've put together a guide for you on [how to use Git with Jumpstarter](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-git---pushing-and-deploying-to-jumpstarter-via-terminal). Check it out and let us know if you still need some help at support@jumpstarter.io
 
+### Why does my project don't have any MySQL password?
 
+Since you can only access your database from within your project or externally via a SSH tunnel, the MySQL password will not provide you any extra security. SSH is a cryptographic network protocol that gives you a secure channel to your project. This is the most convenient and most secure approach available on the market today. PHPMyAdmin for example is considered a security breach in comparison, and that is why we do not support it.
 
+### How do I change my MySQL password?
 
+Changing the password will not provide any extra security, explained here. However, some CMS requires a MySQL password. This is how you change it.
+
+1. Login to Jumpstarter and navigate to your project.
+2. Connect through SSH via a terminal.
+3. Write `mysqladmin -u root -p'' password 'YOUR-NEW-PASSWORD-HERE'` and press enter.
+4. Then you will be prompted with `Enter password:`, this refers to your old password. So simply hit enter.
+5. Test if it got through by writing `mysql -u root -p'YOUR-NEW-PASSWORD-HERE' `
 
 ## General Questions
 
