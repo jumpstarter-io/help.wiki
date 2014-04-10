@@ -151,7 +151,7 @@ Jumpstarter has many of the VPS benefits while you do not have to maintain
 your own operating system, failing hardware or even scaling. Our goal is to reduce the time 
 and energy you would normally put into tasks that are not building awesome web projects.
 
-In order to be scale your projects we have to move their containers, this means all your ssh
+In order to scale your projects we have to move their containers, this means all your ssh
 connections can go down at any time. This is however a rare event and only means that you
 shouldn't be working in the container shell when avoidable.
 
