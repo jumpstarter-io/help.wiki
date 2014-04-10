@@ -143,6 +143,9 @@ Oh, the sky is not even the limit here. But to give you an idea people are using
 
 We will be adding more continuously. If you can't find your favorite Starter on Jumpstarter you can cast your vote here [http://blog.jumpstarter.io/vote-for-starters](http://blog.jumpstarter.io/vote-for-starters)
 
+### Can I use other stacks than PHP/mariaDB?
+Currently you can't but more stacks will be released soon.
+
 ### How does Jumpstarter compare to a VPS?
 Jumpstarter has many of the VPS benefits while you do not have to maintain
 your own operating system, failing hardware or even scaling. Our goal is to reduce the time 
