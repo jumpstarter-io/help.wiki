@@ -86,7 +86,8 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 ## Pricing and Plans
 
 ### What are requests?
-Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. There are many ways to lower your requests without losing any content, which will make your website faster too!
+Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. Requests is not the same as visits or page views. Every pageview generates a number of request depending on how you've built your site. There are many ways to lower your requests without losing any content, which will make your website faster too!
+
 
 ### Why are your plans based on requests? 
 Our goal is to be a cost-efficient solution with a fair pricing model. Here's why we think requests are a good measurement:
