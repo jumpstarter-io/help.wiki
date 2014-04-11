@@ -88,6 +88,8 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 ### What are requests?
 Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. Requests is not the same as visits or page views. Every pageview generates a number of request depending on how you've built your site. There are many ways to lower your requests without losing any content, which will make your website faster too!
 
+### If my page has 5 requests, does it count as 5 for every view?
+Most requests will be visitors who have already loaded other pages, or been to your website recently. As all modern browsers cache, it won't reload those assets again, so only the new assets will count.
 
 ### Why are your plans based on requests? 
 Our goal is to be a cost-efficient solution with a fair pricing model. Here's why we think requests are a good measurement:
@@ -103,7 +105,11 @@ We'd be sorry to see you go but that's no problem! Just let us know by the end o
 ### What if I need more local storage?
 No problem at all! Contact us and we’ll see what we can do for you.
 
+### When will I be charged?
+We charge you on the 1st of every month. You can choose to pay yearly or monthly on all plans.
 
+### Risk free 14 day money back guarantee included
+If you're not happy with our service let us know via team@jumpstarter.io within 14 days and we will refund you. 
 
 ## Files and Database
 
