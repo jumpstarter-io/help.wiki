@@ -99,9 +99,6 @@ Our goal is to be a cost-efficient solution with a fair pricing model. Here's wh
 ### What happens if I get a traffic spike. Do I have to pay extra?
 If you get a temporary traffic spike, such as from publications, we would not charge you extra. We want you to be in the spotlight, and to succeed. However if you were exceeding your requests EVERY month, then we'd ask you to upgrade.
 
-### What happens if I want to leave the service?
-We'd be sorry to see you go but that's no problem! Just let us know by the end of the month and we'll not charge you again. Your domain or apps are not in any way locked in with us. We don't like services that lock you in, and we'd never do it to you.
-
 ### What if I need more local storage?
 No problem at all! Contact us and we’ll see what we can do for you.
 
@@ -110,6 +107,9 @@ We charge you on the 1st of every month. You can choose to pay yearly or monthly
 
 ### Risk free 14 day money back guarantee included
 If you're not happy with our service let us know via team@jumpstarter.io within 14 days and we will refund you. 
+
+### What happens if I want to leave the service?
+We'd be sorry to see you go but that's no problem! Just let us know by the end of the month and we'll not charge you again. Your domain or apps are not in any way locked in with us. We don't like services that lock you in, and we'd never do it to you.
 
 ## Files and Database
 
