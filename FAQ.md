@@ -94,7 +94,7 @@ Most requests will be visitors who have already loaded other pages, or been to y
 ### Why are your plans based on requests? 
 Our goal is to be a cost-efficient solution with a fair pricing model. Here's why we think requests are a good measurement:
 - You as a developer should not have to focus on servers, but on creating great things. That’s why we consciously decided to step away from the model of server based attributes such as RAM, CPUs, Traffic etc in our pricing. We will make sure you get the resources you need, without you ever having to worry.
-- We want to encourage people to optimize their sites and use CDNs and cacheing for static content. This will speed up the web site and the result will be a better experience for your visitors, higher ranking on search engines, higher conversions and so on. 
+- A well optimised page or a very simple blog will have less requests than a page that is loading a lot of images and files. We want to encourage people to optimize their sites and use CDNs and cacheing for static content. This will speed up the web site and the result will be a better experience for your visitors, higher ranking on search engines, higher conversions and so on. 
 
 ### What happens if I get a traffic spike. Do I have to pay extra?
 If you get a temporary traffic spike, such as from publications, we would not charge you extra. We want you to be in the spotlight, and to succeed. However if you were exceeding your requests EVERY month, then we'd ask you to upgrade.
