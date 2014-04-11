@@ -88,6 +88,9 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 ### What are requests?
 Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. Requests is not the same as visits or page views. Every pageview generates a number of request depending on how you've built your site. There are many ways to lower your requests without losing any content, which will make your website faster too!
 
+### How do I find out how many requests my page makes?
+We're currently working on a tool which will allow you to easily check the number of requests per page for your site. In the meantime, if you'd like to check for yourself, use Inspect Element on your chosen page, and click on the Network tab. You might have to refresh the page to see the data. There will be a number of requests at the bottom - however this includes requests to other websites and outside services as well as your own (for example, there may be requests to Facebook if you have a likes widget on your site). To check which requests are for your site, you need to only count those which start with a /
+
 ### If my page has 5 requests, does it count as 5 for every view?
 Most requests will be visitors who have already loaded other pages, or been to your website recently. As all modern browsers cache, it won't reload those assets again, so only the new assets will count.
 
