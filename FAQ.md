@@ -142,9 +142,9 @@ Having a password is not required for security, explained [here](https://github.
 4. Then you will be prompted with `Enter password:`, this refers to your old password. So simply hit enter.
 5. Test if it got through by writing `mysql -u root -p'YOUR-NEW-PASSWORD-HERE' `
 
-### Why does my project don't have any MySQL password?
+### Why doesn't my project have any MySQL password?
 
-The database on Jumpstarter does not have a password by default and you login as "root" with all permissions. This can be confusing and feel insecure if you have previously used a hosting provider where you get a login on a shared database host that is reachable on the internet. On Jumpstarter the MySQL database is private. This means that it can only be reached from inside the project, so our security model does rely on the MySQL user authentication system. In Jumpstarter the MySQL database is simply an extension of the file system and by running it locally we enable minimal latency while maximizing security and simplicity.
+The database on Jumpstarter does not have a password by default and you login as "root" with all permissions. This can be confusing and feel insecure if you have previously used a hosting provider where you get a login on a shared database host that is reachable on the internet. On Jumpstarter the MySQL database is private. This means that it can only be reached from inside the project, so our security model does not rely on the MySQL user authentication system. In Jumpstarter the MySQL database is simply an extension of the file system and by running it locally we enable minimal latency while maximizing security and simplicity.
 
 Even though MySQL is only accessible from inside the project you can still access it externally by tunneling in first over SSH. Many graphical clients have built in support for this, making it a breeze to use. In those clients you generally first have to enter the SSH details and after that the MySQL authentication details when you connect.
 
