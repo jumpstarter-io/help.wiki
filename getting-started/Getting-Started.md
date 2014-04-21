@@ -109,7 +109,7 @@ We recommend you to use a sFTP client called [Filezilla](https://filezilla-proje
 5. FileZilla: Navigate to _/var/www_
 6. FileZilla: Upload or download files
 
-You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account.
+You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account. GitHub has a [guide for generating SSH keys](https://help.github.com/articles/generating-ssh-keys). 
 
 [Back to top](#top)
 
