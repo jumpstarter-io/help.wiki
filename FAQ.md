@@ -1,8 +1,5 @@
 ## Domain Names
 
-
-### Is it possible to run Ruby on Rails using jumpstarter?
-
 ### How do I point my existing domain name to Jumpstarter?
 In this example we will use mydomain.com as an example.
 
