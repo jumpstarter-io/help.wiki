@@ -253,5 +253,5 @@ SSH keys allows you to do just that. It's a way of authenticating logins without
 
 ## Team Collaboration
 
-### Can I add any email address to my project team?
+### Can I invite my team members as collaborators to my project?
 Sure you can! Read more about how to add team members to your projects in our [Getting Started Guide](https://github.com/jumpstarter-io/api/wiki/Getting-Started#wiki-collaboration-inviting-team-members)
