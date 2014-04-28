@@ -88,16 +88,20 @@ Almost. You may buy domains using [iWantMyName](https://iwantmyname.com). By pur
 ### What are requests?
 Our plans are based on requests. Requests are http requests. Each HTML, Javascript, CSS and Image file for example are requests. Requests is not the same as visits or page views. Every pageview generates a number of request depending on how you've built your site. There are many ways to lower your requests without losing any content, which will make your website faster too!
 
+Check out [this blog post](http://blog.jumpstarter.io/what-are-requests) for more explanation. 
+
 ### How do I find out how many requests my page makes?
 We're currently working on a tool which will allow you to easily check the number of requests per page for your site. In the meantime, if you'd like to check for yourself, use Inspect Element on your chosen page, and click on the Network tab. You might have to refresh the page to see the data. There will be a number of requests at the bottom - however this includes requests to other websites and outside services as well as your own (for example, there may be requests to Facebook if you have a likes widget on your site). To check which requests are for your site, you need to only count those which start with a /
 
 ### If my page has 5 requests, does it count as 5 for every view?
-Most requests will be visitors who have already loaded other pages, or been to your website recently. As all modern browsers cache, it won't reload those assets again, so only the new assets will count.
+If it is a unique visitor to your site, then it will count as 5 requests. However, all modern browsers cache many of the assets on your site, so if a visitor has already looked at another page on your site, or has been to your site recently, it will only request the assets which are new or which can't be cached.
 
 ### Why are your plans based on requests? 
 Our goal is to be a cost-efficient solution with a fair pricing model. Here's why we think requests are a good measurement:
 - You as a developer should not have to focus on servers, but on creating great things. That’s why we consciously decided to step away from the model of server based attributes such as RAM, CPUs, Traffic etc in our pricing. We will make sure you get the resources you need, without you ever having to worry.
 - A well optimised page or a very simple blog will have less requests than a page that is loading a lot of images and files. We want to encourage people to optimize their sites and use CDNs and cacheing for static content. This will speed up the web site and the result will be a better experience for your visitors, higher ranking on search engines, higher conversions and so on. 
+
+We have more explanation in [this blog post](http://blog.jumpstarter.io/what-are-requests).
 
 ### What happens if I get a traffic spike. Do I have to pay extra?
 If you get a temporary traffic spike, such as from publications, we would not charge you extra. We want you to be in the spotlight, and to succeed. However if you were exceeding your requests EVERY month, then we'd ask you to upgrade.
