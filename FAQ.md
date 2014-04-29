@@ -73,7 +73,7 @@ This means you need to configure the domain to point towards Jumpstarter:
 
 Login to the control panel of your DNS provider (most likely the place where you bought the domain) and create a CNAME record for the domain
 
-    CNAME domains.jumpstarter.io
+    CNAME onjumpstarter.io
 
 Check Jumpstarter again to see the status of the domain, a green checkmark will indicate that it has been successfully configured
 
