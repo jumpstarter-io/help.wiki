@@ -1,5 +1,4 @@
 [Wiki Startpage](Home) *|*
-[[Getting started]] *|*
 [[FAQ]] *|* [[Contact Us]] *|* [Blog][blog] *|* [Website][website] *|* Copyright &copy; 2013-2014 Jumpstarter AB
 
 [blog]: http://blog.jumpstarter.io
