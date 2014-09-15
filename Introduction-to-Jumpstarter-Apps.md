@@ -13,7 +13,7 @@ Building your application for Jumpstarter also removes the need to
 build your own payment solution since all subscriptions and in-app-purchases
 can be made through Jumpstarter.
 
-### Our Vision of an App
+**Our Vision of an App**
 
 All apps in our marketplace undergoes a review process where attention is paid to code quality, visual appeal, originality, usability, price, value for the end user and mobile friendliness. This is important for everyone since we want your application to only be associated with other high quality apps.
 
@@ -22,7 +22,7 @@ that you can't just port WordPress without making any additions to it if there a
 
 Your app needs to have a product identity that is different from it's components, i.e. you can make a WordPress app that has a unique theme or a set of plug-ins that makes it different from others.
 
-### Traditional approach vs Jumpstarter approach
+**Traditional approach vs Jumpstarter approach**
 
 The main architectural difference on Jumpstarter is the fact that each subscribing user get their own instance of your app automatically and near instant. Each of your
 customers will have their own hardware, their own database etc that is
