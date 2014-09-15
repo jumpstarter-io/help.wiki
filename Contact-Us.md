@@ -1,8 +1,11 @@
+[[/images/logo-jumpstarter.jpg]]
+
 Our goal is to make it super simple to get in touch with us. We are here for you if you need help and we love to hear what you think about our service. Below you'll find our preferred channels depending on the topic.
 
-## Support
 
-If you have any questions, feedback or if you need help then the best way is to use the support tab inside our client or simply drop us an email at [team@jumpstarter.io][email]
+| [Jumpstarter Sub-Reddit](http://reddit.com/r/jumpstarterio) | [Developer Chat](http://www.hipchat.com/gPUhk9xRK) | [Email] |              
+|----------------------------|---------------------------------|---------------------------------|
+| Join our forum for the latest updates and discussions. | Get a quick answer from our dev team or other developers on our live chat. | Email us for longer specific questions. |
 
 ##Twitter
 
