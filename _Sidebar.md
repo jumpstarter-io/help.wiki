@@ -20,3 +20,6 @@
 - [Submit for review](Introduction-to-Jumpstarter-Apps#submit)
 - [Hardware](Introduction-to-Jumpstarter-Apps#hardware)
 - [Revenue Sharing](Introduction-to-Jumpstarter-Apps#revshare)
+
+**Need help?**  
+- [[Contact Us]]
