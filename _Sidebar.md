@@ -2,7 +2,7 @@
 
 **[Jumpstarter Introduction](Introduction-to-Jumpstarter-Apps)**
 
-- [Introduction](Introduction-to-Jumpstarter-Apps#intro)
+- [Introduction](Introduction-to-Jumpstarter-Apps)
 - [Building Apps](Introduction-to-Jumpstarter-Apps#apps)  
 	- [Assembly](Introduction-to-Jumpstarter-Apps#assembly)
 	- [Snapshots](Introduction-to-Jumpstarter-Apps#snapshot)
