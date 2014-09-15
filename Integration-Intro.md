@@ -165,7 +165,7 @@ because if it does not validate you can't snapshot your assembly and
 the rules are very strict.
 
 What can you can put here is extensively described on its own page
-[config.js](config.js) put the problem is not what you can put but 
+[config.json](config.json) put the problem is not what you can put but 
 what you have to put here.
 
 1.  You have to have at least one portal.
