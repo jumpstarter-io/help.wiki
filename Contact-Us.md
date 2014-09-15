@@ -1,5 +1,3 @@
-[[/images/logo-jumpstarter.jpg]]
-
 Our goal is to make it super simple to get in touch with us. We are here for you if you need help and we love to hear what you think about our service. Below you'll find our preferred channels depending on the topic.
 
 
