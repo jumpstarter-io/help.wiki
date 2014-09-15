@@ -3,15 +3,15 @@
 Jumpstarter Development Introduction
 ====================================
 
-Jumpstarter is the marketplace for web applications, using
+Jumpstarter is the marketplace for web applications, by using
 next-generation hosting technology we bring the convenience and
-availability of mobile apps to users as well as developers.
+availability experienced with mobile apps to the web for users as well as developers.
 
 We provide a platform for users to evaluate and subscribe to your
-applications and we'll help you market your application.
+applications, you will get exposure via our marketplace and we'll help you market your application.
 
 Building your application for Jumpstarter also removes the need to
-build your own payment solution all subscriptions and in-app-purchases
+build your own payment solution since all subscriptions and in-app-purchases
 can be made through Jumpstarter.
 
 Our Vision of an App
