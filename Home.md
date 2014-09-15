@@ -12,7 +12,7 @@ This wiki is a living document for App Developers. Eventually you will find ever
 
 | Building Apps for Jumpstarter          | Getting Started |            
 |----------------------------|---------------------------------|
-| [[Introduction to Jumpstarter Apps]] | [[PHP]] [[NodeJS]] | 
+| [[Introduction to Jumpstarter Apps]] | [[PHP]], [[NodeJS]] | 
 | A must read on how to adapt your code base to Jumpstarter | Hands on guides to different languages and frameworks. |
 
 ##Help and support
