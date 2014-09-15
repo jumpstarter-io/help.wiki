@@ -24,7 +24,7 @@ Your app needs to have a product identity that is different from it's components
 
 **Traditional approach vs Jumpstarter approach**
 
-The main architectural difference on Jumpstarter is the fact that each subscribing user get their own instance of your app automatically and near instant. Each of your
+The main architectural difference on Jumpstarter is the fact that each subscribing user gets their own instance of your app automatically and near instant. Each of your
 customers will have their own hardware, their own database etc that is
 automatically maintained to the latest versions. With our technology
 it is just as easy to maintain thousands customers with their
