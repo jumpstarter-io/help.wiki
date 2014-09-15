@@ -1,4 +1,6 @@
-**[HOME](Home)** > **Jumpstarter introduction**
+**[Home](Home)**
+
+**[Jumpstarter Introduction](Home)**
 
 **Table of Contents**
 
