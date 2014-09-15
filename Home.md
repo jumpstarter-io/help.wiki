@@ -17,12 +17,12 @@ can be made through Jumpstarter.
 Our Vision of an App
 --------------------
 
-All apps in our marketplace undergoes a review process where the Jumpstarter team pays attention to code quality, visual appeal, originality, usability, price, value for the end user and mobile friendliness. This is important for everyone since we want your application to only be associated with other high quality apps.
+All apps in our marketplace undergoes a review process where attention is paid to code quality, visual appeal, originality, usability, price, value for the end user and mobile friendliness. This is important for everyone since we want your application to only be associated with other high quality apps.
 
-We encourage diversity in our marketplace because we want to make it easier for users to choose amongst apps. Therefore it's important that new apps distinguish themselves from existing ones to some degree. This means
+We encourage diversity in our marketplace because we want to make it easier for users to choose among available apps. Therefore it's important that new apps distinguish themselves from existing ones to some degree. This means
 that you can't just port WordPress without making any additions to it if there already is a generic WordPress app.
 
-Your app needs to have a product identity that is different from it's components, this means that you can make a WordPress app that has a unique theme or a set of plug-ins that makes it different from others.
+Your app needs to have a product identity that is different from it's components, i.e. you can make a WordPress app that has a unique theme or a set of plug-ins that makes it different from others.
 
 Traditional approach vs Jumpstarter approach
 --------------------------------------------
