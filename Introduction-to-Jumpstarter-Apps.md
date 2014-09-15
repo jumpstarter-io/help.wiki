@@ -270,22 +270,13 @@ metrics we charge for. Then the user pays for it transparently, as
 long as they are happy with the defaults they will get the exact same
 price as you list.
 
-### Core share
-
-Our computation and working memory hybrid unit, each core share is a
-32th of a modern CPU with 192MB of physical RAM
-
-### Storage
-
-The size of /app/state/, can only be grown by users.
-
-### Disk IO
-
-Storage IO volume in size per month.
-
-### Internet IO
-
-Internet IO volume in size per month.
+| Resource           | Description |
+|----------------------------|---------------------------------|
+| Core share | Our computation and working memory hybrid unit, each core share is a
+32th of a modern CPU with 192MB of physical RAM |
+| Storage | The size of /app/state/, can only be extended by users. |
+| Disk IO | Storage IO volume in size per month. |
+| Internet IO | Internet IO volume in size per month. |
 
 ### Revenue sharing
 
@@ -294,7 +285,3 @@ calculated by taking the listed amount, subtracting the hosting cost
 and then splitting it according to your revenue split ratio. This
 means you have to set the price to account for lost income due to
 hardware costs.
-
-
-
-[website]: http://jumpstarter.io
