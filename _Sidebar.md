@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**[Jumpstarter Introduction](Home)**
+**[Jumpstarter Introduction](Introduction-to-Jumpstarter-Apps)**
 
 **Table of Contents**
 
