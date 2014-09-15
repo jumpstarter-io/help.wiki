@@ -37,12 +37,14 @@ In order to get these properties we had to create a new way to deploy apps that
 your app must adapt to. This does not necessarily mean a lot of
 work, but there are a few things to consider as a developer.
 
+<a name="apps"/>
 ## Building Apps on Jumpstarter
 
 Much of our own internal terminology is leaked to the developers in
 Jumpstarter, this document is about explaining the meaning and keep
 you from falling into pits.
 
+<a name="assembly"/>
 ### The Assembly
 
 When you want to build a Jumpstarter application you need something
@@ -65,6 +67,7 @@ instances* of your apps as you change them.
 All assemblies run on one *core share*, if you need more for testing
 please contact us and we will give you the needed resources.
 
+<a name="snapshot"/>
 ### Snapshots
 
 When the filesystem is modified in the assembly they wont appear in
@@ -74,6 +77,7 @@ the *assembly configuration* to be valid, but we will get to that
 later. Old snapshots that are not required by any app will be
 automatically deleted.
 
+<a name="app"/>
 ### App
 
 Just having an assembly is not enough, it does not contain any of the
@@ -89,6 +93,7 @@ philosophy that lets your WordPress theme app be listed as a WordPress
 app while highlighting how your product distinguishes itself from
 other WordPress apps.
 
+<a name="instance"/>
 ### Instance
 
 In Jumpstarter we like to think of the concept of an *app* as
@@ -114,6 +119,7 @@ Instances will generally only reboot when the user changes the app
 settings or when we are updating our systems or when you have had a
 *release* approved and released.
 
+<a name="test"/>
 ### Test instance
 
 When you integrate your app to Jumpstarter you probably want to try it
@@ -127,7 +133,8 @@ Test instances unlike regular instances can be set to always run the
 latest snapshot of your assembly. When this is the case they will
 reboot everytime you create a new snapshot.
 
-### Inside Filesystem
+<a name="fs"/>
+### Inside the Jumpstarter Filesystem
 
 The filesystem in the assembly is a standard Arch Linux installation
 with a few quirks, you don’t have root access and most of it is
@@ -136,6 +143,7 @@ mounted as read only.
 When adapting your code to run as a Jumpstarter app you have to follow
 some filesystem conventions.
 
+<a name="code"/>
 ### /app/code/
 
 Simply where you put your app code. This is the part of the filesystem
@@ -144,6 +152,7 @@ here. Inside the instances a snapshot of this path will be mounted as
 read-only rather than the original read-write version available int
 the assembly.
 
+<a name="state"/>
 ### /app/state/
 
 This is where the application can store persistent data, it is a ceph
@@ -161,6 +170,7 @@ For Assemblies it behaves just the same as for instances, however
 during testing you will have to clear the state directory to test the
 initialization.
 
+<a name="init"/><a name="daemons"/>
 ### /app/code/init
 
 As we don’t tell you what stack to use we can't start it for you, so
@@ -190,6 +200,7 @@ daemon is executed and what signal that the init system shall send to
 it when it is time to nicely shutdown. You can add as many daemons as
 you want and they will be individually restarted if they crash.
 
+<a name="config"/>
 ### /app/code/config.json
 
 This is probably the most important Jumpstarter file to get right
@@ -210,6 +221,7 @@ what you have to put here.
 
 3.  You can only add settings for an app-id that is already created.
 
+<a name="env"/>
 ### /app/env.json
 
 This is file is also extremely important, it is only present in
@@ -227,7 +239,8 @@ viritual machine is started so you don't have to monitor it.
 More information and the exact structure is available in the
 [env.json](env.json)
 
-### Stack and system stability
+<a name="techstack"/>
+### Technology Stack and system stability
 
 Because we don't want to break your apps and still be able to upgrade
 our system we made the decision to not guarantee any software except
@@ -243,7 +256,8 @@ dependencies.
 Will list all currently available technologies we have prepared, if
 you need something else contact us at team@jumpstarter.io!
 
-### Releases
+<a name="submit"/>
+### Submit for review
 
 The final step of getting your apps into the marketplace is creating a
 release, submitting it and accepted.
@@ -258,6 +272,7 @@ and the faster it will be accepted or rejected.
 We prefer that you ask a lot of questions over having to reject any
 release, if in doubt ask rather than just submit.
 
+<a name="hardware"/>
 ### Hardware
 
 Because the instances have dedicated hardware they cost a significant
@@ -277,6 +292,7 @@ price as you list.
 | Disk IO | Storage IO volume in size per month. |
 | Internet IO | Internet IO volume in size per month. |
 
+<a name="revshare"/>
 ### Revenue sharing
 
 Knowing how much you will get per month from a subscription can be
