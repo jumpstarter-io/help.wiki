@@ -1,8 +1,6 @@
 **[Home](Home)**
 
 **[Jumpstarter Introduction](Introduction-to-Jumpstarter-Apps)**
-
-**Table of Contents**
-
-- [Edit/Upload files](#edit)  
-	- [Framework WYSIWYG](#wysiwyg)
+- [Introduction](Introduction-to-Jumpstarter-Apps#intro)
+- [Building Apps](Introduction-to-Jumpstarter-Apps#apps)  
+	- [Assembly](Introduction-to-Jumpstarter-Apps#assembly)
