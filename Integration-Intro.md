@@ -164,9 +164,9 @@ This is probably the most important Jumpstarter file to get right
 because if it does not validate you can't snapshot your assembly and
 the rules are very strict.
 
-What can you can put here is extensively described in the
-[API documentation](https://github.com/jumpstarter-io/trail/blob/master/API.md)
-put the problem is not what you can put but what you have to put here.
+What can you can put here is extensively described on its own page
+[config.js](config.js) put the problem is not what you can put but 
+what you have to put here.
 
 1.  You have to have at least one portal.
 
@@ -193,7 +193,7 @@ All apps have to parse this file, but it will never change after the
 viritual machine is started so you don't have to monitor it.
 
 More information and the exact structure is available in the
-[API documentation](https://github.com/jumpstarter-io/trail/blob/master/API.md)
+[env.json](env.json)
 
 Stack and system stability
 --------------------------
