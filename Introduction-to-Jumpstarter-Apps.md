@@ -2,98 +2,66 @@
 <a name="apps"/>
 ## Building Apps on Jumpstarter
 
-Much of our own internal terminology is leaked to the developers in
-Jumpstarter, this document is about explaining the meaning and keep
-you from falling into pits.
+Welcome! Before you get started on your first app it’s important to understand the architecture of Jumpstarter and how to adapt your source code to take advantage of the technology. This does not necessarily mean a lot of work, but there are a few things to consider as a developer. The big difference in Jumpstarter versus building your own SaaS is that on Jumpstarter you can forget the large scale multi-user abstraction. All users will get their own reserved server instance of your application, they all use the same snapshot of your source code while their state is stored on their own server instance. You can push updates in real time to all users. Your source code is also protected, it can’t be viewed, edited or destroyed. This approach has many benefits, e.g. the complexity of building your application is significantly reduced, and your app will be scalable from start. We are determined that this will allow you to spend more time on building great usable apps.
+
+**Important note:** Jumpstarter is not a developer tool. This means that it’s probably more effective to develop the application locally or at a general hosting service before you go through the process of adapting it to Jumpstarter.
+
+###Development -> Review -> Live
+
+[[/images/dev-process.png]]
+
+The process of releasing or updating an app in the App Store can be simplified to three steps. The first step is to deploy the application which includes uploading the source code, taking a snapshot and prepare the app with descriptions, screenshots, icon and a price. Then you submit your release for review where the Jumpstarter Team will take a closer look on your app. Once it is approved you can select when to make it publicly available in the Jumpstarter App Store where users can find it and subscribe to it.
+
+The same goes for releasing an update. First you make changes to your application and submit it for review. Once it’s approved you can push it to all users instantly.
+
+
+
+
 
 <a name="assembly"/>
-### The Assembly
+###Introducing Assembly, Snapshots, Apps and Instances
 
-When you want to build a Jumpstarter application you need something
-that can host your stack and code as you integrate. In Jumpstarter we
-call this the assembly and creating one is your first step. The
-assembly is basically is virtual machine that you have SSH and HTTP
-access to. It will be turned off six hours after you start it but you
-can just start it again at any time. You may have up to three
-assemblies, if you need more contact us and describe what you want to
-do and we can increase this.
+[[/images/building-blocks.png]]
 
-The assembly can be used for many apps, if they share the same stack
-it is highly recommended to build them all in the same one as it
-reduces your required efforts to maintain your stacks.
+To fully understand the process of building an app it’s important to grasp the different Jumpstarter building blocks.
 
-Your changes in the assembly won't be automatically be pushed to your
-customers, you can safely upload new code on and use a *test
-instances* of your apps as you change them.
+**The Assembly**
 
-All assemblies run on one *core share*, if you need more for testing
-please contact us and we will give you the needed resources.
+This is your factory floor where all your application development takes place. It’s actually a virtual machine that you have SSH and HTTP access to. Here you install your technology stack and upload, write and maintain your code.
+
+One Assembly can be used for many apps. This is great if you want to develop many apps that share the same technology stack or share a large part of the source code. If so it’s highly recommended to build all apps in the same Assembly as it reduces your required efforts to maintain your code base.
+
+Your changes in the Assembly won't be automatically be pushed to your customers, you can safely upload or edit your code base. To test the code you can create test instances of your apps whenever you’ve made changes to it.
+
+Important note: An Assembly will be turned off six hours after you start it but you can just start it again at any time. You may have up to two assemblies, if you need more than that you may contact us and describe what you want to do and we can increase the limit. All assemblies run on one core share. If you need more resources for testing please contact us and we will give you more resources.
 
 <a name="snapshot"/>
-### Snapshots
+**Snapshots**
 
-When the filesystem is modified in the assembly they wont appear in
-the apps immediately. First we need a snapshot of the assembly. A
-snapshot it is mostly just a snapshot of the code but it also requires
-the *assembly configuration* to be valid, but we will get to that
-later. Old snapshots that are not required by any app will be
-automatically deleted.
+As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of your current Assembly code base. In order to make a snapshot, your assembly needs to be stopped and your config.json must be existing and valid (but we will get to that later). Old snapshots that are no longer used by any app will be automatically deleted.
 
 <a name="app"/>
-### App
+**App**
 
-Just having an assembly is not enough, it does not contain any of the
-market information that is required to have an app in the
-marketplace. Apps can be created inside the assembly view, there you
-can name, tag line, price etc. In the same assembly you can have many
-apps i.e. a WordPress app and a phpBB. Information about the assembly
-is never leaked to the customers so they would never know.
-
-When you are creating an app that is a derivate work of another app
-you should create it as an extended app. This is part of our market
-philosophy that lets your WordPress theme app be listed as a WordPress
-app while highlighting how your product distinguishes itself from
-other WordPress apps.
+An app is the end product of your work. Just having an assembly is not enough since it does not contain any of the market information that is required to publish it to the App Store. Apps can be created within the assembly in Jumpstarter. An App refers to a snapshot of your assembly, it has a name and contains marketplace information such as description, screenshots, icon, price etc.
 
 <a name="instance"/>
-### Instance
+**Instance**
 
-In Jumpstarter we like to think of the concept of an *app* as
-something that can be cloned into a an *instance*. This is the object
-that the customer owns, in the mobile app world this would be the
-installed version of the *app* in the customers device.
+In Jumpstarter we like to think of the concept of an app as something that can be cloned into an Instance. This is the object that the customer owns, in the mobile app world this would be the installed version of the app in the customers device.
 
-An instance is a much like an assembly, only that it can never modify
-the code that runs on it. When it is created it has nothing in its
-persistent data directory, so that is the first thing the *app* code
-has to set up.
+An Instance is a much like an Assembly, but the difference is that it can never modify the code it runs since it’s using a read only snapshot of your Assembly. Once the Instance is created its persistent data directory `/app/state` (explained later) is empty.
 
-By default they are accessible by everyone over HTTP but only the
-developer can access them using SSH.
+By default all Instances are accessible by everyone over HTTP but only you as a developer can access them using SSH. Instances also defines how much hardware resources that should be reserved, most apps will probably use the minimum, one core share. The customer pays for the recurring costs of having the instance running and they can choose to add more resources than the developer recommends for their instance. By default users are not presented with these values.
 
-Instances also define how much resources they have access to, most
-*apps* will probably use the minimum, one *core share*. The customer
-pays for the recurring costs of having the instance running and can
-choose to use reserve more resources than the developer recommends for
-their instance. By default users are not presented with these values.
-
-Instances will generally only reboot when the user changes the app
-settings or when we are updating our systems or when you have had a
-*release* approved and released.
+Instances will generally only reboot when the user changes the app settings or when we are updating our systems or when you have had a new release approved and published.
 
 <a name="test"/>
-### Test instance
+**Test instance**
 
-When you integrate your app to Jumpstarter you probably want to try it
-out and check the user experience, is when you want a test
-instance. They will appear just as if you have subscribed to your own
-app. Of course they are free however they follow the same rules as
-assemblies, you can only have three and they are automatically
-shutdown after six hours.
+When you integrate your app to Jumpstarter you probably want to try it out and check the user experience. This is when a Test Instance is handy. They will appear just as if you have subscribed to your own app but the big difference is that they are free. However they follow the same rules as assemblies, you can only have two and they are automatically shutdown after three hours.
 
-Test instances unlike regular instances can be set to always run the
-latest snapshot of your assembly. When this is the case they will
-reboot everytime you create a new snapshot.
+Test instances unlike regular instances are set to always run the latest snapshot of your assembly. When you create a new snapshot of your assembly, all of its Test Instances will be rebooted and use that snapshot.
 
 <a name="fs"/>
 ### Inside the Jumpstarter Filesystem
