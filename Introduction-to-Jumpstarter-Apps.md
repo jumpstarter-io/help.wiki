@@ -166,30 +166,23 @@ you need something else contact us at team@jumpstarter.io!
 ### Submit for review
 
 The final step of getting your apps into the marketplace is creating a
-release, submitting it and accepted.
+release and submit it for review. Once it has been approved by the Jumpstarter Team you can choose when to publish it to the App Store.
 
-You must add screenshots, icon and all the other fields for all apps
-you plan to release.
+Please read the App Review Guidelines.
 
-The more information you provide us with about what you have built,
-what components you've used etc. the easier the review will be for us
-and the faster it will be accepted or rejected.
+The more information you provide about what you have built, what components you've used etc. the easier the review will be for us and the faster it will be accepted or rejected.
 
-We prefer that you ask a lot of questions over having to reject any
-release, if in doubt ask rather than just submit.
+We prefer that you ask a lot of questions over having to reject any release, if in doubt ask rather than just submit.
 
 <a name="hardware"/>
 ### Hardware
 
-Because the instances have dedicated hardware they cost a significant
-amount to keep up. While we have a very efficient platform that we
-host them on we can't give the same resources to all apps because the
-need varies too much from app to app and user to user. Our solution to
+Because the instances have dedicated hardware they cost a significant amount to keep running. While we have a very efficient platform that we host them on we can't give the same resources to all apps because the need varies too much from app to app and user to user. Our solution to
 the problem of minimizing wasted hardware and overpaying customers is
 to let you, the developer, set a default reservation in all the
 metrics we charge for. Then the user pays for it transparently, as
 long as they are happy with the defaults they will get the exact same
-price as you list.
+price as your list price.
 
 | Resource           | Description |
 |----------------------------|---------------------------------|
@@ -201,8 +194,8 @@ price as you list.
 <a name="revshare"/>
 ### Revenue sharing
 
-Knowing how much you will get per month from a subscription can be
-calculated by taking the listed amount, subtracting the hosting cost
-and then splitting it according to your revenue split ratio. This
-means you have to set the price to account for lost income due to
-hardware costs.
+On Jumpstarter all users pay a monthly fee for all their apps, a fee that is decided by you once you submit the app. In order for us to allow users to allocate more resources if they need and not affect either your share or ours, we first deduct the cost for the instance before we calculate the revenue share. We are only interested in covering the costs for the hosting, so we don't make any money there.
+
+So, for every user that pays for your app we calculate your share like so: `(Monthly fee - cost for instance) * your share`
+
+To make sure we give all users a grace period in case of e.g. insufficient funds on their card we will bundle and pay your share 30 days after we've collected the money from the users as long as the amount exceeds $100. The money will be paid with bank transfer to your bank account (IBAN number required).
