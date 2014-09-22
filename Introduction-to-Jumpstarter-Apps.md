@@ -157,7 +157,7 @@ This is quite an inconvenience when developing apps, this is why we
 supply statically linked binaries that have no dynamic library
 dependencies.
 
-    $ jumpstarter -Ssy
+    $ jumpstart -Ssy
 
 Will list all currently available technologies we have prepared, if
 you need something else contact us at team@jumpstarter.io!
