@@ -1,5 +1,3 @@
-#Quickstart NodeJS
-
 Open up a terminal on your machine or use PuTTy if you use Windows. Log into your Assembly using the supplied ssh command. It should look something
 like this:
 
