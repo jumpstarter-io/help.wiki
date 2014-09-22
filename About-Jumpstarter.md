@@ -37,4 +37,4 @@ In order to get these properties we had to create a new way to deploy apps that
 your app must adapt to. This does not necessarily mean a lot of
 work, but there are a few things to consider as a developer.
 
-Read more about how to build apps in [Introduction-to-Jumpstarter-Apps]
+Read more about how to build apps in [Introduction to Jumpstarter Apps](Introduction-to-Jumpstarter-Apps)
