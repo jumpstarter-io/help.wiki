@@ -83,13 +83,11 @@ some filesystem conventions.
 
 
 <a name="init"/><a name="daemons"/>
-### /app/code/init
+**Instance Init Script - /app/code/init**
 
-As we don’t tell you what stack to use we can't start it for you, so
-we just execute the file at /app/code/init and you have to make sure
-it starts everything you need for your app to run.
+On Jumpstarter you can decide yourself which technology stack to use. Since we don't know what you are using we can't start everything for you. To solve this, you can define all processes inside `/app/code/init` which will run everytime an Instance starts. This makes sure that everything you need for your app to run starts as it should.
 
-We have a small init system written in Node.js available that is easy
+To make things easier for you we have a small init system written in Node.js available on Github that is easy
 to configure and use right out of the box.
 
 When executed it will read the daemon specification file at
@@ -113,19 +111,18 @@ it when it is time to nicely shutdown. You can add as many daemons as
 you want and they will be individually restarted if they crash.
 
 <a name="config"/>
-### /app/code/config.json
+**The App Settings file - /app/code/config.json**
 
 This is probably the most important Jumpstarter file to get right
 because if it does not validate you can't snapshot your assembly and
 the rules are very strict.
 
 What can you can put here is extensively described on its own page
-[config.json](config.json) put the problem is not what you can put but 
-what you have to put here.
+[config.json](config.json). These conditions applies:
 
 1.  You have to have at least one portal.
 
-2.  When you put in settings you can't remove them or change them, you
+2.  Once you add app specific settings you can't remove them or change them, you
     can only extend them. For example you can add more values in a
     select but not remove it. This means you have to be careful about
     what you add, we recommend trying all settings on a separate app
@@ -134,16 +131,13 @@ what you have to put here.
 3.  You can only add settings for an app-id that is already created.
 
 <a name="env"/>
-### /app/env.json
+**The App environment details - /app/env.json**
 
 This is file is also extremely important, it is only present in
-instances and it the only way your common code base can determine what
-app this instance is supposed to run. It also contains information
-about the customer and a shared secret that is used in the
+Instances. It contains information about the customer and a shared secret that is used in the
 authenticated portal system.
 
-This file also contains the users chosen values for the
-configurations.
+This file also contains the users chosen values for the configurations.
 
 All apps have to parse this file, but it will never change after the
 viritual machine is started so you don't have to monitor it.
