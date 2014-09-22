@@ -157,10 +157,10 @@ This is quite an inconvenience when developing apps, this is why we
 supply statically linked binaries that have no dynamic library
 dependencies.
 
-    $ jumpstart -Ssy
+By using the command `jumpstart` you can install and update the available technology stacks. Read more about the [jumpstart command](jumpstart command).
 
-Will list all currently available technologies we have prepared, if
-you need something else contact us at team@jumpstarter.io!
+
+If you need a technology stack that is not provided please contact us at team@jumpstarter.io.
 
 <a name="submit"/>
 ### Submit for review
@@ -168,7 +168,7 @@ you need something else contact us at team@jumpstarter.io!
 The final step of getting your apps into the marketplace is creating a
 release and submit it for review. Once it has been approved by the Jumpstarter Team you can choose when to publish it to the App Store.
 
-Please read the App Review Guidelines.
+Please read the [App Review Guidelines](App Review Guidelines).
 
 The more information you provide about what you have built, what components you've used etc. the easier the review will be for us and the faster it will be accepted or rejected.
 
