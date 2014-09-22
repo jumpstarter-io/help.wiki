@@ -1,5 +1,3 @@
-#Jumpstart
-
 Jumpstart is the package manager for the Jumpstarter platform. This command enables you as a developer to install our pre-packaged binaries as needed.
 
 ##First steps
