@@ -157,7 +157,7 @@ This is quite an inconvenience when developing apps, this is why we
 supply statically linked binaries that have no dynamic library
 dependencies.
 
-By using the command `jumpstart` you can install and update the available technology stacks. Read more about the [jumpstart command](jumpstart command).
+By using the command `jumpstart` you can install and update the available technology stacks. Read more about the [jumpstart command](jumpstart).
 
 
 If you need a technology stack that is not provided please contact us at team@jumpstarter.io.
