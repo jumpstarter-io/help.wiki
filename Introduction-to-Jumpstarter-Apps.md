@@ -73,32 +73,14 @@ mounted as read only.
 When adapting your code to run as a Jumpstarter app you have to follow
 some filesystem conventions.
 
-<a name="code"/>
-### /app/code/
 
-Simply where you put your app code. This is the part of the filesystem
-that gets snapshotted, everything your app needs has to be
-here. Inside the instances a snapshot of this path will be mounted as
-read-only rather than the original read-write version available int
-the assembly.
+| Path           | Description |
+|----------------------------|---------------------------------|
+| `/app/code/` <a name="code"/> | Simply where you put your app code. This is the part of the filesystem that gets snapshotted, everything your app needs has to be here. Inside the Instances a Snapshot of this path will be mounted as read-only rather than the original read-write version available in the Assembly. |
+| `/app/state/` <a name="state"/> | This is where the application can store persistent data, it is a ceph RBD volume with high replication. It is very unlikely that we will ever lose any of your customers data. We recommend the usage of file backed databases here. In a new instance this directory will be empty so the app has to set it up the first run.<br/> This data is owned by the customer and they will have the means to extract it as it is represented on the disk, this means you can’t put anything here that you don’t have the rights to publish or parts of your application that should remain secret.<br/> For Assemblies it behaves just the same as for instances, however during testing you will have to clear the state directory to test the initialization.|
 
-<a name="state"/>
-### /app/state/
 
-This is where the application can store persistent data, it is a ceph
-RBD volume with high replication. It is very unlikely that we will
-ever lose any of your customers data. We recommend the usage of file
-backed databases here. In a new instance this directory will be empty
-so the app has to set it up the first run.
 
-In the case of an instance this data is owned by the customer and they
-will have the means to extract it as it is represented on the disk,
-this means you can’t put anything here that you don’t have the rights
-to publish or parts of your application that should remain secret.
-
-For Assemblies it behaves just the same as for instances, however
-during testing you will have to clear the state directory to test the
-initialization.
 
 <a name="init"/><a name="daemons"/>
 ### /app/code/init
