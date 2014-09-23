@@ -165,7 +165,7 @@ If you want to use something that is not available from `jumpstart` you can
 compile it yourself and put it in your container. However it will not be
 accepted in the review process if it is found to load any library not located
 in /app/code. This can be achieved by statically linking in at least libc, or equivalent.
-And making sure that the standard safe paths for libs, `/lib` `/usr/libs` etc are not
+And making sure that the standard safe paths for libs, `/lib` `/usr/lib` etc are not
 considered.
 
 Since that is something you probably don't want to do you can also contact us at 
