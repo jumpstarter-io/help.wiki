@@ -149,18 +149,27 @@ More information and the exact structure is available in the
 ### Technology Stack and system stability
 
 Because we don't want to break your apps and still be able to upgrade
-our system we made the decision to not guarantee any software except
-that we supply a working Linux-kernel. This means you can’t rely on
-dynamic linking to the root-system, your apps must be self contained.
+our system we made the decision to not guarantee a working user space.
+We guarantee that the Linux kernel is working, filesystems and sytem 
+calls will always work. We do not currently guarantee any form of libc,
+or other system call wrapping libraries.
 
 This is quite an inconvenience when developing apps, this is why we
 supply statically linked binaries that have no dynamic library
 dependencies.
 
-By using the command `jumpstart` you can install and update the available technology stacks. Read more about the [jumpstart command](jumpstart).
+By using the command `jumpstart` you can install and update the available 
+technology stacks. Read more about the [jumpstart command](jumpstart).
 
+If you want to use something that is not available from `jumpstart` you can
+compile it yourself and put it in your container. However it will not be
+accepted in the review process if it is found to load any library not located
+in /app/code. This can be achieved by statically linking in at least libc, or equivalent.
+And making sure that the standard safe paths for libs, `/lib` `/usr/libs` etc are not
+considered.
 
-If you need a technology stack that is not provided please contact us at team@jumpstarter.io.
+Since that is something you probably don't want to do you can also contact us at 
+team@jumpstarter.io and we can look into providing it through `jumpstart`.
 
 <a name="submit"/>
 ### Submit for review
