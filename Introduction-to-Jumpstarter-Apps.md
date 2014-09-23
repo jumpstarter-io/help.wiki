@@ -195,7 +195,7 @@ price as your list price.
 
 | Resource           | Description |
 |----------------------------|---------------------------------|
-| Core share | Our computation and working memory hybrid unit, each core share is a 32th of a modern CPU with 192MB of physical RAM |
+| Core share | Our computation and working memory hybrid unit, each core share is a 32th of a modern CPU with 160MB of physical RAM |
 | Storage | The size of /app/state/, can only be extended by users. |
 | Disk IO | Storage IO volume in size per month. |
 | Internet IO | Internet IO volume in size per month. |
