@@ -122,7 +122,7 @@ What can you can put here is extensively described on its own page
 
 1.  You have to have at least one portal.
 
-2.  Once you add app specific settings you can't remove them or change them, you
+2.  Once you add a setting you can't remove them or change them, you
     can only extend them. For example you can add more values in a
     select but not remove it. This means you have to be careful about
     what you add, we recommend trying all settings on a separate app
