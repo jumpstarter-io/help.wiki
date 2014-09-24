@@ -86,6 +86,10 @@ Open `/app/code/daemons.json` with your favourite text editor (via terminal you 
 
 (Press Ctrl+x then y, then Enter to save the file and exit nano)
 
+Start the init script again:
+
+    $ /app/code/init
+
 ###Testing the installation
 
 Navigate to your assembly's url by clicking the link on the assembly overview page. It should now show a phpinfo page.
