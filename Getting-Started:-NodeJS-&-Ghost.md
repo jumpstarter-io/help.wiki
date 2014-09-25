@@ -8,7 +8,7 @@ Without an Assembly we can't do much at all, create a new one and call it "trail
 Log into your Assembly using the supplied ssh command. It should look something
 like this:
 
-    $ ssh cjlrs-trlzz@ssh.jumpstarter.io
+    $ ssh trlzz@ssh.jumpstarter.io
 
 Now we can install a stack to run our project, the easiest way to get a
 functioning stack is to install it using our package manager. But first we need
@@ -20,8 +20,8 @@ Now we are ready to install node.js
 
     $ jumpstart -S nodejs
 
-The easiest way to run the daemons is to use our init-system, it is resident in
-this repo (`trail`), so we clone it to an reasonable path
+The easiest way to run the daemons is to use our init-system, it resides in
+the Jumpstarter repo `trail`, so we clone it to an reasonable path
 
     $ git clone https://github.com/jumpstarter-io/trail.git /app/code/trail
 
