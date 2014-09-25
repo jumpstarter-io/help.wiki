@@ -76,7 +76,7 @@ Open `/app/code/daemons.json` with your favourite text editor (via terminal you 
 
 The Jumpstarter arcitechture divides the code base and the state into one read-only and one writable location. All your code should reside in `/app/code` and your state in `/app/state` where you will keep i.e. file uploads and your database. We recommend you to use SQLite instead of MySQL and in order to do so we need to install a SQLite plugin.
 
-    $ git clone https://github.com/daniel-marklund/sqlite-plugin-wordpress.git /app/code/src/wp-content/plugins/sqlite-integration
+    $ git clone https://github.com/jumpstarter-io/wp-sqlite-integration.git /app/code/src/wp-content/plugins/sqlite-integration
     
 According to the read me file of the plugin we need to copy the db.php file to the wp-content folder in order for it to work.
 
