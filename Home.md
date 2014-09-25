@@ -9,7 +9,7 @@ This wiki is a living document for App Developers. Eventually you will find ever
 
 | Building Apps for Jumpstarter          | Getting Started |            
 |----------------------------|---------------------------------|
-| [[Introduction to Jumpstarter Apps]] | [PHP](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP), [NodeJS](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-NodeJS), [WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress), [Ghost](https://github.com/jumpstarter-io/trail/blob/master/node-ghost.md) | 
+| [[Introduction to Jumpstarter Apps]] | [PHP](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP), [NodeJS](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-NodeJS), [WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress), [Ghost](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-NodeJS-&-Ghost) | 
 | A must read on how to adapt your code base to Jumpstarter | Hands on guides to different languages and frameworks. |
 
 ##Help and support
