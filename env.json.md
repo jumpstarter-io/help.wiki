@@ -1,9 +1,12 @@
 #env.json
-When an instance of the app is started the file /app/env.json contains a lot of valueble information that wont change without the instance being restarted. It contains information about the user, the instance and the app. In addition to all the values of the available settings.
 
-The app has to honor the settings made in assembly and app.
+When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that wont change without the instance being restarted. It contains information about the user, the instance and the app. In addition to all the values of the available settings.
 
-## Example
+The app should honor the settings made by the user.
+
+The `env.json` file is also available in the assembly with a more basic set of data for testing purposes.
+
+## Instance Example
     { 
       "ident": { 
         "user": { 
@@ -21,7 +24,7 @@ The app has to honor the settings made in assembly and app.
       },
       "settings": {
         "core": {
-          "auto-domain": "rss.onjumpstarter.io",
+          "auto-domain": "example.jump.st",
           "user-domains": ["rss.example.org"],
           "internet-access": true
         },
@@ -30,3 +33,23 @@ The app has to honor the settings made in assembly and app.
       }
     }
 
+## Assembly Example 
+
+{
+  "ident": {
+    "user": {
+      "email": "jenny@example.org", 
+      "name": "Jenny Doe" 
+    },
+    "assembly": {
+      "id": "rssfdr"
+    }
+  },
+  "settings": {
+    "core": {
+      "auto-domain": "example.jump.st",
+      "user-domains": [],
+      "internet-access": true
+    }
+  }
+}
