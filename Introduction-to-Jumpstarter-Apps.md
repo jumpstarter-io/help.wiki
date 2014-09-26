@@ -133,11 +133,7 @@ What can you can put here is extensively described on its own page
 <a name="env"/>
 **The App environment details - /app/env.json**
 
-This is file is also extremely important, it is only present in
-Instances. It contains information about the customer and a shared secret that is used in the
-authenticated portal system.
-
-This file also contains the users chosen values for the configurations.
+This is file is important, it's used in instances to automatically configure the application when it starts. It contains information about the customer, application and a shared secret that is used in the authenticated portal system. This file also contains the users chosen values for the configurations. It's also available in the assembly for testing with more basic set of information available.
 
 All apps have to parse this file, but it will never change after the
 viritual machine is started so you don't have to monitor it.
