@@ -35,21 +35,21 @@ The `env.json` file is also available in the assembly with a more basic set of d
 
 ## Assembly Example 
 
-{
-  "ident": {
-    "user": {
-      "email": "jenny@example.org", 
-      "name": "Jenny Doe" 
-    },
-    "assembly": {
-      "id": "rssfdr"
+    {
+      "ident": {
+        "user": {
+          "email": "jenny@example.org", 
+          "name": "Jenny Doe" 
+        },
+        "assembly": {
+          "id": "rssfdr"
+        }
+      },
+      "settings": {
+        "core": {
+          "auto-domain": "example.jump.st",
+          "user-domains": [],
+          "internet-access": true
+        }
+      }
     }
-  },
-  "settings": {
-    "core": {
-      "auto-domain": "example.jump.st",
-      "user-domains": [],
-      "internet-access": true
-    }
-  }
-}
