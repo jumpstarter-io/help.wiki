@@ -110,26 +110,6 @@ daemon is executed and what signal that the init system shall send to
 it when it is time to nicely shutdown. You can add as many daemons as
 you want and they will be individually restarted if they crash.
 
-<a name="config"/>
-**The App Settings file - /app/code/config.json**
-
-This is probably the most important Jumpstarter file to get right
-because if it does not validate you can't snapshot your assembly and
-the rules are very strict.
-
-What can you can put here is extensively described on its own page
-[config.json](config.json). These conditions applies:
-
-1.  You have to have at least one portal.
-
-2.  Once you add a setting you can't remove them or change them, you
-    can only extend them. For example you can add more values in a
-    select but not remove it. This means you have to be careful about
-    what you add, we recommend trying all settings on a separate app
-    before putting them in your published app.
-
-3.  You can only add settings for an app-id that is already created.
-
 <a name="env"/>
 **The App environment details - /app/env.json**
 
