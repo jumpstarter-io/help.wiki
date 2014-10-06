@@ -14,7 +14,6 @@
 	- [/app/state](Introduction-to-Jumpstarter-Apps#state)
 	- [/app/code/init](Introduction-to-Jumpstarter-Apps#init)
 	- [daemons.json](Introduction-to-Jumpstarter-Apps#daemons)
-	- [config.json](Introduction-to-Jumpstarter-Apps#config)
 	- [env.json](Introduction-to-Jumpstarter-Apps#env)
 - [Technology Stack & System](Introduction-to-Jumpstarter-Apps#techstack)
 - [Submit for review](Introduction-to-Jumpstarter-Apps#submit)
