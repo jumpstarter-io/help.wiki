@@ -1,34 +1,48 @@
 #env.json
 
-When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that wont change without the instance being restarted. It contains information about the user, the instance and the app. In addition to all the values of the available settings.
+When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that won't change without the instance being restarted. It contains information about the user, the instance and the app in addition to all the values of the available settings.
+
+The `env.json` file is created when the instance is started and the contents will be defined by the following configurations:
+
+* [Portals](https://github.com/jumpstarter-io/help/wiki/App-Portals)
+* [Settings](https://github.com/jumpstarter-io/help/wiki/App-Settings)
+* [Extra env](https://github.com/jumpstarter-io/help/wiki/App-Extra-Environment)
 
 The app should honor the settings made by the user.
 
-The `env.json` file is also available in the assembly with a more basic set of data for testing purposes.
+The `env.json` file is also available in the assembly with a more basic set of data for testing purposes where the main difference is that the assembly env does not contain any app information.
 
 ## Instance Example
     { 
       "ident": { 
         "user": { 
           "email": "jenny@example.org", 
-          "name": "Jenny Doe" 
+          "name": "Jenny Doe",
+          "login_url": "https://jumpstarter.io/reflected-login"
         }, 
-        "instance": { 
+        "container": { 
           "id": "rssfdr",
-          "sess": "baadf00d123abc1234",
-          "trial": false
+          "session_key": "baadf00d123abc1234",
+          "trial": false,
+          "is_assembly": false
         }, 
         "app": { 
-          "id": "fddzzz"
-        } 
+          "id": "fddzzz",
+          "extra_env": {"theme": "sometheme1"}
+        }
       },
       "settings": {
         "core": {
           "auto-domain": "example.jump.st",
-          "user-domains": ["rss.example.org"],
+          "user-domains": [
+            {
+          	  "name": "rss.example.org",
+          	  "preferred": true,
+          	  "secure": false
+          	}
+          ],
           "internet-access": true
         },
-        "assembly": {"feedtitle": "Cookie Recepies"},
         "app": {"panellabel": "Cookie Sources"}
       }
     }
@@ -39,10 +53,14 @@ The `env.json` file is also available in the assembly with a more basic set of d
       "ident": {
         "user": {
           "email": "jenny@example.org", 
-          "name": "Jenny Doe" 
+          "name": "Jenny Doe",
+          "login_url": "https://jumpstarter.io/reflected-login"
         },
-        "assembly": {
-          "id": "rssfdr"
+        "container": { 
+          "id": "rssfdr",
+          "session_key": "baadf00d123abc1234",
+          "trial": false,
+          "is_assembly": true
         }
       },
       "settings": {
