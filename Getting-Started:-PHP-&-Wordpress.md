@@ -53,10 +53,12 @@ We also want to integrate Wordpress with Jumpstarter so we remove the installer,
 
 This plugin requires that `js-init.php` should run before Wordpress starts so it can run auto install and environment sync before the blog/theme can be accessed. This can be done through `init.js` as we will now show.
 
-We must also set some configuration required by Jumpstarter in `wp-config.php`. Open it and insert the following:
+We must also set some configuration required by Jumpstarter in `wp-config.php`. Open it and insert the following **at the top of the file**:
 
     define('DISALLOW_FILE_MODS', true);
     define('DB_DIR', "/app/state/wp-db");
+
+If you do not insert the above config at the top it may be inserted below the `require_once(ABSPATH . 'wp-settings.php');` which will cause the install to fail as the constants are declared too late.
 
 The `DISALLOW_FILE_MODS` configuration is important and enforced as it makes no sense to allow end users to modify their files and upload themes and plugins as it breaks the "app" abstraction. It would also fail since the Wordpress files are not writable. The `DB_DIR` is where the database should be installed. This directory can simply be deleted in the assembly if you want to test it with a clean slate. If the folder does not exist the Jumpstarter plugin assumes Wordpress has not been installed.
 
@@ -126,7 +128,7 @@ Save and go to the app "Portals" tab. Wordpress is recommended to have the follo
         }
     ]
 
-Save and go to the app "Status" tab. Wait for it to start and then press "New Test Instance" and "Actions" -> "View in Browser". You should be taken to a new Wordpress blog with the "twentythirteen" theme.
+Save and go to the app "Status" tab. Press "New Test Instance" and wait for it to start. Then go to "Actions" -> "View in Browser". You should be taken to a new Wordpress blog with the "twentythirteen" theme.
 
 Now we try to login as an admin, go to `/wp-login.php` on the site. You should see a "Login with Jumpstarter" link in the login form. Using it should trigger a feature we'd like to call "reflected login". It uses your Jumpstarter session to authenticate the app owner and allows the user to go to the admin panel with a single click. When you are logged in, log out so you can test logging in from Jumpstarter instead with "Portals".
 
