@@ -7,11 +7,6 @@ Supporting app defined settings is a huge benefit for the developers as they cou
 
 The user can also enjoy changing these properties in an interface the user is familiar with as it’s consistent over all her apps. 
 
-
-IMPORTANT! Once a setting is approved in the review/release system it can only be extended, not changed. This means that forto multiple choice settings you can add new options but not change old ones. Simple settings such as string or boolean inputs can't be changed at all.
-
-
-
 ### Settings Data Types
 Settings are defined using a small but powerful set of types that have consistent presentation in the apps panel. All types share a common base structure, depending on type additional fields may be required.
 
