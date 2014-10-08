@@ -38,12 +38,12 @@ Important note: An Assembly will be turned off six hours after you start it but 
 <a name="snapshot"/>
 **Snapshots**
 
-As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of the current code base in your Assembly. In order to make a snapshot, your assembly needs to be stopped and your config.json must be existing and valid (but we will get to that later). Old snapshots that are no longer used by any app will be automatically deleted.
+As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of the current code base in your Assembly. Old snapshots that are no longer used by any app will be automatically deleted.
 
 <a name="app"/>
 **App**
 
-An app is the end product of your work. Just having an assembly is not enough since it does not contain any of the market information that is required to publish it to the App Store. Apps can be created within the assembly in Jumpstarter. An App refers to a snapshot of your assembly, it has a name and contains marketplace information such as description, screenshots, icon, price etc.
+An app is the end product of your work. Just having an assembly is not enough since it does not contain any of the market information that is required to publish it to the App Store. Apps can be created under the assembly in Jumpstarter and contain all of the published information such as title, screenshots and price.
 
 <a name="instance"/>
 **Instance**
@@ -85,41 +85,10 @@ some filesystem conventions.
 <a name="init"/><a name="daemons"/>
 **Instance Init Script - /app/code/init**
 
-On Jumpstarter you can decide yourself which technology stack to use. Since we don't know what you are using we can't start everything for you. To solve this, you can define all processes inside `/app/code/init` which will run everytime an Instance starts. This makes sure that everything you need for your app to run starts as it should.
+On Jumpstarter you can decide yourself which technology stack to use. Since we don't know what you are using we can't start everything for you. To solve this, you can define all processes inside `/app/code/init` which will run every time an Instance starts. This makes sure that everything you need for your app to run starts as it should.
 
-To make things easier for you we have a small init system written in Node.js available on Github that is easy
-to configure and use right out of the box.
+To make things easier for you we have a small init system written in Node.js available on Github in our trail repository. It is easy to configure and use right out of the box.
 
-When executed it will read the daemon specification file at
-
-    /app/code/daemons.json
-
-The format of the file is a simple JSON structure:
-
-    {
-        "daemon1": {
-            "pre_exec": ["/bin/echo", "several", "arguments"],
-            "exec": ["/bin/bash", "-c" "\"nc, "-l", "8080", "<", "outofservice.html\""],
-            "exit_signal": "SIGTERM"
-        }
-    }
-
-You can specify a command that will run before the daemon is started,
-useful for setting up /app/code/state/ and tmp directories. How the
-daemon is executed and what signal that the init system shall send to
-it when it is time to nicely shutdown. You can add as many daemons as
-you want and they will be individually restarted if they crash.
-
-<a name="env"/>
-**The App environment details - /app/env.json**
-
-This is file is important, it's used in instances to automatically configure the application when it starts. It contains information about the customer, application and a shared secret that is used in the authenticated portal system. This file also contains the users chosen values for the configurations. It's also available in the assembly for testing with more basic set of information available.
-
-All apps have to parse this file, but it will never change after the
-viritual machine is started so you don't have to monitor it.
-
-More information and the exact structure is available in the
-[env.json](env.json)
 
 <a name="techstack"/>
 ### Technology Stack and system stability
