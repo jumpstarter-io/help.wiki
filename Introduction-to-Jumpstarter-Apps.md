@@ -38,7 +38,7 @@ Important note: An Assembly will be turned off six hours after you start it but 
 <a name="snapshot"/>
 **Snapshots**
 
-As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of your current Assembly code base. In order to make a snapshot, your assembly needs to be stopped and your config.json must be existing and valid (but we will get to that later). Old snapshots that are no longer used by any app will be automatically deleted.
+As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of the current code base in your Assembly. In order to make a snapshot, your assembly needs to be stopped and your config.json must be existing and valid (but we will get to that later). Old snapshots that are no longer used by any app will be automatically deleted.
 
 <a name="app"/>
 **App**
