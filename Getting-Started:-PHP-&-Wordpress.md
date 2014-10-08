@@ -29,7 +29,7 @@ The Jumpstarter repository `trail` contains `init.js`, so we clone it into `/app
 
 Clone the latest version of WordPress:
 
-    $ git clone -b 4.0-branch https://github.com/WordPress/WordPress.git /app/code/src
+    $ git clone --depth=1 -b 4.0-branch https://github.com/WordPress/WordPress.git /app/code/src
 
 It is recommended to use [sqlite](http://www.sqlite.org/) as the database. We can use the [Wordpress SQLite Integration Plugin](https://wordpress.org/plugins/sqlite-integration/installation/) for this. We follow the install instructions:
 
