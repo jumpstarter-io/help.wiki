@@ -4,7 +4,6 @@ Welcome to **Jumpstarter** - the App Store for the Web.
 
 This wiki is a living document for App Developers. Eventually you will find everything you need to know here. If this is the first time you hear about Jumpstarter we recommend you to visit our [website](http://jumpstarter.io) for a proper introduction.
 
-
 ##Quick navigation
 
 | Building Apps for Jumpstarter          | Getting Started |            
