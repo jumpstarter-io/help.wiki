@@ -5,7 +5,7 @@ Jumpstarter portals makes life easier for your user as they can immediately trav
 A portal can also be authenticated. This causes a secure token to be posted to the page which should be validated by your application. This allows the user to login with a single click and you to build simple apps that doesn't need a user/password and registration system. You can also integrate with [reflected login](#reflected-login) to allow users to authenticate from the app itself with a single click.
 
 ###Portal Object
-The portal object is defined thusly:
+The portal object is defined like this:
 
     {
         "label": string(1-64), 
