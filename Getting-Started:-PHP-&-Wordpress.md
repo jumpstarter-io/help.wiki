@@ -1,9 +1,9 @@
 This is a quickstart guide that will show you the bare minimum for creating
-a Wordpress theme based app in Jumpstarter.
+a WordPress theme based app in Jumpstarter.
 
 ## Assembly
 
-Without an Assembly we can't do much at all, create a new one and call it "Wordpress".
+Without an Assembly we can't do much at all, create a new one and call it "WordPress".
 
 Open up a terminal on your machine or use PuTTy if you are on Windows. Log into your Assembly using the supplied ssh command. It should look something like this:
 
@@ -13,7 +13,7 @@ Now we can install a stack to run our project, the easiest way to get a function
 
     $ jumpstart -Sy
 
-Now we are ready to install php-fpm and nginx so we can run Wordpress:
+Now we are ready to install php-fpm and nginx so we can run WordPress:
 
     $ jumpstart -S php5 nginx
 
@@ -41,17 +41,17 @@ It is recommended to use [sqlite](http://www.sqlite.org/) as the database. We ca
 
 Note that we will let all users of the theme app use the same wp-config.php, this is not a problem. The only thing we actually need to change is the Authentication Unique keys. Go to this URL (https://api.wordpress.org/secret-key/1.1/salt/), copy it and replace the lines in the wp-config file. Save the file and exit.
 
-### Integrating Wordpress with Jumpstarter
+### Integrating WordPress with Jumpstarter
 
 The Jumpstarter arcitechture divides the code base and the state into one read-only and one writable volume. All your code should reside in `/app/code` and your state in `/app/state` where you will keep i.e. file uploads and your database.  This means that `/app/code` will not be writable when your app runs as a real instance and uploads (pictures, etc) to `/app/code/src/wp-content/uploads` will fail. We must therefore redirect uploads to the state volume instead with the following symlink:
 
     $ ln -s /app/state/uploads /app/code/src/wp-content/uploads
 
-We also want to integrate Wordpress with Jumpstarter so we remove the installer, allow users to login directly from Jumpstarter, force the app specific theme to be used, etc. The easiest way to do that is to use the official [Jumpstarter Wordpress plugin](https://github.com/jumpstarter-io/wp-jumpstarter):
+We also want to integrate WordPress with Jumpstarter so we remove the installer, allow users to login directly from Jumpstarter, force the app specific theme to be used, etc. The easiest way to do that is to use the official [Jumpstarter WordPress plugin](https://github.com/jumpstarter-io/wp-jumpstarter):
 
     $ git clone https://github.com/jumpstarter-io/wp-jumpstarter.git /app/code/src/wp-content/plugins/jumpstarter
 
-This plugin requires that `js-init.php` should run before Wordpress starts so it can run auto install and environment sync before the blog/theme can be accessed. This can be done through `init.js` as we will now show.
+This plugin requires that `js-init.php` should run before WordPress starts so it can run auto install and environment sync before the blog/theme can be accessed. This can be done through `init.js` as we will now show.
 
 We must also set some configuration required by Jumpstarter in `wp-config.php`. Open it and insert the following **at the top of the file**:
 
@@ -60,11 +60,11 @@ We must also set some configuration required by Jumpstarter in `wp-config.php`. 
 
 If you do not insert the above config at the top it may be inserted below the `require_once(ABSPATH . 'wp-settings.php');` which will cause the install to fail as the constants are declared too late.
 
-The `DISALLOW_FILE_MODS` configuration is important and enforced as it makes no sense to allow end users to modify their files and upload themes and plugins as it breaks the "app" abstraction. It would also fail since the Wordpress files are not writable. The `DB_DIR` is where the database should be installed. This directory can simply be deleted in the assembly if you want to test it with a clean slate. If the folder does not exist the Jumpstarter plugin assumes Wordpress has not been installed.
+The `DISALLOW_FILE_MODS` configuration is important and enforced as it makes no sense to allow end users to modify their files and upload themes and plugins as it breaks the "app" abstraction. It would also fail since the WordPress files are not writable. The `DB_DIR` is where the database should be installed. This directory can simply be deleted in the assembly if you want to test it with a clean slate. If the folder does not exist the Jumpstarter plugin assumes WordPress has not been installed.
 
 ### Daemonization using init.js
 
-Now we have to set up the init-script to start php-fpm and nginx so Wordpress works, we will use `init.js` as previously mentioned. We just link it so it runs as init when the instance starts:
+Now we have to set up the init-script to start php-fpm and nginx so WordPress works, we will use `init.js` as previously mentioned. We just link it so it runs as init when the instance starts:
 
     $ ln -s /app/code/trail/init.js /app/code/init
 
@@ -97,11 +97,11 @@ Now we change `daemons.json` so it will start our stack instead. Run `cat > /app
         }
     }
 
-If you've followed the steps above you should now be able to run the init script which should successfully install and start Wordpress:
+If you've followed the steps above you should now be able to run the init script which should successfully install and start WordPress:
 
     $ /app/code/init
 
-You should see a print out from the `js-init.php` script successfully installing and setting up Wordpress. While it's running, go ahead and visit the assembly in the browser, just follow the link on the assembly page. Wordpress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
+You should see a print out from the `js-init.php` script successfully installing and setting up WordPress. While it's running, go ahead and visit the assembly in the browser, just follow the link on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
 
 ## Creating and testing the app 
 
@@ -113,7 +113,7 @@ The official Jumpstarter plugin you installed uses meta data called "extra envir
         "theme": "twentythirteen"
     }
 
-Save and go to the app "Portals" tab. Wordpress is recommended to have the following portals:
+Save and go to the app "Portals" tab. WordPress is recommended to have the following portals:
 
     [
         {
@@ -128,12 +128,12 @@ Save and go to the app "Portals" tab. Wordpress is recommended to have the follo
         }
     ]
 
-Save and go to the app "Status" tab. Press "New Test Instance" and wait for it to start. Then go to "Actions" -> "View in Browser". You should be taken to a new Wordpress blog with the "twentythirteen" theme you specified in the extra environment.
+Save and go to the app "Status" tab. Press "New Test Instance" and wait for it to start. Then go to "Actions" -> "View in Browser". You should be taken to a new WordPress blog with the "twentythirteen" theme you specified in the extra environment.
 
 Now we try to login as an admin, go to `/wp-login.php` on the site. You should see a "Login with Jumpstarter" link in the login form. Using it should trigger a feature we'd like to call "reflected login". It uses your Jumpstarter session to authenticate the app owner and allows the user to go to the admin panel with a single click. When you are logged in, log out so you can test logging in from Jumpstarter instead with "Portals".
 
 Go back to the test instance list for your new app and click "Actions" -> "Visit Instance Page". Here you can see how the app will look like for a subscribed user and test the portals as well. Using the "Admin" portal should immediately log you into the admin interface with a single click.
 
-While logged in as the admin you should have a look at the theme section. The Jumpstarter plugin overrides the theme selection so not even super admins can change the theme or display other themes. As a theme developer this example shows the power of the platform. You only need to maintain a single assembly for Wordpress with all your themes installed, you can then create a large number of apps in this assembly with the specific theme configured via the "Extra Environment" and sell them individually. You can also update Wordpress once in your assembly and deploy that update to all your apps and subscribers at the same time.
+While logged in as the admin you should have a look at the theme section. The Jumpstarter plugin overrides the theme selection so not even super admins can change the theme or display other themes. As a theme developer this example shows the power of the platform. You only need to maintain a single assembly for WordPress with all your themes installed, you can then create a large number of apps in this assembly with the specific theme configured via the "Extra Environment" and sell them individually. You can also update WordPress once in your assembly and deploy that update to all your apps and subscribers at the same time.
 
 Have fun!
