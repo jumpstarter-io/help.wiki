@@ -43,7 +43,7 @@ The `env.json` file is also available in the assembly with a more basic set of d
           ],
           "internet-access": true
         },
-        "app": {"panellabel": "Cookie Sources"}
+        "app": {"panel_label": "Cookie Sources"}
       }
     }
 
