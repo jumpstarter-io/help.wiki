@@ -122,7 +122,7 @@ team@jumpstarter.io and we can look into providing it through `jumpstart`.
 The final step of getting your apps into the marketplace is creating a
 release and submit it for review. Once it has been approved by the Jumpstarter Team you can choose when to publish it to the App Store.
 
-Please read the [App Review Guidelines](App Review Guidelines).
+Please read our guidelines here [Submit an app to Jumpstarter](Submit an app to Jumpstarter).
 
 The more information you provide about what you have built, what components you've used etc. the easier the review will be for us and the faster it will be accepted or rejected.
 
