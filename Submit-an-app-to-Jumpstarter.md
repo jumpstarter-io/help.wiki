@@ -13,7 +13,6 @@ To guide you through this process we've made a checklist to improve your chances
 3. **Add a longer description.** This is additional information where you can be more detailed, make a list of features etc. This will only be visible in the app landing page.
 4. **Upload an app icon.** 200x200 pixels, png. Transparent is ok.
 5. **Upload 2-3 screenshots** Recommended size: 600x500. Png.
-6. **Review the app landing page**
 7. **Set a monthly price for your subscription**
 8. **Set number of days your app can be on trial** - 0-7 days.
 9. **Set the default size for every new server instances**. Recommended settings are. 1 core share, 500 MB in storage.
