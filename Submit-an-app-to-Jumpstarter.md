@@ -16,7 +16,7 @@ To guide you through this process we've made a checklist to improve your chances
 7. **Set a monthly price for your subscription**
 8. **Set number of days your app can be on trial** - 0-7 days.
 9. **Set the default size for every new server instances**. Recommended settings are. 1 core share, 500 MB in storage.
-10. **Submit your app for review** - Make sure to include the snapshot and the app you want to submit, write a review message to our team when necessary.
+10. **Submit your app for review** - Include the app you want to submit, write a review message to our team when necessary.
 11. **Cross your fingers, sit back and await the decision from the Jumpstarter team.**
 
 When your app is accepted you have the final decision to when to make it available for end users to buy it, this is done by clicking the "Launch this app" button available in the review message. We have a lot of good ideas on how to maximize the chances of success for your application in our launch guide.
