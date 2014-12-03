@@ -7,15 +7,15 @@ To guide you through this process we've made a checklist to improve your chances
 **Checklist**
 
 1. **Test your app** - Make sure to test your app thoroughly.
-2. **Name your app** - [RULE]
-3. **Add a tagline** - [RULE]
-2. **Add a short description** - We recommend a description that is about 300-600 characters long. [Preview 1] [Preview 2]
-3. **Add a longer description.** Here you can be more specific, make a list of freatures etc. [Preview 1]
+2. **Name your app** - The name should not be longer than 50 characters (white-spaces are allowed), try to avoid numbers and special characters if possible, it shall be humanly readable and not contain any offensive language.
+3. **Add a tagline** - The tagline should be descriptive and give the user an understanding of what the app will do. It should not be longer than 60 characters.
+2. **Add a short description** - We recommend a description that is about 300-600 characters long. It will be displayed on the app landing page and in the Jumpstarter signup form.
+3. **Add a longer description.** This is additional information where you can be more detailed, make a list of features etc. This will only be visible in the app landing page.
 4. **Upload an app icon.** 200x200 pixels, png. Transparent is ok.
-5. **Upload 2-3 screenshots** Recommended size: 600x500. Png. [Preview 1]
+5. **Upload 2-3 screenshots** Recommended size: 600x500. Png.
 6. **Review the app landing page**
 7. **Set a monthly price for your subscription**
-8. **Set number of days your app can be trialed for free** - 0-7 days.
+8. **Set number of days your app can be on trial** - 0-7 days.
 9. **Set the default size for every new server instances**. Recommended settings are. 1 core share, 500 MB in storage.
 10. **Submit your app for review** - Make sure to include the snapshot and the app you want to submit, write a review message to our team when necessary.
 11. **Cross your fingers, sit back and await the decision from the Jumpstarter team.**
