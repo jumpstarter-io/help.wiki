@@ -4,7 +4,7 @@ Well, now it's time to test your app and then add some app details so we can gen
 
 To guide you through this process we've made a checklist to improve your chances to get the app approved as soon as possible.
 
-**Checklist**
+**Guidelines**
 
 1. **Test your app** - Make sure to test your app thoroughly.
 2. **Name your app** - The name should not be longer than 50 characters (white-spaces are allowed), try to avoid numbers and special characters if possible, it shall be humanly readable and not contain any offensive language.
