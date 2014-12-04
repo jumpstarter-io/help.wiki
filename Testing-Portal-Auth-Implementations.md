@@ -10,7 +10,7 @@ _Note that the numbers are indeed in bits, not bytes._
     y = randomly generated salt for cookie (256b)
     e = big endian encoded unix epoch expire time in seconds (64b)
 
-The last steps in the auth token creation is concatenating the values e, y and x and then using sha256 to produce the token "h".
+The last steps in the auth token creation is concatenating the values e, y and x and then using sha256 to produce the token _z_.
 
     z = sha256(e || y || x) (576b)
 
@@ -23,9 +23,9 @@ _*The session id, x, is a shared secret that is readable in [/app/env.json]_
 
 * Copy the value in /app/env.json at path: _ident.container.session_key_
 
-This will give you the session key for the assembly container (x in the token specification)
+This will give you the session key for the assembly container (_x_ in the token specification)
 
-While at the assembly page open up the developer console and issue the following command:
+While at the assembly page open up the developer console in your browser and issue the following command:
 
 ```javascript
     jsapi("/assembly/create-auth-token").call({asm_id: "<asm_id>"}, function(rsp) { console.log(rsp.result); });
@@ -36,11 +36,11 @@ The result of this call will look something like this:
     
     0000000054806bc7f60b3fe8bcbc1052a34cda8027987b61439699b9b133f359944948e0618247597ef271423e3bda45694591843ee1af6ee144019e57687e69e42e775b7f16ed2a
 
-which is the auth token.
+which is the auth token _z_.
 
 _Note that this token only will be valid for 20 seconds or so, so keep that in mind when testing._
 
-At this point you will have _x_ and _z_ and should be able to at use them to test your auth mechanism.
+At this point you will have _x_ (from /app/env.json) and _z_ and should be able to at use them to test your auth mechanism.
 
 ##Reference implementation in PHP
 
@@ -71,6 +71,35 @@ function js_auth_verify($x, $z) {
         return false;
     // Final authorization.
     return ($h === $h_challenge);
+}
+
+function js_get_env() {
+    static $env = null;
+    if ($env === null) {
+        $env = json_decode(file_get_contents("/app/env.json"), true);
+        if (!is_array($env))
+            throw new Exception("failed to read js env");
+    }
+    return $env;
+}
+
+function js_auth_get_x() {
+    $json = js_get_env();
+    return $json["ident"]["container"]["session_key"];
+}
+
+function do_portal_auth() {
+    // make sure that we received a token
+    if (!isset($_POST["jumpstarter-auth-token"]))
+        return;
+    // fetch the token
+    $z = $_POST["jumpstarter-auth-token"];
+    // fetch the session key
+    $x = js_auth_get_x();
+    if (!js_auth_verify($x, $z))
+        die("Could not authenticate");
+    // if we got here we have authenticated the user
+    // TODO: setup session
 }
 ```
     
