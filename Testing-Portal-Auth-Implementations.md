@@ -38,7 +38,7 @@ The result of this call will look something like this:
 
 which is the auth token _z_.
 
-_Note that this token only will be valid for 20 seconds or so, so keep that in mind when testing._
+_Note that this token only will be valid for 20 seconds, so keep in mind that when testing the expiry time check might have to be disabled._
 
 At this point you will have _x_ (from /app/env.json) and _z_ and should be able to at use them to test your auth mechanism.
 
