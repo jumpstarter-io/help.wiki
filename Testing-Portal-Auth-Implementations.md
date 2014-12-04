@@ -1,4 +1,4 @@
-Testing the portal authentication method for languages that aren't supported on the Jumpstarter platform can be a bit of a hassle and this small guide aims to make the process a bit more clear.
+Testing the portal authentication mechanism for languages that aren't supported on the Jumpstarter platform can be a bit of a hassle and this small guide aims to make the process a bit more clear.
 
 ## Auth token specification
 
