@@ -31,18 +31,18 @@ Portals are defined on the app level and consist of an array of portal objects. 
 will define two portals whereof the first will point to the site root of the current app and the second will use the portal auth mechanism to validate the user.
     
 ###Portal Auth Mechanism
-When auth is not turned on the portal will simply make a GET-request to the path. When it is on it will be a form POST-request instead which contains the hexencoded authentication cookie in a field named `jumpstarter-auth-token`. The app must verify that the cookie is indeed from Jumpstarter by using the verification algorithm. Reference implementations exist in the [Jumpstarter trail](https://github.com/jumpstarter-io/trail) repository. 
+When auth is not turned on the portal will simply make a GET-request to the path. When it is on it will be a form POST-request instead which contains the hexencoded authentication cookie in a field named `jumpstarter-auth-token`. The app must verify that the cookie is indeed from Jumpstarter by using the verification algorithm. A reference implementation can be found [here](https://github.com/jumpstarter-io/help/wiki/Testing-Portal-Auth-Implementations#reference-implementation-in-php).
 
 The algorithm is very simple and trustworthy. On the jumpstarter side we prepare the following values:
 
 * x* = randomly generated session id for instance 
 * y = randomly generated salt for cookie 
 * e = big endian encoded 64b unix epoch expire time in seconds 
-* h = hmac: sha256(e || y || x)
+* z = hmac: sha256(e || y || x)
 
 _*The session id, x, is a shared secret that is readable in [/app/env.json](https://github.com/jumpstarter-io/help/wiki/env.json) at `ident.container.session_key`_
 
-This produces a cookie comprised of the concatenation of e, y and h. By recalculating h and comparing the values it can be verified that the useragent is trusted by someone who knows the secret x.
+This produces a cookie comprised of the concatenation of e, y and h. By recalculating z and comparing the values it can be verified that the useragent is trusted by someone who knows the secret x.
 
 ###Reflected login
 Reflected login is a mechanism that allows you as a developer to add a link on the authentication page of your app which when clicked will authenticate the user via Jumpstarter and then use the portal auth mechanism to verify the user in the app.
