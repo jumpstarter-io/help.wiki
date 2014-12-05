@@ -6,9 +6,11 @@ If you follow these guidelines you will improve your chances to get the app appr
 
 **Landing page and signup page**
 
-Apart from code quality and usability we also pay a lot of attention to the app details (description, screenshots etc) that you have provided. Because once your app is accepted and launched, the quality of your app landing page is of high importance. This is the place where your potential customer decides if they want to try/buy the app or not. It's also important from an SEO perspective.
+Apart from code quality and usability we also pay a lot of attention to the app details (description, screenshots etc) that you have provided. Because once your app is accepted and launched, the quality of your app landing page is of high importance. This is the place where your potential customer decides if they want to try/buy the app or not. It's also important from a Social Sharing and SEO perspective.
 
 Please have a look at the following screenshots to get a better understanding of how your app will be presented on Jumpstarter.
+
+
 
 **Guidelines**
 
