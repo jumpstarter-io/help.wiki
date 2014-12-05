@@ -22,8 +22,8 @@ Signup Page  | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thu
 1. **Test your app** - Make sure to test your app thoroughly.
 2. **Name your app** - The name should not be longer than 50 characters (white-spaces are allowed), try to avoid numbers and special characters if possible, it shall be humanly readable and not contain any offensive language.
 3. **Add a tagline** - The tagline should be descriptive and give the user an understanding of what the app will do. It should not be longer than 60 characters.
-2. **Add a short description** - We recommend a description that is about 300-600 characters long. It will be displayed on the app landing page and in the Jumpstarter signup form.
-3. **Add a longer description.** This is additional information where you can be more detailed, make a list of features etc. This will only be visible in the app landing page.
+2. **Add a short description** - We recommend a description that is about 300-600 characters long. It will be displayed on the [app landing page](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-details.png) and the [app signup page](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-details.png).
+3. **Add a longer description.** This is additional information where you can be more detailed, make a list of features etc. This will only be visible in the [app landing page](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-details.png).
 4. **Upload an app icon.** 200x200 pixels, png. Transparent is ok.
 5. **Upload 2-3 screenshots** Recommended size: 600x500. Png.
 7. **Set a monthly price for your subscription**
