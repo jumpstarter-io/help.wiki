@@ -12,10 +12,10 @@ Please have a look at the following screenshots to get a better understanding of
 
 Page  | Explanation | Example
 ------------- | ------------- | -------------
-Landing Page  | [[/images/thumb-app-landing-details.png]] | [[/images/thumb-app-landing-example.png]]
-Signup Page  | [[/images/thumb-app-signup-details.png]] | [[/images/thumb-app-signup-example.png]]
+Landing Page  | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-landing-details.png">](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-details.png) | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-landing-example.png">](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-example.png)
+Signup Page  | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-signup-details.png">](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-details.png) | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-signup-example.png">](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-example.png)
 
-[<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-signup-details.png">](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-details.png)
+
 
 **Guidelines**
 
