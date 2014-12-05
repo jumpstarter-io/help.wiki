@@ -32,6 +32,6 @@ Signup Page  | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thu
 10. **Submit your app for review** - Include the app you want to submit, write a review message to our team when necessary.
 11. **Cross your fingers, sit back and await the decision from the Jumpstarter team.**
 
-When your app is accepted you have the final decision to when to make it available for end users to buy it, this is done by clicking the "Launch this app" button available in the review message. We have a lot of good ideas on how to maximize the chances of success for your application in our launch guide.
+When your app is accepted you have the final decision of when to make it available for end users to buy it, this is done by clicking the "Launch this app" button available in the review message. We have a lot of good ideas on how to maximize the chances of success for your application in our launch guide.
 
 If your app is rejected, don't worry. We will always provide you with reasons and guidance on how to proceed to get your app accepted.
