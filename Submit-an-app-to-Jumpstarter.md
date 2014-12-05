@@ -15,7 +15,7 @@ Page  | Explanation | Example
 Landing Page  | [[/images/thumb-app-landing-details.png]] | [[/images/thumb-app-landing-example.png]]
 Signup Page  | [[/images/thumb-app-signup-details.png]] | [[/images/thumb-app-signup-example.png]]
 
-[<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-signup-details.png">](https://github.com/jumpstarter-io/help/wiki/images/app-signup-details.png)
+[<img src="https://github.com/jumpstarter-io/help/wiki/images/thumb-app-signup-details.png">](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-details.png)
 
 **Guidelines**
 
