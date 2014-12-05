@@ -10,6 +10,11 @@ Apart from code quality and usability we also pay a lot of attention to the app 
 
 Please have a look at the following screenshots to get a better understanding of how your app will be presented on Jumpstarter.
 
+Page  | Explanation | Example
+------------- | ------------- | -------------
+App Landing Page  | Content Cell | Content Cell
+App Signup Page  | Content Cell | Content Cell
+
 
 
 **Guidelines**
