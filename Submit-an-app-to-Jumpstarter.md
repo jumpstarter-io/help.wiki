@@ -2,7 +2,13 @@ So you've created an assembly, uploaded all your code, you've taken a snapshot a
 
 Well, now it's time to test your app and then add some app details so we can generate a Jumpstarter App landing page for you. You should also choose a monthly price for you app and decide how large the default server instance should be. Once that is done you can submit your app for review, and once accepted you will be able to start selling your app as a service.
 
-To guide you through this process we've made a checklist to improve your chances to get the app approved as soon as possible.
+If you follow these guidelines you will improve your chances to get the app approved faster.
+
+**Landing page and signup page**
+
+Apart from code quality and usability we also pay a lot of attention to the app details (description, screenshots etc) that you have provided. Because once your app is accepted and launched, the quality of your app landing page is of high importance. This is the place where your potential customer decides if they want to try/buy the app or not. It's also important from an SEO perspective.
+
+Please have a look at the following screenshots to get a better understanding of how your app will be presented on Jumpstarter.
 
 **Guidelines**
 
