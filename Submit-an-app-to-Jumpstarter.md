@@ -12,8 +12,8 @@ Please have a look at the following screenshots to get a better understanding of
 
 Page  | Explanation | Example
 ------------- | ------------- | -------------
-App Landing Page  | Content Cell | Content Cell
-App Signup Page  | Content Cell | Content Cell
+Landing Page  | Content Cell | Content Cell
+Signup Page  | Content Cell | Content Cell
 
 
 
