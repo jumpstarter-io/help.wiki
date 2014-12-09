@@ -25,7 +25,7 @@ Signup Page  | [<img src="https://github.com/jumpstarter-io/help/wiki/images/thu
 2. **Add a short description** - We recommend a description that is about 300-600 characters long. It will be displayed on the [app landing page](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-details.png) and the [app signup page](https://github.com/jumpstarter-io/help/wiki/images/app-signup-page-details.png).
 3. **Add a longer description.** This is additional information where you can be more detailed, make a list of features etc. This will only be visible in the [app landing page](https://github.com/jumpstarter-io/help/wiki/images/app-landing-page-details.png).
 4. **Upload an app icon.** 200x200 pixels, png. Transparent is ok.
-5. **Upload 2-3 screenshots** Recommended size: 600x500. Png.
+5. **Upload 2-3 screenshots** Recommended size: 650x400. Png.
 7. **Set a monthly price for your subscription**
 8. **Set number of days your app can be on trial** - 0-7 days.
 9. **Set the default size for every new server instances**. Recommended settings are. 1 core share, 500 MB in storage.
