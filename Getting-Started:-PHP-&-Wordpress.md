@@ -53,7 +53,8 @@ We also want to integrate WordPress with Jumpstarter so we remove the installer,
 
 This plugin requires that `js-init.php` should run before WordPress starts so it can run auto install and environment sync before the blog/theme can be accessed. This can be done through `init.js` as we will now show.
 
-We must also set some configuration required by Jumpstarter in `wp-config.php`. Open it 
+We must also set some configuration required by Jumpstarter in `wp-config.php`. Open it with your favorite editor, eg. nano
+
     nano /app/code/src/wp-config.php 
 
 And insert the following **at the top of the file**:
