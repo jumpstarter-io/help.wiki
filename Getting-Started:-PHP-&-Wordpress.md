@@ -105,7 +105,17 @@ If you've followed the steps above you should now be able to run the init script
 
     $ /app/code/init
 
-You should see a print out from the `js-init.php` script successfully installing and setting up WordPress. While it's running, go ahead and visit the assembly in the browser, just follow the link on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
+You should see a print out from the `js-init.php` script successfully installing and setting up WordPress. You will likely get the following alerts in the console:
+
+    [nginx] <div style="position: absolute; margin-top: 250px; width: 700px; border: .5px dashed rgb(0, 0, 0);"><p style="margin: 10px;">Your webserver doesn't seem to be Apache. So the database directory access restriction by the .htaccess file may not function. We strongly recommend that you should restrict the access to the directory /app/state/wp-db/ in some other way.</p></div>
+
+This is harmless because /app/state/wp-db/ is not in the web root (/app/code/src/) and can thus not be accessed remotely.
+
+    [nginx] nginx: [alert] could not open error log file: open() "/var/log/nginx/error.log" failed (2: No such file or directory)
+
+This is also an harmless alert. Nginx is trying to open the hard coded deafult log file before it has loaded it's configuration file that redirects errors to `STDERR`. Unfortunately this alert is impossible to disable (we tried) since it's printed before the configuration is even read.
+
+While the init script is running, go ahead and visit the assembly in the browser, just follow the link on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
 
 ## Creating and testing the app 
 
