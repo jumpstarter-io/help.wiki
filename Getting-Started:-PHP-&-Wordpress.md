@@ -109,7 +109,7 @@ You should see a print out from the `js-init.php` script successfully installing
 
     [nginx] <div style="position: absolute; margin-top: 250px; width: 700px; border: .5px dashed rgb(0, 0, 0);"><p style="margin: 10px;">Your webserver doesn't seem to be Apache. So the database directory access restriction by the .htaccess file may not function. We strongly recommend that you should restrict the access to the directory /app/state/wp-db/ in some other way.</p></div>
 
-This is harmless because /app/state/wp-db/ is not in the web root (/app/code/src/) and can thus not be accessed remotely.
+This is harmless because `/app/state/wp-db/` is not in the web root (`/app/code/src/`) and can thus not be accessed remotely.
 
     [nginx] nginx: [alert] could not open error log file: open() "/var/log/nginx/error.log" failed (2: No such file or directory)
 
