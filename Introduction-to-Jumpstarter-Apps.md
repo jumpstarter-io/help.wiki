@@ -148,8 +148,8 @@ price as your list price.
 <a name="revshare"/>
 ### Revenue sharing
 
-On Jumpstarter all users pay a monthly fee for all their apps, a fee that is decided by you once you submit the app. In order for us to allow users to allocate more resources if they need and not affect either your share or ours, we first deduct the cost for the instance before we calculate the revenue share. We are only interested in covering the costs for the hosting, so we don't make any money there.
+On Jumpstarter all users pay a monthly fee for all their apps, a fee that is decided by you once you submit the app. In order for us to allow users to allocate more resources if they need and not affect either your share or ours, we first deduct the hardware cost for the instance before we calculate the revenue share. We are only interested in covering the costs for the hosting, so we don't make any money there.
 
-So, for every user that pays for your app we calculate your share like so: `(Monthly fee - cost for instance) * your share`
+So, for every user that pays for your app we calculate your share like so: `(Monthly app price - Fixed hardware cost) * Your share`
 
 To make sure we give all users a grace period in case of e.g. insufficient funds on their card we will bundle and pay your share 30 days after we've collected the money from the users as long as the amount exceeds $100. The money will be paid with bank transfer to your bank account (IBAN number required).
