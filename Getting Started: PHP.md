@@ -3,6 +3,11 @@ like this:
 
     $ ssh trlzz@ssh.jumpstarter.io
 
+Now we can install a stack to run our project, the easiest way to get a functioning stack is to install it using our package manager. But first we need to get the repo database:
+
+    $ jumpstart -Sy
+
+
 Now we can install a stack to run our project, the easiest way to get a
 functioning stack is to install it using our package manager:
 
