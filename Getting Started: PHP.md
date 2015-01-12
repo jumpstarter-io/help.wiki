@@ -8,8 +8,7 @@ Now we can install a stack to run our project, the easiest way to get a function
     $ jumpstart -Sy
 
 
-Now we can install a stack to run our project, the easiest way to get a
-functioning stack is to install it using our package manager:
+Now we are ready to install php-fpm and nginx:
 
     $ jumpstart -Sy php5 nginx
 
