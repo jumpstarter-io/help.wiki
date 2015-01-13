@@ -115,7 +115,7 @@ This is harmless because `/app/state/wp-db/` is not in the web root (`/app/code/
 
 This is also an harmless alert. Nginx is trying to open the hard coded deafult log file before it has loaded it's configuration file that redirects errors to `STDERR`. Unfortunately this alert is impossible to disable (we tried) since it's printed before the configuration is even read.
 
-While the init script is running, go ahead and visit the assembly in the browser, just follow the link on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
+While the init script is running, go ahead and visit the assembly in the browser by following the "HTTP link" on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
 
 ## Creating and testing the app 
 
