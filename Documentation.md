@@ -2,7 +2,7 @@ The documentation is a work in progress we try to keep it up to date with our fa
 
 You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it covers much that is not yet covered here.
 
-| Page |   |
+| Page | Description |
 |------|----|
 | [App Settings](App-Settings) | The settings you can put in the app page |
 | [App Extra Environment](App-Extra-Environment) | App specific static extensions to env.json |
