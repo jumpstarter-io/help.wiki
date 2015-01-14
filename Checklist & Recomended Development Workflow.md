@@ -14,6 +14,6 @@
 14. `Jumpstarter` Create a test instance to see how your app will run when a user installs your app.
 15. `Browser & Terminal` Do extensive testing. Go back to step 9 if you need to make changes.
 16. `Browser & Terminal` Visit an instance page for one of your test instances to simulate how users will experience your app (Portals, settings and domains).
-17. `Jumpstarter` Enter your Marketplace Details according to our Guidelines, upload screenshots, an app icon and select a price. Read more.
-18. `Jumpstarter` Submit a release of your app.
+17. `Jumpstarter` Enter your Marketplace Details according to our Guidelines, upload screenshots, an app icon and select a price. [Follow our guidelines](Submit an app to Jumpstarter).
+18. `Jumpstarter` Submit your app for review.
 19. `Jumpstarter` Congratulations! Your app is under review.
