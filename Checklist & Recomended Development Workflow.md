@@ -1,9 +1,9 @@
 1. `Wiki` [Read our introduction](Introduction To Jumpstarter Apps).
-2. `Jumpstarter' Create an assembly - this will be your factory floor where all development takes place. Many apps can use the same assembly (E.g. Wordpress is an assembly that can have many Theme apps).
-3. `Terminal` SSH into your assembly by using your Terminal or PuTTy if you are on Windows.
-4. `Terminal` Run the jumpstart command to install your technology stack.
+2. `Jumpstarter` Create an assembly - this will be your factory floor where all development takes place. Many apps can use the same assembly (E.g. Wordpress is an assembly that can have many Theme apps).
+3. `Terminal` SSH into your assembly by using your Terminal or [PuTTy](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) if you are on Windows.
+4. `Terminal` Run the [jumpstart command](jumpstart) to install your technology stack.
 5. `Terminal` Create an init script or use the one provided in Trail.
-6. `Terminal/FTP client` Upload your code to /app/code/src. Use Git or (S)FTP.
+6. `Terminal/FTP client` Upload your code to [/app/code/src](Introduction To Jumpstarter Apps#Inside the Jumpstarter Filesystem). Use Git or (S)FTP.
 7. `Source code` Make sure your state (i.e. database) and user uploaded content will be stored in /app/state. Configure your application to use these paths or create symlinks.
 8. `Jumpstarter` Make sure your Assembly is running.
 9. `Terminal` Run your technology stack by typing /app/code/init. This starts the server and your technology stack. Use Ctrl+C to stop it. Remember: Unlike instances the init in your assembly needs to be started and stopped manually.
