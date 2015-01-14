@@ -1,6 +1,6 @@
 [[/images/logo-jumpstarter.jpg]]
 
-## Jumpstarter Introduction
+## Jumpstarter
 
 Jumpstarter is the marketplace for web applications. We want to make it easier for you to sell and distribute web apps to thousands of people, without managing anything else but your own code. The end user experience mimics what we’ve come to love on mobile. Running an instance of your web application on Jumpstarter will be as easy as pressing a button. Except this time it’s on the web, and available instantly. 
 
