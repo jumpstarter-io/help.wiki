@@ -1,8 +1,8 @@
 This page documents the best practices when developing Jumpstarter apps that must be capable of sending email.
 
-## Signing up for an Email Relay
+## Signing up for an Email SMTP Relay
 
-Sending email in contemporary systems is more restricted than it was 15 years ago. Most email delivery providers aggressively combat spam and it has become the norm simply reject email sent from untrusted peers that don't follow a long list of requirements. **To send email reliably today you need an email relay** that is whitelisted and implements the complex infrastructure that is required.
+Sending email in contemporary systems is more restricted than it was 15 years ago. Most email delivery providers aggressively combat spam and it has become the norm simply reject email sent from untrusted peers that don't follow a long list of requirements. **To send email reliably today you need an email SMTP relay** that is whitelisted and implements the complex infrastructure that is required.
 
 Jumpstarter does not (and will likely never) provide an email relay service. This is because we believe in doing few things well, not doing many things poorly. Some other services we don't provide is lawn mowing and piano lessons.
 
