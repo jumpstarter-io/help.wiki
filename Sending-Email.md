@@ -14,11 +14,11 @@ Here are two great email relay services we recommend that can be used for free i
 After you have signed up you should look for the SMTP details. The information you are looking for is:
 
 * SMTP Host (e.g. smtp.mandrillapp.com)
-* SMTP Port (e.g. 587)
+* SMTP Port (e.g. 465)
 * SMTP Username (e.g. user@example.org)
 * SMTP Password (e.g. myapikey1234567)
 
-The port should not be 25 as this port is blocked by firewall in Jumpstarter (and on most networks) and it's generally a bad idea to use non-encrypted connections anyway.
+The port should not be 25 as this port is blocked by firewall in Jumpstarter (and on most networks) and it's generally a bad idea to use non-encrypted connections anyway. The best port you can use is 465 with forced TLS. Avoid the "STARTTLS" extension as it's vulnerable against active decryption ([MitM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)) attacks.
 
 Remember that you don't want the end user to be able to see these configuration details as that would allow them to send emails to the SMTP relay directly, bypassing the logic in your application and possibly using it for malicious purposes like spam. You generally want full control over what emails are sent. An app for sending large volumes of email also likely want to implement quotas or plan restrictions.
 
@@ -53,7 +53,11 @@ We are also going to use Contact Form 7 to test sending an email from Wordpress 
         "icon_url": null
     }
 
-**Step 3.** 
+Restart the assembly after updating the test app env and try starting init. Look at the log and make sure it prints "`[js-init.php] activating app plugin [wp-mail-smtp/wp_mail_smtp.php] (WP-Mail-SMTP)`".
+
+**Step 3.** Now we want to configure all the SMTP details. Normally the plugin expects the end user to specify these details in an admin page it adds, but this UX is poor. Instead we want to run the plugin in WPMU mode which happens to do exactly what we want when we're building a Jumpstarter app. If you look at the top of `wp_mail_smtp.php` you can see this mode documented and all the 
+
+
 
 **Step 4.** 
 
