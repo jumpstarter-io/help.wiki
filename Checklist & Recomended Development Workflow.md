@@ -9,11 +9,11 @@
 9. `Terminal` Run your technology stack by typing /app/code/init. This starts the server and your technology stack. Use Ctrl+C to stop it. Remember: Unlike instances the init in your assembly needs to be started and stopped manually.
 10. `Jumpstarter` Visit the assembly to see that everything runs. You are now ready to create apps and start test instances.
 11. `Jumpstarter` Take a snapshot of your assembly. This will make it possible for you to continue to develop your assembly, without having changes affect your future apps and test instances. Keep in mind that every time you make a new snapshot your test instances will be updated.
-12. 'Jumpstarter' Create an app.
-13. 'Jumpstarter' Define app settings, portals and extra environment.
-14. 'Jumpstarter' Create a test instance to see how your app will run when a user installs your app.
-15. 'Browser & Terminal' Do extensive testing. Go back to step 9 if you need to make changes.
-16. 'Browser & Terminal' Visit an instance page for one of your test instances to simulate how users will experience your app (Portals, settings and domains).
-17. 'Jumpstarter' Enter your Marketplace Details according to our Guidelines, upload screenshots, an app icon and select a price. Read more.
-18. 'Jumpstarter' Submit a release of your app.
-19. 'Jumpstarter' Congratulations! Your app is under review.
+12. `Jumpstarter` Create an app.
+13. `Jumpstarter` Define app settings, portals and extra environment.
+14. `Jumpstarter` Create a test instance to see how your app will run when a user installs your app.
+15. `Browser & Terminal` Do extensive testing. Go back to step 9 if you need to make changes.
+16. `Browser & Terminal` Visit an instance page for one of your test instances to simulate how users will experience your app (Portals, settings and domains).
+17. `Jumpstarter` Enter your Marketplace Details according to our Guidelines, upload screenshots, an app icon and select a price. Read more.
+18. `Jumpstarter` Submit a release of your app.
+19. `Jumpstarter` Congratulations! Your app is under review.
