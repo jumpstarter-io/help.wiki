@@ -27,3 +27,5 @@ You could also theoretically force your end-users to provide their own SMTP sett
 ## Sending email from PHP
 
 ## Sending email from Node
+
+[A great blogpost with examples on how to build a Node app that sends email.](http://blog.nodejitsu.com/sending-emails-in-node/)
