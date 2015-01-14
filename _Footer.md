@@ -3,4 +3,4 @@
 
 [blog]: http://blog.jumpstarter.io
 [website]: http://jumpstarter.io
-[faq]: http://jumpstarter.io/faq.html
+[faq]: http://jumpstarter.io/faq
