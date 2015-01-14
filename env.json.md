@@ -1,8 +1,8 @@
 #env.json
 
-When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that won't change without the instance being restarted. It contains information about the user, the instance and the app in addition to all the values of the available settings.
+When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that won't change without the container being restarted. It contains information about the user, the instance and the app in addition to all the values of the available settings.
 
-The `env.json` file is created when the instance is started and the contents will be defined by the following configurations:
+The `env.json` file is created when the container is started and the contents will be defined by the following configurations:
 
 * [Portals](https://github.com/jumpstarter-io/help/wiki/App-Portals)
 * [Settings](https://github.com/jumpstarter-io/help/wiki/App-Settings)
