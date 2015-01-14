@@ -1,4 +1,4 @@
-1. 'Wiki' Read our introduction.
+1. ´Wiki´ Read our introduction.
 2. 'Jumpstarter' Create an assembly - this will be your factory floor where all development takes place. Many apps can use the same assembly (E.g. Wordpress is an assembly that can have many Theme apps).
 3. 'Terminal' SSH into your assembly by using your Terminal or PuTTy if you are on Windows.
 4. 'Terminal' Run the jumpstart command to install your technology stack.
