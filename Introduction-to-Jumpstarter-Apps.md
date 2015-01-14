@@ -87,7 +87,7 @@ some filesystem conventions.
 
 On Jumpstarter you can decide yourself which technology stack to use. Since we don't know what you are using we can't start everything for you. To solve this, you can define all processes inside `/app/code/init` which will run every time an Instance starts. This makes sure that everything you need for your app to run starts as it should.
 
-To make things easier for you we have a small init system written in Node.js available on Github in our trail repository. It is easy to configure and use right out of the box.
+To make things easier for you we have a small init system written in Node.js available on Github in our [trail repository](https://github.com/jumpstarter-io/trail). It is easy to configure and use right out of the box.
 
 
 <a name="techstack"/>
