@@ -1,4 +1,4 @@
-The documentation is a work in progress we try to keep it up to date with our fast moving software, if clarification is needed contact us and we will improve. The following pages are considered to be our documentation. 
+The following pages are considered to be our documentation. The documentation is a detailed reference and knowledge base for different Jumpstarter systems, related technologies and best practices. It will always be a work in progress that we try to keep up to date. If clarification is needed contact us.
 
 You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it covers much that is not yet covered here.
 
