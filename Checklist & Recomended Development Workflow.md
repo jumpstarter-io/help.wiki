@@ -1,3 +1,5 @@
+To help you find a good process when developing apps we've written down the steps you can take to get from a brand new assembly to a submitted app.
+
 1. `Wiki` [Read our introduction](Introduction To Jumpstarter Apps).
 2. `Jumpstarter` Create an assembly - this will be your factory floor where all development takes place. Many apps can use the same assembly (E.g. Wordpress is an assembly that can have many Theme apps).
 3. `Terminal` SSH into your assembly by using your Terminal or [PuTTy](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) if you are on Windows.
