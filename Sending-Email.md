@@ -20,7 +20,7 @@ After you have signed up you should look for the SMTP details. The information y
 
 The port should not be 25 as this port is blocked by firewall in Jumpstarter (and on most networks) and it's generally a bad idea to use non-encrypted connections anyway.
 
-You could also theoretically force your end-users to provide their own SMTP settings if you are building a mail-oriented app and you expect your users to be technical enough to understand what SMTP is.
+You could also theoretically force your end-users to provide their own SMTP settings if you are building a mail-oriented app and you expect your users to be technical enough to understand what SMTP is. But it's not generally recommended since it greatly impacts the usability of your app in a negative way.
 
 ## Sending email from Wordpress
 
