@@ -24,9 +24,38 @@ Remember that you don't want the end user to be able to see these configuration 
 
 You could also theoretically force your end-users to provide their own SMTP settings if you are building a mail-oriented app and you expect your users to be technical enough to understand what SMTP is. But it's not generally recommended since it greatly impacts the usability of your app in a negative way.
 
+## Sending email from PHP
+
+The `mail()` PHP function is deprecated as it relies on the (also mostly deprecated) `sendmail` UNIX binary that is not installed in Jumpstarter since it requires the local system to act as a mail relay.
+
 ## Sending email from Wordpress
 
-## Sending email from PHP
+For Wordpress we recommend using [the WP Mail SMTP plugin](https://wordpress.org/plugins/wp-mail-smtp) that overrides the `wp_mail()` function so it uses SMTP instead of the deprecated `mail()` PHP function. It also solves the problem of hiding the SMTP admin page and hard coding the SMTP details via its WPMU support.
+
+**Step 1.** Install the WP Mail SMTP plugin in your assembly by downloading it from: https://wordpress.org/plugins/wp-mail-smtp
+
+We are also going to use Contact Form 7 to test sending an email from Wordpress when we're done: https://wordpress.org/plugins/contact-form-7/
+
+**Step 2.** The plugin should be automatically activated when Wordpress is installed and starts. Enable the plugin in the app env by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
+
+    {
+        "id": null,
+        "label": null,
+        "tagline": null,
+        "market_url": null,
+        "price_usd": null,
+        "extra_env": {
+            "plugins": [
+                "contact-form-7/wp-contact-form-7.php",
+                "wp-mail-smtp/wp_mail_smtp.php"
+            ]
+        },
+        "icon_url": null
+    }
+
+**Step 3.** 
+
+**Step 4.** 
 
 ## Sending email from Node
 
