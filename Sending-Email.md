@@ -4,7 +4,7 @@ This page documents the best practices when developing Jumpstarter apps that mus
 
 Sending email in contemporary systems is more restricted than it was 15 years ago. Most email delivery providers aggressively combat spam and it has become the norm simply reject email sent from untrusted peers that don't follow a long list of requirements. **To send email reliably today you need an email relay** that is whitelisted and implements the complex infrastructure that is required.
 
-Jumpstarter does not (and will likely never) provide an email relay service as we're not in the email business. Instead we recommend these two great email relay services instead that can be used for free in volumes that are small enough:
+Jumpstarter does not (and will likely never) provide an email relay service as Jumpstarter is not in the email business. Instead you are recommended to use one of these two great email relay services. They can be used for free in volumes that are small enough:
 
 * [Mandrill](https://mandrill.com/)
 * [Sendgrid](https://sendgrid.com/)
@@ -24,7 +24,9 @@ You could also theoretically force your end-users to provide their own SMTP sett
 
 ## Sending email from PHP
 
-The `mail()` PHP function is deprecated as it relies on the (also mostly deprecated) `sendmail` UNIX binary that is not installed in Jumpstarter since it requires the local system to act as a mail relay.
+The `mail()` PHP function is deprecated as it relies on the (also mostly deprecated) `sendmail` UNIX binary that is not installed in Jumpstarter since it require the local system to act as a mail relay. Avoid it.
+
+You should look up the SMTP facilities/libraries that exist in whatever framework you are using.
 
 ## Sending email from Wordpress
 
