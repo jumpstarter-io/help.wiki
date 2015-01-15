@@ -9,4 +9,4 @@ You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it
 | [App Portals](App-Portals) | Everything about portals and integrated authentication. |
 | [env.json](env.json) | Full definition of env.json. |
 | [Jumpstart](Jumpstart) | Our package manager with safe packages. |
-| [Sending Email](Sending Email) | Building a Jumpstater app that sends email. |
+| [Sending Email](Sending Email) | On sending email from a Jumpstater app. |
