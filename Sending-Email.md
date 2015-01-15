@@ -16,7 +16,7 @@ After you have signed up you should look for the SMTP details. The information y
 * SMTP Username (e.g. user@example.org)
 * SMTP Password (e.g. myapikey1234567)
 
-The port should not be 25 as this port is blocked by firewall in Jumpstarter (and on most networks) and it's generally a bad idea to use non-encrypted connections anyway. The best port you can use is 465 with forced TLS. Avoid the "STARTTLS" extension as it's vulnerable against active decryption ([MitM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)) attacks.
+The port should not be 25 as this port is blocked by firewall in Jumpstarter (and on most networks) and it's generally a bad idea to use non-encrypted connections anyway.
 
 Remember that you don't want the end user to be able to see these configuration details as that would allow them to send emails to the SMTP relay directly, bypassing the logic in your application and possibly using it for malicious purposes like spam. You generally want full control over what emails are sent. An app for sending large volumes of email also likely want to implement quotas or plan restrictions.
 
