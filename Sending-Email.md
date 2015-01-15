@@ -12,7 +12,7 @@ Jumpstarter does not (and will likely never) provide an email relay service as J
 After you have signed up you should look for the SMTP details. The information you are looking for is:
 
 * SMTP Host (e.g. smtp.mandrillapp.com)
-* SMTP Port (e.g. 465)
+* SMTP Port (e.g. 587)
 * SMTP Username (e.g. user@example.org)
 * SMTP Password (e.g. myapikey1234567)
 
