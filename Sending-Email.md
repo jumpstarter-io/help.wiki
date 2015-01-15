@@ -34,8 +34,6 @@ For Wordpress we recommend using [the WP Mail SMTP plugin](https://wordpress.org
 
 **Step 1.** Install the WP Mail SMTP plugin in your assembly by downloading it from: https://wordpress.org/plugins/wp-mail-smtp
 
-We are also going to use Contact Form 7 to test sending an email from Wordpress when we're done: https://wordpress.org/plugins/contact-form-7/
-
 **Step 2.** The plugin should be automatically activated when Wordpress is installed and starts. Enable the plugin in the app env by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
 
     {
@@ -46,7 +44,6 @@ We are also going to use Contact Form 7 to test sending an email from Wordpress 
         "price_usd": null,
         "extra_env": {
             "plugins": [
-                "contact-form-7/wp-contact-form-7.php",
                 "wp-mail-smtp/wp_mail_smtp.php"
             ]
         },
@@ -76,8 +73,13 @@ If you look at the top of `wp_mail_smtp.php` you can see the WPMU mode documente
 
 Change `WPMS_SMTP_HOST`, `WPMS_SMTP_USER` and `WPMS_SMTP_PASS`.
 
-**Step 4.** 
+**Step 4.** Finally we should test our setup. The simplest way to do this is to send ourself a password reset. Start the Wordpress blog and go to `/wp-login.php?action=lostpassword`. If the email is delivered, everything works.
+
+If an email is not delivered you most likely want to debug the problem. The simplest way to do that is to add `$phpmailer->SMTPDebug = 2;` after the line `apply_filters('wp_mail_smtp_custom_options', $phpmailer);` in `wp_mail_smtp.php`. This will echo the whole SMTP session to the browser and you can see any errors sent by the server. Just don't forget to remove the line when you're done!
 
 ## Sending email from Node
 
 [Here's a great blogpost by Nodejitsu on using SMTP from a Node app.](http://blog.nodejitsu.com/sending-emails-in-node/)
+
+## Sending an email to the app owner
+
