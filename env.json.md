@@ -22,6 +22,8 @@ price_usd | int in cents  | 1000
 extra_env | JSON | {"theme":"my-theme"}
 icon_url | url | http://placehold.it/200x200
 
+Keys not listed above will be removed when the assembly starts and keys not included will automatically have their value set to `null`.
+
 ## Instance Example
     { 
       "ident": { 
