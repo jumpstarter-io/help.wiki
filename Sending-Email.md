@@ -83,3 +83,4 @@ If an email is not delivered you most likely want to debug the problem. The simp
 
 ## Sending an email to the app owner
 
+The email address of the app owner can be found in the env (`/app/env`) at `ident.user.email`.
