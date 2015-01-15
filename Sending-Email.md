@@ -55,9 +55,26 @@ We are also going to use Contact Form 7 to test sending an email from Wordpress 
 
 Restart the assembly after updating the test app env and try starting init. Look at the log and make sure it prints "`[js-init.php] activating app plugin [wp-mail-smtp/wp_mail_smtp.php] (WP-Mail-SMTP)`".
 
-**Step 3.** Now we want to configure all the SMTP details. Normally the plugin expects the end user to specify these details in an admin page it adds, but this UX is poor. Instead we want to run the plugin in WPMU mode which happens to do exactly what we want when we're building a Jumpstarter app. If you look at the top of `wp_mail_smtp.php` you can see this mode documented and all the 
+**Step 3.** Now we want to configure all the SMTP details. Normally the plugin expects the end user to specify these details in an admin page it adds, but this UX is poor. Instead we want to run the plugin in WPMU mode so it hides the SMTP admin page and use hard-coded SMTP settings in `wp-config.php` instead.
 
+If you look at the top of `wp_mail_smtp.php` you can see the WPMU mode documented. Here's the recommended config that you should put in `wp-config.php`:
 
+    // Include js_get_env() to set config from Jumpstarter environment.
+    require_once __DIR__ . "/wp-content/plugins/jumpstarter/js_get_env.php";
+
+    define('WPMS_ON', true);
+    define('WPMS_MAIL_FROM', js_get_env()["ident"]["user"]["email"]);
+    define('WPMS_MAIL_FROM_NAME', js_get_env()["ident"]["user"]["name"]);
+    define('WPMS_MAILER', 'smtp');
+    define('WPMS_SET_RETURN_PATH', 'false');
+    define('WPMS_SMTP_HOST', 'smtp.mandrillapp.com'); // <- Enter SMTP host here.
+    define('WPMS_SMTP_PORT', 587);
+    define('WPMS_SSL', 'tls');
+    define('WPMS_SMTP_AUTH', true);
+    define('WPMS_SMTP_USER', 'username@example.org'); // <- Enter username here.
+    define('WPMS_SMTP_PASS', 'password/api key');     // <- Enter password here.
+
+Change `WPMS_SMTP_HOST`, `WPMS_SMTP_USER` and `WPMS_SMTP_PASS`.
 
 **Step 4.** 
 
