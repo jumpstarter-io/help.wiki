@@ -8,7 +8,19 @@ The `env.json` file is created when the container is started and the contents wi
 
 The app should honor the settings made by the user.
 
-The `env.json` file is also available in the assembly with a more basic set of data for testing purposes where the main difference is that the assembly env does not contain any app information.
+**Testing env.json in the assembly**
+
+The `env.json` file is also available in the assembly with a more basic set of data for testing purposes where the main difference is that the assembly env does not contain any app information. To solve this we give you the opportunity to simulate it yourself in your assembly overview. The environment you set there will be inserted in `ident.app`. It will give you the possibility to define the following keys:
+
+Variable | Type | Example
+----|------|----
+id | string  | tapzz
+label | string  | My App
+tagline | string  | Best app in the world
+tagline | url  | my-app
+price_usd | int in cents  | 1000
+extra_env | JSON | {"theme":"my-theme"}
+icon_url | url | http://placehold.it/200x200
 
 ## Instance Example
     { 
