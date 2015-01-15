@@ -4,9 +4,7 @@ This page documents the best practices when developing Jumpstarter apps that mus
 
 Sending email in contemporary systems is more restricted than it was 15 years ago. Most email delivery providers aggressively combat spam and it has become the norm simply reject email sent from untrusted peers that don't follow a long list of requirements. **To send email reliably today you need an email relay** that is whitelisted and implements the complex infrastructure that is required.
 
-Jumpstarter does not (and will likely never) provide an email relay service. This is because we believe in doing few things well, not doing many things poorly. Some other services we don't provide is lawn mowing and piano lessons.
-
-Here are two great email relay services we recommend that can be used for free in volumes that are small enough:
+Jumpstarter does not (and will likely never) provide an email relay service as we're not in the email business. Instead we recommend these two great email relay services instead that can be used for free in volumes that are small enough:
 
 * [Mandrill](https://mandrill.com/)
 * [Sendgrid](https://sendgrid.com/)
