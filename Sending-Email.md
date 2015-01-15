@@ -34,7 +34,7 @@ For Wordpress we recommend using [the WP Mail SMTP plugin](https://wordpress.org
 
 **Step 1.** Install the WP Mail SMTP plugin in your assembly by downloading it from: https://wordpress.org/plugins/wp-mail-smtp
 
-**Step 2.** The plugin should be automatically activated when Wordpress is installed and starts. Enable the plugin in the app env by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
+**Step 2.** The plugin needs to be automatically activated when Wordpress is installed and starts. Enable the plugin in the app env by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
 
     {
         "id": null,
