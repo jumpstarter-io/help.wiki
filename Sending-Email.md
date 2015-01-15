@@ -73,7 +73,7 @@ If you look at the top of `wp_mail_smtp.php` you can see the WPMU mode documente
 
 Change `WPMS_SMTP_HOST`, `WPMS_SMTP_USER` and `WPMS_SMTP_PASS`.
 
-Also make sure you're using version 3.0 or later of the `wp-jumpstarter` plugin as `js_get_env()` support was added in 3.0.
+Also make sure you're using version 3.0 (released 2015-01-15) or later of the `wp-jumpstarter` plugin as `js_get_env()` support was added in 3.0.
 
 **Step 4.** Finally we should test our setup. The simplest way to do this is to send ourself a password reset. Start the Wordpress blog and go to `/wp-login.php?action=lostpassword`. If the email is delivered, everything works.
 
