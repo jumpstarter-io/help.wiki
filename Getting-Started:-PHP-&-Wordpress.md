@@ -152,6 +152,6 @@ While logged in as the admin you should have a look at the theme section. The Ju
 
 ## Email settings
 
-Outgoing email doesn't work out of the box in your assembly and apps for several reasons. That's why we put together a separate guide about [Sending Email on Jumpstarter](Sending Email) that explains how to conveniently set everything up.
+Outgoing email doesn't work out of the box in your assembly and apps for several reasons. That's why we put together a separate guide about [Sending Email on Jumpstarter](Sending Email) that explains how to conveniently set everything up and discuss the topic.
 
 Have fun!
