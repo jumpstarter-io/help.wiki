@@ -150,4 +150,8 @@ Go back to the test instance list for your new app and click "Actions" -> "Visit
 
 While logged in as the admin you should have a look at the theme section. The Jumpstarter plugin overrides the theme selection so not even super admins can change the theme or display other themes. As a theme developer this example shows the power of the platform. You only need to maintain a single assembly for WordPress with all your themes installed, you can then create a large number of apps in this assembly with the specific theme configured via the "Extra Environment" and sell them individually. You can also update WordPress once in your assembly and deploy that update to all your apps and subscribers at the same time.
 
+## Email settings
+
+So outgoing email doesn't work out of the box in your assembly and apps for several reasons. That's why we put together a separate guide about [Sending Email on Jumpstarter](Sending Email) that explains how to conveniently set everything up.
+
 Have fun!
