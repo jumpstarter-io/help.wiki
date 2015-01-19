@@ -71,7 +71,14 @@ See [settings](https://github.com/jumpstarter-io/help/wiki/App-Settings) for the
         }, 
         "app": { 
           "id": "fddzzz",
-          "extra_env": {"theme": "sometheme1"}
+          "label": "Label",
+          "tagline": "",
+          "market_url": null,
+          "price_usd": 0,
+          "plan_env": null,
+          "extra_env": {"theme": "sometheme1"},
+          "ext_app": "",
+          "icon_url": "https://jumpstarter.io:23511/wblob/9ddb103d7480eb8d658fc5167bfb5856"
         }
       },
       "settings": {
@@ -89,3 +96,4 @@ See [settings](https://github.com/jumpstarter-io/help/wiki/App-Settings) for the
         "app": {"panel_label": "Cookie Sources"}
       }
     }
+
