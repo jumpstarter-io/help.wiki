@@ -36,7 +36,8 @@ See [portals](https://github.com/jumpstarter-io/help/wiki/App-Portals).
         "price_usd": number        
         "plan_env": object        
         "extra_env": object        
-        "ext_app": object         
+        "ext_app": object,
+        "icon_url": string(0-256)   #Link to your applications icon.
     }
 This is mostly a summary of all the data that describes the application.
 The [extra-env has its own page](https://github.com/jumpstarter-io/help/wiki/App-Extra-Environment).
@@ -51,7 +52,7 @@ See [settings](https://github.com/jumpstarter-io/help/wiki/App-Settings) for the
 #### settings.core
     {
         "auto-domain": string(0-256)
-        "user-domains": [string(0-256)]
+        "user-domains": [object]
         "internet-access": bool
     }
 
