@@ -12,6 +12,12 @@
 
 `cat  ~/.ssh/id_rsa.pub`
 
+It should look something like this:
+
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ(lots of text)5U52RJLpuIkL user@host
+```
+
 * Copy the entire contents of the file
 * Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Public Key
 * Log into one of your Jumpstarter projects without entering a password to validate that it works!
