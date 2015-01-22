@@ -142,7 +142,7 @@ Save and go to the app "Portals" tab. WordPress is recommended to have the follo
         }
     ]
 
-Save and go to the app "Status" tab. Press "New Test Instance" and wait for it to start. Then go to "Actions" -> "View in Browser". You should be taken to a new WordPress blog with the "twentythirteen" theme you specified in the extra environment.
+Save and go to the app "Test" tab. Press "New Test Instance" and wait for it to start. Then go to "Actions" -> "View in Browser". You should be taken to a new WordPress blog with the "twentythirteen" theme you specified in the extra environment.
 
 Now we try to login as an admin, go to `/wp-login.php` on the site. You should see a "Login with Jumpstarter" link in the login form. Using it should trigger a feature we'd like to call "reflected login". It uses your Jumpstarter session to authenticate the app owner and allows the user to go to the admin panel with a single click. When you are logged in, log out so you can test logging in from Jumpstarter instead with "Portals".
 
