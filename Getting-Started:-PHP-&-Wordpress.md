@@ -154,8 +154,8 @@ While logged in as the admin you should have a look at the theme section. The Ju
 
 Outgoing email doesn't work out of the box in your assembly and apps for several reasons. That's why we put together a separate guide about [Sending Email on Jumpstarter](Sending Email) that explains how to conveniently set everything up and discuss the topic.
 
-##Pretty Permalinks
+##Pretty Permalinks (optional)
 
-Since we recommend you to use Nginx instead of Apache you need to do some extra settings to your Nginx configuration. Chat with our developers and they will help you out, or read more about how to [setup Nginx for WordPress](http://codex.wordpress.org/Nginx).
+Since we recommend you to use Nginx instead of Apache you need to do some extra settings to your Nginx configuration if you want pretty permalinks. Chat with our developers and they will help you out, or read more about how to [setup Nginx for WordPress](http://codex.wordpress.org/Nginx).
 
 Have fun!
