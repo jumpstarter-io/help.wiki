@@ -18,8 +18,6 @@ Deploy:
 
     trlzz> deploy https://github.com/jumpstarter-io/wordpress-recipe.git
 
-Note that we will let all users of the theme app use the same wp-config.php, this is not a problem. The only thing we actually need to change is the Authentication Unique keys. Go to this URL (https://api.wordpress.org/secret-key/1.1/salt/), copy it and replace the lines in the wp-config file. Save the file and exit.
-
 If you've followed the steps above you should now be able to run the init script which should successfully install and start WordPress:
 
     trlzz> run
