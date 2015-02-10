@@ -32,7 +32,7 @@ This is harmless because `/app/state/wp-db/` is not in the web root (`/app/code/
 
     [nginx] nginx: [alert] could not open error log file: open() "/var/log/nginx/error.log" failed (2: No such file or directory)
 
-This is also an harmless alert. Nginx is trying to open the hard coded deafult log file before it has loaded it's configuration file that redirects errors to `STDERR`. Unfortunately this alert is impossible to disable (we tried) since it's printed before the configuration is even read.
+This is also an harmless alert. Nginx is trying to open the hard coded default log file before it has loaded it's configuration file that redirects errors to `STDERR`. Unfortunately this alert is impossible to disable (we tried) since it's printed before the configuration is even read.
 
 While the init script is running, go ahead and visit the assembly in the browser by following the "HTTP link" on the assembly page. WordPress should load and be ready to be used. Now we are done with the Assembly and can proceed to create our app.
 
