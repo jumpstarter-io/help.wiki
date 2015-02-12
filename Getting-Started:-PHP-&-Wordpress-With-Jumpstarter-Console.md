@@ -16,7 +16,7 @@ Open up a terminal on your machine. Start jsc. It should look something like thi
 
 Deploy:
 
-    trlzz> deploy https://github.com/jumpstarter-io/wordpress-recipe.git
+    trlzz> deploy https://github.com/jumpstarter-io/recipe-sample-wordpress.git
 
 If you've followed the steps above you should now be able to run the init script which should successfully install and start WordPress:
 
