@@ -18,7 +18,7 @@ Deploy:
 
     trlzz> deploy https://github.com/jumpstarter-io/recipe-sample-wordpress.git
 
-The recipe file is a list of commands that the console will run, have a look in the [recipe for WordPress](https://github.com/jumpstarter-io/recipe-sample-wordpress/blob/master/Jumpstart-Recipe) to see how it works.
+The git repository includes a recipe which is a file with a list of commands that the console will run, have a look in the [recipe for WordPress](https://github.com/jumpstarter-io/recipe-sample-wordpress/blob/master/Jumpstart-Recipe) to see how it works.
 If you've followed the steps above you should now be able to run the init script which should successfully install and start WordPress:
 
     trlzz> run
