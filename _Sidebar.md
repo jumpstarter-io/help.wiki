@@ -20,9 +20,6 @@
 **Getting Started Guides**
 
 - [PHP](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP)
-- [NodeJS](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-NodeJS)
-- [WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress)
-- [Ghost](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-NodeJS-&-Ghost)
 
 **[Documentation](Documentation)**
 
