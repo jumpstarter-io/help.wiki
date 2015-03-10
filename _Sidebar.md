@@ -19,6 +19,7 @@
 
 **Getting Started Guides**
 
+- [Creating your first app](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter)
 - [PHP](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP)
 
 **[Documentation](Documentation)**
