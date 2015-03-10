@@ -22,7 +22,5 @@
 - [Creating your first app](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter)
 - [PHP & WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console)
 
-**[Documentation](Documentation)**
-
 **Need help?**  
 - [[Contact Us]]
