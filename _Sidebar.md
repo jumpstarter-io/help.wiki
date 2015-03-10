@@ -1,11 +1,16 @@
 **[Home](Home)**
 
+**Getting Started Guides**
+
+- [Creating your first app](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter)
+- [PHP & WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console)
+
 **[Jumpstarter Introduction](Introduction-to-Jumpstarter-Apps)**
 
 - [Building Apps](Introduction-to-Jumpstarter-Apps#apps)  
+	- [App](Introduction-to-Jumpstarter-Apps#apps)
 	- [Assembly](Introduction-to-Jumpstarter-Apps#assembly)
 	- [Snapshots](Introduction-to-Jumpstarter-Apps#snapshot)
-	- [App](Introduction-to-Jumpstarter-Apps#app)
 	- [Instance](Introduction-to-Jumpstarter-Apps#instance)
 	- [Test Instance](Introduction-to-Jumpstarter-Apps#test)
 - [File System](Introduction-to-Jumpstarter-Apps#fs)
@@ -16,11 +21,6 @@
 - [Submit for review](Introduction-to-Jumpstarter-Apps#submit)
 - [Hardware](Introduction-to-Jumpstarter-Apps#hardware)
 - [Revenue Sharing](Introduction-to-Jumpstarter-Apps#revshare)
-
-**Getting Started Guides**
-
-- [Creating your first app](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter)
-- [PHP & WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console)
 
 **Need help?**  
 - [[Contact Us]]
