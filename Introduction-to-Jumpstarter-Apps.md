@@ -6,44 +6,32 @@ Welcome! Before you get started on your first app it’s important to understand
 
 **Important note:** Jumpstarter is not a developer tool. This means that it’s probably more effective to develop the application locally or at a general hosting service before you go through the process of adapting it to Jumpstarter.
 
-###Development -> Review -> Live
-
-[[/images/dev-process.png]]
-
-The process of releasing or updating an app in the App Store can be simplified to three steps. The first step is to deploy the application which includes uploading the source code, taking a snapshot and prepare the app with descriptions, screenshots, icon and a price. Then you submit your release for review where the Jumpstarter Team will take a closer look on your app. Once it is approved you can select when to make it publicly available in the Jumpstarter App Store where users can find it and subscribe to it.
-
-The same goes for releasing an update. First you make changes to your application and submit it for review. Once it’s approved you can push it to all users instantly.
-
-
-
-
-
 <a name="assembly"/>
-###Introducing Assembly, Snapshots, Apps and Instances
+###Introducing Assembly, Snapshots and Instances
 
 [[/images/building-blocks.png]]
 
-To fully understand the process of building an app it’s important to grasp the different Jumpstarter building blocks.
-
-**The Assembly**
-
-This is your factory floor where all your application development takes place. It’s actually a virtual machine that you have SSH and HTTP access to. Here you install your technology stack and upload, write and maintain your code.
-
-One Assembly can be used for many apps. This is great if you want to develop many apps that share the same technology stack or share a large part of the source code. If so it’s highly recommended to build all apps in the same Assembly as it reduces your required efforts to maintain your code base.
-
-Your changes in the Assembly won't be automatically be pushed to your customers, you can safely upload or edit your code base. To test the code you can create test instances of your apps whenever you’ve made changes to it.
-
-Important note: An Assembly will be turned off six hours after you start it but you can just start it again at any time. You may have up to two assemblies, if you need more than that you may contact us and describe what you want to do and we can increase the limit. All assemblies run on one core share. If you need more resources for testing please contact us and we will give you more resources.
-
-<a name="snapshot"/>
-**Snapshots**
-
-As previously stated, when you make changes to your Assembly source code they will not appear immediately in your App or in your Test Instances. First you need to create a snapshot, which basically just is a snapshot of the current code base in your Assembly. Old snapshots that are no longer used by any app will be automatically deleted.
+To fully understand the process of building an app it’s important to grasp the different Jumpstarter building blocks. 
 
 <a name="app"/>
 **App**
 
-An app is the end product of your work. Just having an assembly is not enough since it does not contain any of the market information that is required to publish it to the App Store. Apps can be created under the assembly in Jumpstarter and contain all of the published information such as title, screenshots and price.
+An app is the end product of your work. When you create a new app you can add information such as title, description, icon and price. As a developer you decide if the app should be published or not. When the app is published it is visible and available for purchase in your developer profile. You can always decide to unpublish a published app.
+
+The App consists of containers that comes in two forms to help you with development and maintenance; Assembly and Instances. To control what version of the code your containers are using you create and select snapshots.
+
+**The Assembly**
+
+Each App has one Assembly. This is your factory floor where all your application development takes place. It’s actually a virtual machine that you have SSH and HTTP access to. Here you install your technology stack and upload, write and maintain your code.
+
+Your changes in the Assembly won't be automatically be pushed to your customers, you can safely upload or edit your code base. To test the code you can create a snapshot and create a new test instance of your app whenever you’ve made changes to it.
+
+Important note: An Assembly will be turned off six hours after you start it but you can just start it again at any time. You may have up to 16 assemblies, if you need more than that you may contact us and describe what you want to do and we can increase the limit. All assemblies run on one core share. If you need more resources for testing please contact us and we will give you more resources.
+
+<a name="snapshot"/>
+**Snapshots**
+
+As previously stated, when you make changes to your Assembly source code they will not appear immediately in the App's Instances. First you need to create a snapshot, which basically just is a snapshot of the current code base in your Assembly. Old snapshots that are no longer used by any instance will be automatically deleted. One snapshot per assembly can be marked as "Default Snapshot" and when that happens all instances that are set to use the "Default Snapshot" will automatically be restarted and updated.
 
 <a name="instance"/>
 **Instance**
@@ -54,14 +42,21 @@ An Instance is a much like an Assembly, but the difference is that it can never 
 
 By default all Instances are accessible by everyone over HTTP but only you as a developer can access them using SSH. Instances also defines how much hardware resources that should be reserved, most apps will probably use the minimum, one core share. The customer pays for the recurring costs of having the instance running and they can choose to add more resources than the developer recommends for their instance. By default users are not presented with these values.
 
-Instances will generally only reboot when the user changes the app settings or when we are updating our systems or when you have had a new release approved and published.
+Instances will generally only reboot when we are updating our systems or when you decide to change it's snapshot.
 
 <a name="test"/>
 **Test instance**
 
-When you integrate your app to Jumpstarter you probably want to try it out and check the user experience. This is when a Test Instance is handy. They will appear just as if you have subscribed to your own app but the big difference is that they are free. However they follow the same rules as assemblies, you can only have two and they are automatically shutdown after three hours.
+When you integrate your app to Jumpstarter you probably want to try it out and check the user experience. This is when a Test Instance is handy. They will appear just as if you have subscribed to your own app but the big difference is that they are free. However, you can only have 16 in total and they are automatically shutdown after three hours.
 
-Test instances unlike regular instances are set to always run the latest snapshot of your assembly. When you create a new snapshot of your assembly, all of its Test Instances will be rebooted and use that snapshot.
+As a developer you decide what snapshot the test instance should run. You have the control to set a different snapshot for every test instance. If you tell the instance to use the "Default snapshot" they will automatically restart and update when you flag another snapshot as default.
+
+<a name="test"/>
+**Commercial instance**
+
+For every user that starts a trial or buys your app Jumpstarter will start a Commercial instance for them with the Default snapshot.
+
+As a developer you decide what snapshot the Commercial instance should run. While most of the time you will probably run the Default snapshot you still have the control to set a different snapshot for every instance. This is great for test purposes since you can test on one commercial instance to see that everything works before you push the update to everyone.
 
 <a name="fs"/>
 ### Inside the Jumpstarter Filesystem
@@ -99,34 +94,22 @@ We guarantee that the Linux kernel is working, filesystems and sytem
 calls will always work. We do not currently guarantee any form of libc,
 or other system call wrapping libraries.
 
-This is quite an inconvenience when developing apps, this is why we
-supply statically linked binaries that have no dynamic library
-dependencies.
-
 By using the command `jumpstart` you can install and update the available 
 technology stacks. Read more about the [jumpstart command](jumpstart).
 
 If you want to use something that is not available from `jumpstart` you can
-compile it yourself and put it in your container. However it will not be
-accepted in the review process if it is found to load any library not located
-in /app/code. This can be achieved by statically linking in at least libc, or equivalent.
-And making sure that the standard safe paths for libs, `/lib` `/usr/lib` etc are not
-considered.
-
-Since that is something you probably don't want to do you can also contact us at 
-team@jumpstarter.io and we can look into providing it through `jumpstart`.
+compile it yourself and put it in your container.This can be achieved by statically linking in at least libc, or equivalent. And making sure that the standard safe paths for libs, `/lib` `/usr/lib` etc are not
+considered. Since that is something you probably don't want to do it's better if you contact us at 
+team@jumpstarter.io and we can look into providing it through `jumpstart` instead.
 
 <a name="submit"/>
-### Submit for review
+### Publish your App
 
-The final step of getting your apps into the marketplace is creating a
-release and submit it for review. Once it has been approved by the Jumpstarter Team you can choose when to publish it to the App Store.
+When you feel ready and you have tested your app thoroughly then you can publish your app and make it available to the world. When the app is published it is visible and available for purchase in your developer profile. You can always decide to unpublish a published app.
 
-Please read our guidelines here [Submit an app to Jumpstarter](Submit an app to Jumpstarter).
+Jumpstarter does not guarantee any quality checks or screen applications or developers. The platform is open to anyone that wants to develop web applications. We prefer that you ask a lot of questions and ask for advice before you publish your app.
 
-The more information you provide about what you have built, what components you've used etc. the easier the review will be for us and the faster it will be accepted or rejected.
-
-We prefer that you ask a lot of questions over having to reject any release, if in doubt ask rather than just submit.
+We aslo have gathered a few guidelines, please read them here [Publish an app on Jumpstarter](Publish an app on Jumpstarter).
 
 <a name="hardware"/>
 ### Hardware
@@ -148,7 +131,7 @@ price as your list price.
 <a name="revshare"/>
 ### Revenue sharing
 
-On Jumpstarter all users pay a monthly fee for all their apps, a fee that is decided by you once you submit the app. In order for us to allow users to allocate more resources if they need and not affect either your share or ours, we first deduct the hardware cost for the instance before we calculate the revenue share. We are only interested in covering the costs for the hosting, so we don't make any money there.
+On Jumpstarter all users pay a monthly fee for all their apps, a fee that is decided by you as a developer. In order for us to allow users to allocate more resources if they need and not affect either your share or ours, we first deduct the hardware cost for the instance before we calculate the revenue share. We are only interested in covering the costs for the hosting, so we don't make any money there.
 
 So, for every user that pays for your app we calculate your share like so: `(Monthly app price - Fixed hardware cost) * Your share`
 

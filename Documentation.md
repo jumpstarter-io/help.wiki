@@ -4,6 +4,7 @@ You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it
 
 | Page | Description |
 |------|----|
+| [App Settings](App-Settings) | The settings you can put in the app page. |
 | [App Extra Environment](App-Extra-Environment) | App specific static extensions to env.json. |
 | [App Portals](App-Portals) | Everything about portals and integrated authentication. |
 | [env.json](env.json) | Full definition of env.json. |
