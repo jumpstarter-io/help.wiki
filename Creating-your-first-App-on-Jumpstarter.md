@@ -42,7 +42,7 @@ Locally  | Git repository
 ------------- | -------------
 1. Open your Terminal and navigate to the folder that contains your recipe and associated files. <br/>2. Connect to your assembly `jsc YOUR-CONTAINER-ID`<br/>3. Run `clean`<br/>4. Run `deploy .` or `deploy /path/to/your/recipe` (Jumpstarter will then either upload or download the required files)<br/>5. Run the command `run`<br/>6. Visit your assembly in a browser.  | 1. Open your Terminal.<br/>2. Connect to your assembly `jsc YOUR-CONTAINER-ID`<br/>3. Run `clean`<br/>4. Run `deploy http(s)://url-to.repository`<br/>5. Run the command `run`<br/>7. Visit your assembly in a browser.
 
-E.g: Try our WordPress recipe by using the following command after you've connected and cleaned your assembly: `deploy https://github.com/jumpstarter-io/recipe-sample-wordpress`
+E.g: Try our WordPress recipe by using the following command after you've connected and cleaned your assembly: `deploy https://github.com/jumpstarter-io/recipe-sample-wordpress.git`
 
 ###/app/code and /app state
 
