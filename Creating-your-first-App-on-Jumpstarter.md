@@ -28,7 +28,7 @@ Mac OSX, Linux, Unix  | Windows
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/jsc.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> To connect to your assembly, login to Jumpstarter and navigate to `Your Company Name → Manage Apps → Your App → Containers` and on the line for you App Assembly click the `Info` button. A new window will open and show you the JSC Command. Open a Terminal (Linux/Unix, OS X) or Command (Windows) and type the command to connect to your assembly.
+ alt="See it in action" title="See it in action" align="right" /></a> To connect to your assembly, login to Jumpstarter and navigate to `Your Company Name → Manage Apps → Your App → Containers` and on the line for you App Assembly click the `Start` button and then the `Info` button. A new window will open and show you the JSC Command. Open a Terminal (Linux/Unix, OS X) or Command (Windows) and type the command to connect to your assembly.
 
 ###Cleaning your Assembly, Deploying a Recipe and running your code
 
