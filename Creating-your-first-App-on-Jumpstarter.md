@@ -1,4 +1,4 @@
-So you just [signed up to Jumpstarter](https://jumpstarter.io/signup) and registered to Become a Developer? Congratulations! This is how you get started with your first app.
+So you just [signed up to Jumpstarter](https://jumpstarter.io/welcome) and registered to Become a Developer? Congratulations! This is how you get started with your first app.
 
 ##Development
 <a href="https://github.com/jumpstarter-io/help/wiki/images/create-app.gif" target="blank">
