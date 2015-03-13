@@ -35,7 +35,82 @@ This is also an harmless alert. Nginx is trying to open the hard coded default l
 
 Now WordPress should be up and running. To verify this you can click on the `HTTP` link in the container view and you should see the default WordPress welcome site.
 
-### Now what?
+### Customizing the example recipe
+
+Customizing the example recipe is done by first git cloning the repo and then making changes to it. 
+
+```bash
+git clone https://github.com/jumpstarter-io/recipe-sample-wordpress
+```
+
+_If you are deploying from Windows_: make sure that your editor saves the files with unix line endings.
+
+#### Using a publicly available theme
+
+To use a publicly available theme we just need to download it during the deploy and unzip it to the WordPress themes folder. Add lines like the following to the recipe file substituting accordingly.
+
+```bash
+# Download the theme file using wget
+run wget http://www.themehost.com/theme/themefile.zip
+# Unzip the theme to the correct folder
+run unzip -d /app/code/src/wp-content/themes/ themefile.zip
+```
+
+#### Using a non public theme
+
+In this case we need to put the theme file into the same directory as the recipe files. As the file automatically gets synced to the assembly when deploying we only need to add one command to the recipe.
+
+```bash
+# Unzip the theme to the correct folder
+run unzip -d /app/code/src/wp-content/themes/ themefile.zip
+```
+
+#### Enabling a theme
+
+Installing a theme is not enough to make WordPress actually use it. We also need to tell the Jumpstarter plugin that the theme should be used. We do that by editing the file called `wp-env.json`.  The example `wp-env.json` file contains an instruction for the Jumpstarter plugin to use the theme named `twentyfourteen`, which is a part of the WordPress distribution. The name of the theme should match the name of the folder containing the theme. For example, if we have a theme called "my-theme" we need to make the `wp-env.json` file look like this:
+
+```json
+{
+	"theme": "my-theme"
+}
+```
+
+#### Using plugins
+
+Plugins are installed the same way as themes but they are unzipped into the plugins directory at `/app/code/src/wp-content/plugins/`. Example plugin install:
+
+```bash
+# Download the plugin file
+run wget http://www.pluginhost.com/plugin/pluginfile.zip
+# Unzip the plugin to the correct folder
+run unzip -d /app/code/src/wp-content/plugins/ pluginfile.zip
+```
+
+We have divided the concept of plugins into two categories: `plugins` and `user_plugins`. `plugins` are always enabled and the user has no way of disabling them, while `user_plugins` are enabled if the user so chooses. As with themes, plugins are defined in `wp-env.json`:
+
+```json
+{
+	"plugins": ["hello.php"]
+}
+```
+
+The above plugins definition would enable the plugin called `hello.php` that is located in the folder `wp-content/plugins`. If we have a plugin called `my-plugin` it would be enabled like this:
+
+```json
+{
+	"plugins": ["my-plugin/my-plugin.php"]
+}
+```
+
+The above plugins definition would mean that `my-plugin` would always be enabled with no way of letting the user disable it. If you want that you can use a configuration like this:
+
+```json
+{
+	"user_plugins": ["my-plugin/my-plugin.php"]
+}
+```
+
+### Further reading
 
 Take a look at the [Recipe Example](https://github.com/jumpstarter-io/recipe-sample-wordpress) and also the [Jumpstarter WordPress Plugin](https://github.com/jumpstarter-io/wp-jumpstarter) to find out how easy it is to enable your themes and plugins.
 
