@@ -13,7 +13,7 @@ The portal object is defined like this:
         "auth": bool
     }
     
-Portals are defined on the app level and consist of an array of portal objects. e.g: 
+Portals are defined in a file called `portals.json` which should be placed in `/app/code/` of your assembly. When snapshotting your assembly this file will be read and the portals can be used in the developer panel. The `portals.json` should contain a list of portal objects, e.g: 
 
 	[
 		{
@@ -28,7 +28,7 @@ Portals are defined on the app level and consist of an array of portal objects. 
 		}
 	]	 
 
-will define two portals whereof the first will point to the site root of the current app and the second will use the portal auth mechanism to validate the user.
+The above example defines two portals where the first points to the site root of the app and the second will use the portal auth mechanism to validate the user.
     
 ### Portal Auth Mechanism
 When auth is not turned on the portal will simply make a GET-request to the path. When it is on it will be a form POST-request instead which contains the hexencoded authentication cookie in a field named `jumpstarter-auth-token`. The app must verify that the cookie is indeed from Jumpstarter by using the verification algorithm. A reference implementation can be found [here](https://github.com/jumpstarter-io/help/wiki/Testing-Portal-Auth-Implementations#reference-implementation-in-php).

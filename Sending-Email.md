@@ -34,34 +34,26 @@ For Wordpress we recommend using [the WP Mail SMTP plugin](https://wordpress.org
 
 **Step 1.** Install the WP Mail SMTP plugin in your assembly by downloading it from: https://wordpress.org/plugins/wp-mail-smtp
 
-**Step 2.** The plugin needs to be automatically activated when Wordpress is installed and starts. Enable the plugin in the app env by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
+**Step 2.** The plugin needs to be automatically activated when Wordpress is installed and starts. Enable the plugin in the `wp-env.json` by adding `"wp-mail-smtp/wp_mail_smtp.php"` to the `plugins` array. Here's an example "Assembly Test App Env":
 
     {
-        "id": null,
-        "label": null,
-        "tagline": null,
-        "market_url": null,
-        "price_usd": null,
-        "extra_env": {
-            "plugins": [
-                "wp-mail-smtp/wp_mail_smtp.php"
-            ]
-        },
-        "icon_url": null
+        "plugins": ["wp-mail-smtp/wp_mail_smtp.php"]
     }
 
 Restart the assembly after updating the test app env and try starting init. Look at the log and make sure it prints "`[js-init.php] activating app plugin [wp-mail-smtp/wp_mail_smtp.php] (WP-Mail-SMTP)`".
 
 **Step 3.** Now we want to configure all the SMTP details. Normally the plugin expects the end user to specify these details in an admin page it adds, but this UX is poor. Instead we want to run the plugin in WPMU mode so it hides the SMTP admin page and use hard-coded SMTP settings in `wp-config.php` instead.
 
+To make this step work you should clone the [js-php-env](https://github.com/jumpstarter-io/js-php-env) repository, which gives you easy access to the `/app/env.json` contents.
+
 If you look at the top of `wp_mail_smtp.php` you can see the WPMU mode documented. Here's the recommended config that you should put in `wp-config.php`:
 
-    // Include js_get_env() to set config from Jumpstarter environment.
-    require_once __DIR__ . "/wp-content/plugins/jumpstarter/js_get_env.php";
+    // Include js-php-env to get config from Jumpstarter environment.
+    require_once __DIR__ . "../js-php-env/js-env.php";
 
     define('WPMS_ON', true);
-    define('WPMS_MAIL_FROM', js_get_env()["ident"]["user"]["email"]);
-    define('WPMS_MAIL_FROM_NAME', js_get_env()["ident"]["user"]["name"]);
+    define('WPMS_MAIL_FROM', js_env_get_value("ident.user.email"));
+    define('WPMS_MAIL_FROM_NAME', js_env_get_value("ident.user.name"));
     define('WPMS_MAILER', 'smtp');
     define('WPMS_SET_RETURN_PATH', 'false');
     define('WPMS_SMTP_HOST', 'smtp.mandrillapp.com'); // <- Enter SMTP host here.
@@ -72,8 +64,6 @@ If you look at the top of `wp_mail_smtp.php` you can see the WPMU mode documente
     define('WPMS_SMTP_PASS', 'password/api key');     // <- Enter password here.
 
 Change `WPMS_SMTP_HOST`, `WPMS_SMTP_USER` and `WPMS_SMTP_PASS`.
-
-Also make sure you're using version 3.0 (released 2015-01-15) or later of [the Jumpstarter plugin](https://github.com/jumpstarter-io/wp-jumpstarter) as `js_get_env()` support was added in 3.0.
 
 **Step 4.** Finally we should test our setup. The simplest way to do this is to send ourself a password reset. Start the Wordpress blog and go to `/wp-login.php?action=lostpassword`. If the email is delivered, everything works.
 

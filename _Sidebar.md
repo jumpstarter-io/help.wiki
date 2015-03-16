@@ -22,5 +22,9 @@
 - [Hardware](Introduction-to-Jumpstarter-Apps#hardware)
 - [Revenue Sharing](Introduction-to-Jumpstarter-Apps#revshare)
 
+**[Documentation](Documentation)**
+
+**[App Management](App-Management)**
+
 **Need help?**  
 - [[Contact Us]]

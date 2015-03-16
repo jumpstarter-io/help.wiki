@@ -67,7 +67,7 @@ run unzip -d /app/code/src/wp-content/themes/ themefile.zip
 
 #### Enabling a theme
 
-Installing a theme is not enough to make WordPress actually use it. We also need to tell the Jumpstarter plugin that the theme should be used. We do that by editing the file called `wp-env.json`.  The example `wp-env.json` file contains an instruction for the Jumpstarter plugin to use the theme named `twentyfourteen`, which is a part of the WordPress distribution. The name of the theme should match the name of the folder containing the theme. For example, if we have a theme called "my-theme" we need to make the `wp-env.json` file look like this:
+Installing a theme is not enough to make WordPress actually use it. We also need to tell the Jumpstarter plugin that the theme should be used. We do that by editing the file called [wp-env.json](https://github.com/jumpstarter-io/wp-jumpstarter#wp-envjson).  The example `wp-env.json` file contains an instruction for the Jumpstarter plugin to use the theme named `twentyfourteen`, which is a part of the WordPress distribution. The name of the theme should match the name of the folder containing the theme. For example, if we have a theme called "my-theme" we need to make the `wp-env.json` file look like this:
 
 ```json
 {

@@ -1,5 +1,7 @@
 So you just [signed up to Jumpstarter](https://jumpstarter.io/welcome) and registered to Become a Developer? Congratulations! This is how you get started with your first app.
 
+*Note*: this document contains detailed developer information. If you're just interested in trying the platform out, why not follow the [Getting started with WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console) guide?
+
 ##Development
 <a href="https://github.com/jumpstarter-io/help/wiki/images/create-app.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
@@ -11,7 +13,7 @@ You are then asked to add details of your app, but we can leave it for now and g
 
 ###Recipes
 
-The recommended approach to deploy your app to Jumpstarter is to use recipes. A recipe is a file with instructions that tell Jumpstarter what technology stack to install, what code base to download and what configurations to make. It's a very powerful tool and you can do everything from checking out Git repos, svn exports, copying files, creating symlinks, parsing files and replacing texts inside them. This approach has many advantages over installing everything manually, it's fast and deterministic. If you would install everything manually you would easily forget all the steps you took, while with a recipe everything is explicit and easy to understand. Recipes are also sharable within the community, for example we have a couple of official recipes that you can use as a base. Have a look at the content of our [WordPress recipe](https://github.com/jumpstarter-io/recipe-sample-wordpress/blob/master/Jumpstart-Recipe) to get a better understanding of it's content.
+The recommended approach to deploy your app to Jumpstarter is to use recipes. A recipe is a file with instructions that tell Jumpstarter what technology stack to install, what code base to download and what configurations to make. It's a very powerful tool and you can do everything from checking out Git repos, svn exports, copying files, creating symlinks, parsing files and replacing texts inside them. This approach has many advantages over installing everything manually, it's fast and deterministic. If you would install everything manually you would easily forget all the steps you took, while with a recipe everything is explicit and easy to understand. Recipes are also sharable within the community, for example we have a couple of official recipes that you can use as a base. Have a look at the content of our [WordPress recipe](https://github.com/jumpstarter-io/recipe-sample-wordpress/blob/master/Jumpstart-Recipe) to get a better understanding of its content.
 
 When you start your first app we recommend you to use one existing recipe and build upon it.
 
@@ -23,18 +25,19 @@ This is how it works. First, go ahead and install jsc on your computer.
 
 Mac OSX, Linux, Unix  | Windows
 ------------- | -------------
-1. Make sure you have pip installed by writing `pip --version` in a terminal. If not, install it with the following command: `sudo easy_install pip` <br/>2. Run `sudo pip install jsc`<br/><br/>**OS X users**: You also need to have XCode installed to compile jsc.  | 1. [Install Python 2.7x for Windows](https://www.python.org/downloads/), including pip.<br/>2. Open Command.<br/>3. Run `pip install jsc`<br/><br/>NOTE: Windows users must first install the <a href='http://www.microsoft.com/en-us/download/details.aspx?id=44266'>Microsoft Visual C++ Compiler for Python 2.7</a><br/>
+1. Make sure you have pip installed by writing `pip --version` in a terminal. If not, install it with the following command: `sudo easy_install pip` <br/>2. Run `sudo pip install jsc`<br/><br/>**OS X users**: You also need to have XCode installed to compile jsc dependencies.  | 1. [Install Python 2.7x for Windows](https://www.python.org/downloads/), including pip. Make sure that you choose to add python to PATH.<br/>2. Install the <a href='http://www.microsoft.com/en-us/download/details.aspx?id=44266'>Microsoft Visual C++ Compiler for Python 2.7</a><br/>3. Open Command (cmd).<br/>4. Run `pip install jsc`<br/><br/>
 
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/jsc.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
  alt="See it in action" title="See it in action" align="right" /></a> To connect to your assembly, login to Jumpstarter and navigate to `Your Company Name → Manage Apps → Your App → Containers` and on the line for you App Assembly click the `Start` button and then the `Info` button. A new window will open and show you the JSC Command. Open a Terminal (Linux/Unix, OS X) or Command (Windows) and type the command to connect to your assembly.
 
+<a name="clean-and-deploy"></a>
 ###Cleaning your Assembly, Deploying a Recipe and running your code
 
 You connect to your assembly with the command `jsc YOUR-CONTAINER-ID`
 
-Once you are connected to your assembly you will be greated with *"Welcome to jsc!"*. First you need to make sure the assembly is empty with the command `clean`. This will prevent you from keeping files you are no longer using. Make it into a habit to clean your assembly before you run your recipe.
+Once you are connected to your assembly you will be greeted with *"Welcome to jsc!"*. First you need to make sure the assembly is empty with the command `clean`. This will prevent you from keeping files you are no longer using. Make it into a habit to clean your assembly before you run your recipe.
 
 Deploying a recipe can be done in two ways. Either you store the recipe and associated files locally, or you run it from a github repository. In jsc you simply use the `deploy` command to initiate the recipe, if the recipe is local jsc will upload all the files associated to the container for you, if it's external it will download the files automatically. Once it is deployed successfully you can run the init script (which tells Jumpstarter what processes to start, such as the web server of your choice specified in the recipe) so you can visit your assembly in a browser. Use the command `run` in jsc to start the init script. Visit your app assembly in a browser by either clicking the `HTTP` button inside Jumpstarter or simply just visiting [http://YOUR-CONTAINER-ID.jump.st](http://YOUR-CONTAINER-ID.jump.st). You can turn off the init script via jsc at any time by clicking CTRL+C on your keyboard.
 
@@ -61,11 +64,11 @@ Once your recipe is installed it will add files to the `/app/code` path in your 
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/trial.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> To test your app from an end user perspective the easiest way is to create a test instance. Test instances bahaves like commercial instances but they are for free and only runs for 6 hours. Simply navigate to `Your Company Name → Manage Apps → Your App → Containers` and select the snapshot you want to test in the dropdown and click the `New Test Instance` button. 
+ alt="See it in action" title="See it in action" align="right" /></a> To test your app from an end user perspective the easiest way is to create a test instance. Test instances simulate what the user will experience when trialling or subscribing to your app. The only difference is that test instances have a limited run time of 6 hours. To create a test instance of your app, simply navigate to `Your Company Name → Manage Apps → Your App → Containers` and select the snapshot you want to test in the dropdown and click the `New Test Instance` button. 
 
-You can at any time mark the test instance of your choice and change it's snapshot to try out a different snapshot. This is great to test changes to your code base i.e. before a new release. However, it's recommended to do most of the testing during development in the assembly instead to avoid the need of creating a new snapshot everytime you want to try some changes.
+You can at any time mark the test instance of your choice and change its snapshot to try out a different snapshot. This is great to test changes to your code base i.e. before a new release. However, it's recommended to do most of the testing during development in the assembly instead to avoid the need of creating a new snapshot everytime you want to try some changes.
 
-In the same manner you can also mark any commercial instance to change it's snapshot to i.e. test a snapshot on just one instance before pushing the update to the rest. But we will dive into that later.
+In the same manner you can also mark any commercial instance to change its snapshot to i.e. test a snapshot on just one instance before pushing the update to the rest. But we will dive into that later.
 
 When you are done testing it's time to publish the app to the world.
 
@@ -73,27 +76,36 @@ When you are done testing it's time to publish the app to the world.
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/publicprofile.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> As a developer you will have a public Developer Profile where your apps will be listed. Before you launch your app you should make sure that it's up to date. You are able to select a desired URL, add a logo, a description, a contact email address and a link to your web site. The logo shall be PNG and no wider than 1070px.
+ alt="See it in action" title="See it in action" align="right" /></a> 
 
-##Add App Details, Price.
+As a developer you have a public Developer Profile where users can see what apps you have published and basic information about you. For this profile you are able to choose your profile link, description of you, contact email and website url. The link you choose determines the url at which your profile is available. If you choose the link `i-am-developer` your profile will found at `https://jumpstarter.io/i-am-developer`.
+
+You can also set a logo for your company. Any png image is ok, but we recommend you to use one that's no more than 1070px wide.
+
+##Add App Details, Price
 Go to `Your Company Name → Manage Apps → Your App → Details` to add information about your App. This is public information that your future users will face when they signup for a trial or buy your app here on Jumpstarter. Select a tag line that describes your app and use the description field to give more details.
 
 ###Link
 
-You are free to choose a Jumpstarter URL for your app landing page. This is where your customers will read more about your app and signup to Jumpstarter to buy or trial your app.
+The link is what decides how the app's Jumpstarter URL will look like. This is where your customers can read more about your app and signup to Jumpstarter to buy or trial your app. The link is used in combination with your developer profile link so if your developer profile link is `i-am-developer` and your app link is `my-app`, the full Jumpstarter URL would be `https://jumpstarter.io/i-am-developer/my-app`.
 
 ###Trial
-You can choose if your app should be available for a free trial or not, and you can select a number of days between 0-7. Our data shows that Apps that has a free trial converts better. Every Jumpstarter user can try your app once, if their trial runs out they have to buy your app to continue to use it (provided that your app is for sale).
+You can choose if your app should be available for a free trial or not, and you can select a number of days between 1-7. Our data shows that Apps that has a free trial converts better. Every Jumpstarter user can try your app once, if their trial runs out they have to buy your app to continue to use it (provided that your app is for sale).
 
 ###Price
-Make sure the app is available for sale by checking the box "Allow purchase". You are free to choose a monthly price (excluding VAT) between $10-$999/month and you will get 70% as a developer after a small hosting cost has been deducted. Your customers will add their credit card once when they buy your app and we will charge them every month automatically.
+Make sure the app is available for sale by checking the box "Allow purchase". You are free to choose a monthly price (excluding VAT) between \$10 - \$999 / month and you will get 70% as a developer after a small hosting cost has been deducted. Your customers will add their credit card once when they buy your app and we will charge them every month automatically.
 
 ###Logo
 
-Don't forget to upload an icon, use a PNG file with the dimensions of 200x200 pixels. Transparent png is ok.
+Don't forget to upload an icon, use a PNG file with the dimensions of 200x200 pixels. A transparent png is preferred.
+
 
 ##Publish the app
 
 When you are satisfied with the information provided under `Your Company Name → Manage Apps → Your App → Details` you can publish your app by checking the box `Published` at the bottom of the form before you Save the details. You can unpublish your app att any time to prevent new users trialing and buying your app. However, this will not effect the users that already have bought your app while it was published.
 
-Once you publish your app it's available to the world! Anyone can now trial and buy your app while you sit back and relax. Please ping us when you do and we may help you spread the word.
+Once you publish your app it's available to the world! Anyone can now trial and buy your app while you sit back and relax. Please ping us when you do and we can help you spread the word.
+
+##Promoting the app
+
+As we said earlier we would be happy to help you to spread the word about your app, however that task is primarily up to you. Promotion we can help with is for example tweeting and featuring your app on our home page and blog posts. Send us a message when you publish your app and we'll see what we can do. Also we are currently working on promotional packages for your apps that will help you to further expose your Jumpstarter integration on your own web pages.
