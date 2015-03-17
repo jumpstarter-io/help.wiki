@@ -25,7 +25,7 @@ This is how it works. First, go ahead and install jsc on your computer.
 
 Mac OSX, Linux, Unix  | Windows
 ------------- | -------------
-1. Make sure you have pip installed by writing `pip --version` in a terminal. If not, install it with the following command: `sudo easy_install pip` <br/>2. Run `sudo pip install jsc`<br/><br/>**OS X users**: You also need to have XCode installed to compile jsc dependencies.  | 1. [Install Python 2.7x for Windows](https://www.python.org/downloads/), including pip. Make sure that you choose to add python to PATH.<br/>2. Install the <a href='http://www.microsoft.com/en-us/download/details.aspx?id=44266'>Microsoft Visual C++ Compiler for Python 2.7</a><br/>3. Open Command (cmd).<br/>4. Run `pip install jsc`<br/><br/>
+1. Make sure you have pip installed by writing `pip --version` in a terminal. If not, install it with the following command: `sudo easy_install pip` <br/>2. Run `sudo pip install jsc`<br/><br/>**OS X users**: You also need to have XCode installed to compile jsc dependencies. **Ubuntu (and possibly other Debian based distros)**: You will need to install the python-dev package before installing JSC | 1. [Install Python 2.7x for Windows](https://www.python.org/downloads/), including pip. Make sure that you choose to add python to PATH.<br/>2. Install the <a href='http://www.microsoft.com/en-us/download/details.aspx?id=44266'>Microsoft Visual C++ Compiler for Python 2.7</a><br/>3. Open Command (cmd).<br/>4. Run `pip install jsc`<br/><br/>
 
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/jsc.gif" target="blank">
