@@ -18,7 +18,7 @@
 	- [/app/state](Introduction-to-Jumpstarter-Apps#state)
 	- [/app/code/init](Introduction-to-Jumpstarter-Apps#init)
 - [Technology Stack & System](Introduction-to-Jumpstarter-Apps#techstack)
-- [Submit for review](Introduction-to-Jumpstarter-Apps#submit)
+- [Publish your App](Introduction-to-Jumpstarter-Apps#publish-your-app)
 - [Hardware](Introduction-to-Jumpstarter-Apps#hardware)
 - [Revenue Sharing](Introduction-to-Jumpstarter-Apps#revshare)
 
