@@ -70,8 +70,8 @@ When an instance of the app is started the file `/app/env.json` contains a lot o
         "app": { 
           "id": "fddzzz",
           "name": "App name",
-          "plan_name"
-          "icon_url": "https://jumpstarter.io:23511/wblob/9ddb103d7480eb8d658fc5167bfb5856"
+          "plan_name": "TRIAL",
+          "icon_url": "https://jumpstarter.io/wblob/9ddb103d7480eb8d658fc5167bfb5856"
         }
       },
       "settings": {
