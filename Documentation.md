@@ -8,3 +8,5 @@ You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it
 | [env.json](env.json) | Full definition of env.json. |
 | [Jumpstart](Jumpstart) | Our package manager with safe packages. |
 | [Sending Email](Sending-Email) | On sending email from a Jumpstater app. |
+| [JSC](Jumpstarter-Console)| The Jumpstarter Console.|
+| [Software Lists and Tracking](Software-Lists)| Get notified when your app dependencies gets updated. |

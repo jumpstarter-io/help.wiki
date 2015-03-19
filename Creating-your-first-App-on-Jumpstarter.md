@@ -17,55 +17,16 @@ The recommended approach to deploy your app to Jumpstarter is to use recipes. A 
 
 When you start your first app we recommend you to use one existing recipe and build upon it.
 
-###Developer Console
+###Jumpstarter Console
 
-To upload your recipes we built a Command Line Interface called `jsc` (Jumpstarter Developer Console) that you install locally on your computer. By using a terminal or a command line you can then connect and deploy recipes to your container.
+To upload your recipes we built a Command Line Interface called `jsc` (Jumpstarter Console) that you install locally on your computer. By using a terminal or a command line you can then connect and deploy recipes to your container.
 
-This is how it works. First, go ahead and install jsc on your computer.
-
-####Install on OS X
-
-1. Install Xcode
-2. Check if pip is installed by running `pip --version`
-3. If not run `sudo easy_install pip`
-4. Run `pip install jsc`
-
-####Install on Linux
-
-Installation on Linux differs depending on what distribution you're using. Here we've outlined the process on three common distros: Arch, Ubuntu and Fedora. The installation steps assume a fresh install of the operating system.
-
-Arch:
-
-```bash
-# pacman -Sy base-devel python2 pip2
-# pip install jsc
-```
-
-Ubuntu:
-
-```bash
-# apt-get install python-dev python-pip
-# pip install jsc
-```
-
-Fedora:
-
-```bash
-# yum install -y gcc python-devel python-pip
-# pip install jsc
-```
-
-####Install on Windows
-
-1. Install the [Microsoft Visual C++ Compiler for Python 2.7](http://www.microsoft.com/en-us/download/details.aspx?id=44266)
-2. Install [Python 2.7x for Windows](https://www.python.org/downloads/) (make sure that you choose to both install pip and place python in PATH)
-3. Open Command (cmd)
-4. Run `pip install jsc`
+This is how it works. First, go ahead and install jsc on your computer by following [these instructions](Jumpstarter-Console#installation)
 
 ####Connecting
 <a href="https://github.com/jumpstarter-io/help/wiki/images/jsc.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> To connect to your assembly, login to Jumpstarter and navigate to `Your Company Name → Manage Apps → Your App → Containers` and on the line for you App Assembly click the `Start` button and then the `Info` button. A new window will open and show you the JSC Command. Open a Terminal (Linux/Unix, OS X) or Command (Windows) and type the command to connect to your assembly.
+ alt="See it in action" title="See it in action" align="right" /></a> To connect to your assembly, login to Jumpstarter and navigate to `Your Company Name → Manage Apps → Your App → Containers` and on the line for you App Assembly click the `Start` button and then the `Info` button. A new window will open and show you the JSC Command. Open a Terminal (Linux, OS X) or Command (Windows) and type the command to connect to your assembly.
 
 <a name="clean-and-deploy"></a>
 ###Cleaning your Assembly, Deploying a Recipe and running your code
