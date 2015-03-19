@@ -142,7 +142,7 @@ rinsert $file $find $insert | like insert but searches from end
 
 An important feature in `jsc` is that when your recipe uses the `package` and `gd` commands it tracks the versions installed. That way we can contact you when there are updates available, relieving you of the stress to keep yourself up to date with all your dependencies.
 
-Read more about software tracking [here](Software-Tracking).
+Read more about software lists and tracking [here](Software-Lists).
 
 <a name="ssh-keys"></a>
 #SSH Keys
