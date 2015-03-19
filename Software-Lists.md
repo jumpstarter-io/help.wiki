@@ -2,13 +2,13 @@
 
 Jumpstarter can keep track of your app's dependencies and notify you when they've been updated. This is what we call software lists and tracking. Simply put [jsc](Jumpstarter-Console) syncs the packages you install and the git repos you clone in your [recipes](Jumpstarter-Console#recipes) to the Jumpstarter backend, which then periodically polls for changes to these resources. If a dependency has been updated you will be notified about what's happened.
 
-Software lists can be viewed by clicking on the `INFO` button of either the app assembly or instances. The difference is that for the assembly the latest reported software list will be presented while the instances will show the software list that was current at the time when the snapshot for the instance was created.
+Software lists can be viewed by clicking on the `INFO` button of either the app assembly or instances. The difference is that for the assembly the latest deployed software list will be presented while the instances will show the software list that was deployed at the time when the snapshot was created.
 
 This is how the info windows looks when viewed on a newly created assembly:
 <img src="images/software_lists/assembly_empty.png" />
-Since the assembly is completely new, no software or dependencies has been reported and the interface is rather uninteresting.
+Since the assembly is completely new, no software or dependencies has been reported and the info pane is quite empty.
 
-By doing the following we get a much more interesting interface:
+Let's deploy a recipe that uses the software list integrations:
 
 ```
 	$ jsc tstntn
@@ -31,12 +31,12 @@ By doing the following we get a much more interesting interface:
 	
 ```
 
-Now we have used jsc for the first time in the assembly and we've deployed the Jumpstarter example recipe for WordPress. By analyzing the assembly info interface now we see a whole bunch of interesting information. 
+Deployment is done and if we take a look at the info pane again we see that it now shows a list of software that was installed during the recipe deploy. 
 
 <img src="images/software_lists/assembly_with_software.png"/>
 
-The first thing we can note is that we now have a list of software displayed. Further we can note that the list is split into software labeled with `Jumpstart distro package` and others labelled with `Git`.
+The list is split into two sections where the first shows the software that was installed using the `package` command while the second shows all repos that was cloned using the `gd` command. 
 
-`Jumpstart distro package` refers to software that has been installed with the `package` command in a recipe through [jsc](Jumpstarter-Console).
+Using this information the Jumpstarter backend will now poll the git repos you have used and as soon as we detect any new releases we will contact you with this information so that you can decide if you need to upgrade or not.
 
-The list elements marked with `Git` are resources cloned with the `gd` recipe command and as such the Jumpstarter backend will periodically poll for new releases of the repo and notify you when that happens so that you can decide if you should upgrade or not.
+
