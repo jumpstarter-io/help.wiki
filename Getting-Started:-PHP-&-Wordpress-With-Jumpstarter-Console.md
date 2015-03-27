@@ -2,7 +2,7 @@ This is a quickstart guide that will show you the bare minimum for creating
 a WordPress theme based app in Jumpstarter with Jumpstarter Console.
 
 ## Prerequisites
-[Jumpstarter Console](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter#developer-console) installed
+[Jumpstarter Console](https://github.com/jumpstarter-io/help/wiki/Creating-your-first-App-on-Jumpstarter#jumpstarter-console) installed
 
 ## App
 
