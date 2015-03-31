@@ -10,3 +10,4 @@ You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it
 | [Sending Email](Sending-Email) | On sending email from a Jumpstater app. |
 | [JSC](Jumpstarter-Console)| The Jumpstarter Console.|
 | [Software Lists and Tracking](Software-Lists)| Get notified when your app dependencies gets updated. |
+| [Developer API](Developer-API) | On using the developer API to interact with your assemblies. |
