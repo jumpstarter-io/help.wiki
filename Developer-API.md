@@ -58,11 +58,13 @@ _none_
 	
 Response:
 
-_none_
+`null`
 
 Example:
 
 	curl https://jumpstarter.io/api/v0/assembly/wpzwml/start -u "stfnjm:6b2c1dc41f12df7b4de9f4c155ed8ae1"
+
+---
 
 ###Stop
 
@@ -78,11 +80,13 @@ _none_
 	
 Response:
 
-_none_
+`null`
 
 Example:
 
 	curl https://jumpstarter.io/api/v0/assembly/wpzwml/stop -u "stfnjm:6b2c1dc41f12df7b4de9f4c155ed8ae1"
+
+---
 
 ###Snapshot
 
@@ -98,11 +102,13 @@ _none_
 	
 Response:
 
-_none_
+`null`
 
 Example:
 
 	curl https://jumpstarter.io/api/v0/assembly/wpzwml/snapshot -u "stfnjm:6b2c1dc41f12df7b4de9f4c155ed8ae1"
+
+---
 
 ###Scripted interaction
 
