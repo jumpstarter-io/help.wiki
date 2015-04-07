@@ -61,7 +61,7 @@ ex:
 	jsc tmptbp
 ```
 
-**A note about authentication:** When connecting to an assembly you need to prove that the assembly is yours. This can be done by either providing jsc with a password when asked or by using [ssh key](#ssh-keys) authentication. 
+**A note about authentication:** When connecting to an assembly you need to prove that the assembly is yours. This can be done by either providing jsc with a password when asked or by using [ssh key](SSH-Keys) authentication. 
 
 While running jsc you can query it for help by issuing `help`, i.e:
 
@@ -79,6 +79,7 @@ While running jsc you can query it for help by issuing `help`, i.e:
 ```
 
 You can also get get usage of each documented command, i.e:
+
 ```
     tmptbp> help deploy
 
@@ -156,50 +157,10 @@ replace $file $find $replace | find all occurences of $find and replaces with $r
 insert $file $find $insert | like replace but inserts after occurance instead of replacing
 rinsert $file $find $insert | like insert but searches from end
 
+
 # Software version tracking
 
 An important feature in `jsc` is that when your recipe uses the `package` and `gd` commands it tracks the versions installed. That way we can contact you when there are updates available, relieving you of the stress to keep yourself up to date with all your dependencies.
 
 Read more about software lists and tracking [here](Software-Lists).
 
-<a name="ssh-keys"></a>
-#SSH Keys
-
-SSH keys are one way of authenticating logins without using a password. This is extremely convenient when you have multiple Jumpstarter projects that you need to access frequently and want to avoid the pain of entering a password each time.
-
-###Howto generate ssh keys
-**Mac/Linux**
-* Open the terminal
-* Type the following command to generate an SSH key 
-
-`ssh-keygen -t rsa`
-
-* Keep pressing enter until the key is generated
-* Type the following command to view the newly generated SSH key
-
-`cat  ~/.ssh/id_rsa.pub`
-
-It should look something like this:
-
-```
-ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ(lots of text)5U52RJLpuIkL user@host
-```
-
-* Copy the entire contents of the file
-* Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Key
-* Start jsc to verify that the key works
-
-**Windows**
-
-* Fire up cmd
-* Issue `mkdir C:\Users\<username>\.ssh`
-* Download [PuTTygen](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
-* (Parameters Panel) At the bottom panel you are able to choose what type of key to generate. Select SSH2 RSA
-* (Actions Panel) Click the **Generate** button
-* (Key Panel) Move the mouse around in order to generate the key until the progress bar is full
-* (Conversions Menu) Click `Export OpenSSH key`, ignore warning about passphrase. Save the file as `id_rsa` in `C:\Users\<username>\.ssh\`
-* (Actions Panel) Click `Save public key`. Save the file as `id_rsa.pub` in `C:\Users\<username>\.ssh\`
-* (Key Panel) Right click in the field **Public key for pasting into…** and choose Select All
-* (Key Panel) Right click again in the same text field and choose **Copy**
-* Go to SSH Keys and paste the contents of your key, then click **Add Key**
-* Start jsc to verify that the key works

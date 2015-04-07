@@ -8,6 +8,7 @@ You should first read our [introduction](Introduction-to-Jumpstarter-Apps) as it
 | [env.json](env.json) | Full definition of env.json. |
 | [Jumpstart](Jumpstart) | Our package manager with safe packages. |
 | [Sending Email](Sending-Email) | On sending email from a Jumpstater app. |
-| [JSC](Jumpstarter-Console)| The Jumpstarter Console.|
+| [JSC](Jumpstarter-Console) | The Jumpstarter Console. |
+| [SSH Keys](SSH-Keys) | How to create SSH keys and use them. |
 | [Software Lists and Tracking](Software-Lists)| Get notified when your app dependencies gets updated. |
 | [Developer API](Developer-API) | On using the developer API to interact with your assemblies. |
