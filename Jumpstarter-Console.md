@@ -10,9 +10,10 @@ With the Jumpstarter Console you get the power of [recipes](#recipes) to help yo
 jsc is a project written in python and is available with the python package manager `pip`. However it does have some dependencies that must be resolved before usage. Here are guides on how to setup jsc on [OS X](#install-osx), [Linux](#install-linux) and [Windows](#install-windows).
 
 <a name="install-osx"></a>
-###OS X
+###OS X (Mavericks and newer)
 
-1. Install Xcode
+1. Install Command line tools by opening a terminal and run:
+    $ xcode-select --install
 2. Check if pip is installed by running `pip --version`
 3. If not run `sudo easy_install pip`
 4. Run `pip install jsc`
