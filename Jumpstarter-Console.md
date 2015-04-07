@@ -26,7 +26,7 @@ Arch:
 
 ```
 	# pacman -Sy base-devel python2 pip2
-	# pip install jsc
+	# pip2 install jsc
 ```
 
 Ubuntu:
