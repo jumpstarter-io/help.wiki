@@ -63,7 +63,7 @@ ex:
 
 **A note about authentication:** When connecting to an assembly you need to prove that the assembly is yours. This can be done by either providing jsc with a password when asked or by using [ssh key](#ssh-keys) authentication. 
 
-While running jsc you can query it for help by issuing `help`, ex:
+While running jsc you can query it for help by issuing `help`, i.e:
 
 ```
 	tmptbp> help
@@ -77,6 +77,24 @@ While running jsc you can query it for help by issuing `help`, ex:
 	======================
 	quit
 ```
+
+You can also get get usage of each documented command, i.e:
+```
+    tmptbp> help deploy
+
+    Usage:
+      deploy [--dev] <path>
+
+    Deploys a recipe.
+
+    Arguments:
+      <path>        A path to the local recipe or a git repo which contains a recipe.
+
+    Options:
+      --dev         Uses git clone instead of git archive to keep .git.
+                    This should NOT be done on an assembly that are going to be released.
+```
+
 
 In addition to executing each command manually, jsc can also be run in non-interactive mode. This basically means that you have an easy way to integrate running jsc [commands](#commands) as a part of other scripts. Here are some examples on running jsc with a set of commands:
 
