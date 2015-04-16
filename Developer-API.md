@@ -45,7 +45,47 @@ API endpoint format: `/assembly/<assembly_id>/<action>`
 _Note_:`<assembly_id>` can be found on the app's container page in the `ID` column of the first row (the one labeled `App assembly`).
 
 
+###State
+
+_Fetches the current state of an assembly_
+
+API endpoint:
+
+	/assembly/<assembly_id>/state
+
+Parameters:
+
+_none_
+
+Response:
+
+	{
+		state: STATE_STRING
+	}
+
+Where _STATE\_STRING_ is one the following:
+
+|Value| Assembly is: |
+|-----|--------|
+|_creating_| being created.|
+|_starting_| booting up. |
+|_running_| running normally. |
+|_stopping_| about to stop. |
+|_snapshotting_| stopped and in the process of having its `/app/code/` snapshotted. |
+|_stopped_| not running. |
+
+
+Example:
+
+	curl https://jumpstarter.io/api/v0/assembly/wpzwml/state -u "stfnjm:6b2c1dc41f12df7b4de9f4c155ed8ae1"
+
+	{"state":"stopped"}
+
+---
+
+
 ###Start
+
 _Starts the specified assembly_
 
 API endpoint:
