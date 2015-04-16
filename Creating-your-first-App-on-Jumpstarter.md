@@ -1,6 +1,10 @@
 So you just [signed up to Jumpstarter](https://jumpstarter.io/welcome) and registered to Become a Developer? Congratulations! This is how you get started with your first app.
 
-*Note*: this document contains detailed developer information. If you're just interested in trying the platform out, why not follow the [Getting started with WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console) guide?
+<a href="https://vimeo.com/125148208" target="blank">
+<img src="https://github.com/jumpstarter-io/help/wiki/images/wordpress-screencast.png"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
+We suggest you to have a look at our screencast that walks you through the process of creating an app based on WordPress. The guide below contains generic yet detailed developer information that is valuable for all Jumpstarter developers. If you want to test Jumpstarter quickly, you can follow our [Getting started with WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console) guide.
 
 ##Development
 <a href="https://github.com/jumpstarter-io/help/wiki/images/create-app.gif" target="blank">
