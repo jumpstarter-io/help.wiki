@@ -15,7 +15,7 @@ jsc is a project written in python and is available with the python package mana
 1. Install Command line tools by opening a terminal and run: `xcode-select --install`
 2. Check if pip is installed by running `pip --version`
 3. If not run `sudo easy_install pip`
-4. Run `pip install jsc`
+4. Run `sudo pip install jsc`
 
 <a name="install-linux"></a>
 ###Linux
