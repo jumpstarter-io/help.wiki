@@ -1,4 +1,4 @@
-#env.json 
+#env.json
 
 When an instance of the app is started the file `/app/env.json` contains a lot of valuable information that won't change without the container being restarted. It contains information about the user, the instance and the app in addition to all the values of the available settings.
 
@@ -7,20 +7,20 @@ When an instance of the app is started the file `/app/env.json` contains a lot o
 ### ident
     {
         "user":      object
-        "container": object 
+        "container": object
         "app":       object
     }
 
 #### ident.user
     {
         "email":     string(1-256)
-        "name":      string(0-256) 
+        "name":      string(0-256)
         "login_url": string(0-256)  # Used in reflected login.
     }
 
 #### ident.container
     {
-        "id":          string(8-64) # Immutable 
+        "id":          string(8-64) # Immutable
         "session_key": string(64)   # Shared secret for authentication in portals
         "trial":       bool
         "is_assembly": bool
@@ -28,8 +28,8 @@ When an instance of the app is started the file `/app/env.json` contains a lot o
 
 #### app
     {
-        "id":         string(8-64)         
-        "name":       string(0-64)      
+        "id":         string(8-64)
+        "name":       string(0-64)
         "plan_name":  string(0-64)
         "icon_url":   string(0-256)   #Link to your app icon.
     }
@@ -54,20 +54,20 @@ When an instance of the app is started the file `/app/env.json` contains a lot o
     }
 
 ## Example
-    { 
-      "ident": { 
-        "user": { 
-          "email": "jenny@example.org", 
+    {
+      "ident": {
+        "user": {
+          "email": "jenny@example.org",
           "name": "Jenny Doe",
           "login_url": "https://jumpstarter.io/reflected-login"
-        }, 
-        "container": { 
+        },
+        "container": {
           "id": "rssfdr",
           "session_key": "baadf00d123abc1234",
-          "trial": false,
+          "trial": true,
           "is_assembly": false
-        }, 
-        "app": { 
+        },
+        "app": {
           "id": "fddzzz",
           "name": "App name",
           "plan_name": "TRIAL",
@@ -88,4 +88,3 @@ When an instance of the app is started the file `/app/env.json` contains a lot o
         }
       }
     }
-

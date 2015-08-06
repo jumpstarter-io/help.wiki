@@ -7,7 +7,7 @@ SSH keys are one way of authenticating logins without using a password. This is 
 **Linux / OS X**
 
 * Open the terminal
-* Type the following command to generate an SSH key 
+* Type the following command to generate an SSH key
 
 `ssh-keygen -t rsa`
 
@@ -24,7 +24,6 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ...lots of text...5U52RJLpuIkL user@host
 
 * Copy the entire contents of the file
 * Go to SSH Keys in Jumpstarter and paste the contents of your key, then click Add Key
-* Start [jsc](Jumpstarter-Console) to verify that the key works
 
 **Windows**
 
@@ -40,4 +39,3 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQ...lots of text...5U52RJLpuIkL user@host
 * (Key Panel) Right click again in the same text field and choose **Copy**
 * Go to SSH Keys and paste the contents of your key, then click **Add Key**
 * Start jsc to verify that the key works
-

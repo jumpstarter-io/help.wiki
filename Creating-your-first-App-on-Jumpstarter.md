@@ -4,7 +4,7 @@ So you just [signed up to Jumpstarter](https://jumpstarter.io/welcome) and regis
 <img src="https://github.com/jumpstarter-io/help/wiki/images/wordpress-screencast.png"
  alt="See it in action" title="See it in action" align="right" /></a>
 
-We suggest you to have a look at our screencast that walks you through the process of creating an app based on WordPress. The guide below contains generic yet detailed developer information that is valuable for all Jumpstarter developers. If you want to test Jumpstarter quickly, you can follow our [Getting started with WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console) guide.
+We suggest you to have a look at our screencast that walks you through the process of creating an app based on WordPress. The guide below contains generic yet detailed developer information that is valuable for all Jumpstarter developers.
 
 ##Development
 <a href="https://github.com/jumpstarter-io/help/wiki/images/create-app.gif" target="blank">
@@ -20,12 +20,6 @@ You are then asked to add details of your app, but we can leave it for now and g
 The recommended approach to deploy your app to Jumpstarter is to use recipes. A recipe is a file with instructions that tell Jumpstarter what technology stack to install, what code base to download and what configurations to make. It's a very powerful tool and you can do everything from checking out Git repos, svn exports, copying files, creating symlinks, parsing files and replacing texts inside them. This approach has many advantages over installing everything manually, it's fast and deterministic. If you would install everything manually you would easily forget all the steps you took, while with a recipe everything is explicit and easy to understand. Recipes are also sharable within the community, for example we have a couple of official recipes that you can use as a base. Have a look at the content of our [WordPress recipe](https://github.com/jumpstarter-io/recipe-sample-wordpress/blob/master/Jumpstart-Recipe) to get a better understanding of its content.
 
 When you start your first app we recommend you to use one existing recipe and build upon it.
-
-###Jumpstarter Console
-
-To upload your recipes we built a Command Line Interface called `jsc` (Jumpstarter Console) that you install locally on your computer. By using a terminal or a command line you can then connect and deploy recipes to your container.
-
-This is how it works. First, go ahead and install jsc on your computer by following [these instructions](Jumpstarter-Console#installation)
 
 ####Connecting
 <a href="https://github.com/jumpstarter-io/help/wiki/images/jsc.gif" target="blank">
@@ -64,7 +58,7 @@ Once your recipe is installed it will add files to the `/app/code` path in your 
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/trial.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> To test your app from an end user perspective the easiest way is to create a test instance. Test instances simulate what the user will experience when trialling or subscribing to your app. The only difference is that test instances have a limited run time of 6 hours. To create a test instance of your app, simply navigate to `Your Company Name → Manage Apps → Your App → Containers` and select the snapshot you want to test in the dropdown and click the `New Test Instance` button. 
+ alt="See it in action" title="See it in action" align="right" /></a> To test your app from an end user perspective the easiest way is to create a test instance. Test instances simulate what the user will experience when trialling or subscribing to your app. The only difference is that test instances have a limited run time of 6 hours. To create a test instance of your app, simply navigate to `Your Company Name → Manage Apps → Your App → Containers` and select the snapshot you want to test in the dropdown and click the `New Test Instance` button.
 
 You can at any time mark the test instance of your choice and change its snapshot to try out a different snapshot. This is great to test changes to your code base i.e. before a new release. However, it's recommended to do most of the testing during development in the assembly instead to avoid the need of creating a new snapshot everytime you want to try some changes.
 
@@ -76,7 +70,7 @@ When you are done testing it's time to publish the app to the world.
 
 <a href="https://github.com/jumpstarter-io/help/wiki/images/publicprofile.gif" target="blank">
 <img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a> 
+ alt="See it in action" title="See it in action" align="right" /></a>
 
 As a developer you have a public Developer Profile where users can see what apps you have published and basic information about you. For this profile you are able to choose your profile link, description of you, contact email and website url. The link you choose determines the url at which your profile is available. If you choose the link `i-am-developer` your profile will found at `https://jumpstarter.io/i-am-developer`.
 

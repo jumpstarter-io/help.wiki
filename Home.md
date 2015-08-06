@@ -4,7 +4,7 @@ Welcome to the **Jumpstarter Wiki** for app developers. Feel free to contribute 
 
 | Introduction | Getting Started Guides | Further Reading |
 |----------------------------|---------------------|---------------|
-| [[Introduction to Jumpstarter Apps]] | [Creating your first App](Creating your first App on Jumpstarter),<br/> [Getting started: PHP & WordPress](https://github.com/jumpstarter-io/help/wiki/Getting-Started:-PHP-&-Wordpress-With-Jumpstarter-Console) | [Documentation](Documentation)<br/>[App Management](App-Management) |
+| [[Introduction to Jumpstarter Apps]] | [Creating your first App](Creating your first App on Jumpstarter) | [Documentation](Documentation) |
 |  A must-read that you should start with. | Hands on guides. | Important information for you as a developer|
 
 ##Help and support
