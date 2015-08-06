@@ -6,7 +6,7 @@ The auth token is comprised of the following parts:
 
 _Note that the numbers are indeed in bits, not bytes._
 
-    x* = randomly generated session id for instance (256b) 
+    x* = randomly generated session id for instance (256b)
     y = randomly generated salt for cookie (256b)
     e = big endian encoded unix epoch expire time in seconds (64b)
 
@@ -17,7 +17,7 @@ The last steps in the auth token creation is concatenating the values e, y and x
 _*The session id, x, is a shared secret that is readable in [/app/env.json]_
 
 
-##Steps for testing 
+##Steps for testing
 
 * SSH into the assembly
 
@@ -33,7 +33,7 @@ While at the assembly page open up the developer console in your browser and iss
 Replace &lt;asm_id&gt; with the assembly id. (can be found in the url bar)
 
 The result of this call will look something like this:
-    
+
     0000000054806bc7f60b3fe8bcbc1052a34cda8027987b61439699b9b133f359944948e0618247597ef271423e3bda45694591843ee1af6ee144019e57687e69e42e775b7f16ed2a
 
 which is the auth token _z_.
@@ -43,6 +43,8 @@ _Note that this token only will be valid for 20 seconds, so keep in mind that wh
 At this point you will have _x_ (from /app/env.json) and _z_ and should be able to at use them to test your auth mechanism.
 
 ##Reference implementation in PHP
+
+Instead of writing this code yourself, you can check out the `js-php-env` repo over at [github](https://github.com/jumpstarter-io/js-php-env).
 
 ```php
 function js_auth_verify($x, $z) {
@@ -102,4 +104,3 @@ function do_portal_auth() {
     // TODO: setup session
 }
 ```
-    
