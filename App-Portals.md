@@ -1,6 +1,6 @@
 # App Portals
 
-Jumpstarter portals makes life easier for your user as they can immediately travel to the right place in your application with a single click. This allows you to have a generic index page for visitors that is not cluttered with instructions for the app owner.
+Jumpstarter portals makes life easier for your users as they can immediately travel to the right place in your application with a single click. This allows you to have a generic index page for visitors that is not cluttered with instructions for the app owner.
 
 A portal can also be authenticated. This causes a secure token to be posted to the page which should be validated by your application. This allows the user to login with a single click and you to build simple apps that doesn't need a user/password and registration system. You can also integrate with [reflected login](#reflected-login) to allow users to authenticate from the app itself with a single click.
 
@@ -8,12 +8,12 @@ A portal can also be authenticated. This causes a secure token to be posted to t
 The portal object is defined like this:
 
     {
-        "label": string(1-64), 
-        "path": string(1-64), 
+        "label": string(1-64),
+        "path": string(1-64),
         "auth": bool
     }
-    
-Portals are defined in a file called `portals.json` which should be placed in `/app/code/` of your assembly. When snapshotting your assembly this file will be read and the portals can be used in the developer panel. The `portals.json` should contain a list of portal objects, e.g: 
+
+Portals are defined in a file called `portals.json` which should be placed in `/app/code/` of your assembly. When snapshotting your assembly this file will be read and the portals can be used in the developer panel. The `portals.json` should contain a list of portal objects, e.g:
 
 	[
 		{
@@ -24,20 +24,20 @@ Portals are defined in a file called `portals.json` which should be placed in `/
 		{
 			"label": "Admin",
 			"path": "/token-auth",
-			"auth": true	
+			"auth": true
 		}
-	]	 
+	]
 
 The above example defines two portals where the first points to the site root of the app and the second will use the portal auth mechanism to validate the user.
-    
+
 ### Portal Auth Mechanism
 When auth is not turned on the portal will simply make a GET-request to the path. When it is on it will be a form POST-request instead which contains the hexencoded authentication cookie in a field named `jumpstarter-auth-token`. The app must verify that the cookie is indeed from Jumpstarter by using the verification algorithm. A reference implementation can be found [here](https://github.com/jumpstarter-io/help/wiki/Testing-Portal-Auth-Implementations#reference-implementation-in-php).
 
 The algorithm is very simple and trustworthy. On the jumpstarter side we prepare the following values:
 
-* x* = randomly generated session id for instance 
-* y = randomly generated salt for cookie 
-* e = big endian encoded 64b unix epoch expire time in seconds 
+* x* = randomly generated session id for instance
+* y = randomly generated salt for cookie
+* e = big endian encoded 64b unix epoch expire time in seconds
 * z = hmac: sha256(e || y || x)
 
 _*The session id, x, is a shared secret that is readable in [/app/env.json](https://github.com/jumpstarter-io/help/wiki/env.json) at `ident.container.session_key`_
