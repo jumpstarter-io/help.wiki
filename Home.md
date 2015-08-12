@@ -1,11 +1,11 @@
 [[/images/logo-jumpstarter.jpg]]
 
-Welcome to the **Jumpstarter Wiki** for app developers. Feel free to contribute and add things you feel is missing.
+Welcome to the **Jumpstarter Wiki** for our users and authors. Feel free to contribute and add things you feel is missing.
 
-| Introduction | Getting Started Guides | Further Reading |
+| User | Author | Further Reading |
 |----------------------------|---------------------|---------------|
-| [[Introduction to Jumpstarter Apps]] | [Creating your first App](Creating your first App on Jumpstarter) | [Documentation](Documentation) |
-|  A must-read that you should start with. | Hands on guides. | Important information for you as a developer|
+| [[Getting Started]] | [Creating your first App](Creating your first App on Jumpstarter) | [[Jumpstarter Technology]]<br/>[Documentation](Documentation) |
+| Everything you need to know to get up and running | Sell your themes on Jumpstarter | Interesting reads |
 
 ##Help and support
 
