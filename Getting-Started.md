@@ -33,10 +33,9 @@ There are several ways to edit and upload files to your Site. We support the fol
 * WordPress Admin Dashboard ([Wordpress](http://wordpress.org) has a built in editor) - Supported in Trial
 * SFTP (e.g. [Filezilla](https://filezilla-project.org/))*
 * Direct connect your favorite editor (e.g. [Coda](https://panic.com/coda/), [TextWrangler](http://www.barebones.com/products/textwrangler/), [Sublime2](http://www.sublimetext.com/2))*
-* Git (via terminal or client)*
-* SVN (via terminal or a client like [TortoiseSVN](http://tortoisesvn.net/), [Versions for Mac](http://www.versionsapp.com/))*
+* SSH*
 
-\* SSH, SFTP, Git and SVN access is a paid feature and you need to subscribe your Site to a plan to activate it.
+\* SSH and SFTP access is a paid feature and you need to subscribe your Site to a plan to activate it.
 
 [Back to top](#top)
 
@@ -57,51 +56,6 @@ We recommend you to use a free sFTP client called [Filezilla](https://filezilla-
 6. FileZilla: Upload or download files
 
 You can connect using your Jumpstarter password, but we recommend you to add an SSH key to faster access your account. GitHub has a [guide for generating SSH keys](https://help.github.com/articles/generating-ssh-keys). 
-
-[Back to top](#top)
-
-<a name="git"></a>
-
-<a name="github"></a>
-###Clone a GitHub project
-
-####Public GitHub repository
-
-1. Copy the clone link from GitHub for the repository you want to clone.
-2. Connect via SSH to your Jumpstarter container and navigate to /app/src/code: `cd /app/src/code`
-2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE .`
-
-
-####Private GitHub repository
-
-**Step 1. Check if your container already has a SSH key**
-
-1. Connect to your Site via SSH.
-2. Type the following command `cd ~/.ssh && ls -la`
-3. Check the list for `id_rsa.pub` or `id_dsa.pub`
-
-If you can't find the files proceed to Step 2, otherwise skip to Step 3.
-
-**Step 2. Generating a new SSH key**
-
-1. Connect to your Site via SSH (skip if you already are connected)
-2. Type the following command, make sure you change the email address to your own `ssh-keygen -t rsa -C "your@email.com"`
-3. Press enter when prompted with _Enter file in which to save the key (/home/http/.ssh/id_rsa):_
-4. Type `ssh-add id_rsa`
-5. Enter a passphrase (the same password twice)
-
-**Step 3. Add your newly generated SSH key as deploy key to your GitHub project**
-
-1. While still connected via SSH to your Jumpstarter project type: `pbcopy < ~/.ssh/id_rsa.pub` (this will copy your key to your clipboard)
-2. **On GitHub:** Navigate to your project settings
-3. **On GitHub**: Click on `Deploy keys` -> `Add deploy key`
-4. **On GitHub**: Add a title and paste the key in the text area below and click `Add Key`
-
-**Step 4. Clone your private repository on your Jumpstarter project server**
-
-1. **On GitHub:** Copy the clone link from GitHub for your repository.
-2. Connect via SSH to your Jumpstarter project and navigate to /app/code/src: `cd /app/code/src`
-2. Clone the project with the following command: `git clone INSERT-CLONE-LINK-HERE`
 
 [Back to top](#top)
 
