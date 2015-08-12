@@ -12,10 +12,6 @@ During the time it takes for us to create the app, you should head over to the `
 
 ##Setup your Developer Profile
 
-<a href="https://github.com/jumpstarter-io/help/wiki/images/publicprofile.gif" target="blank">
-<img src="https://github.com/jumpstarter-io/help/wiki/images/play.jpg"
- alt="See it in action" title="See it in action" align="right" /></a>
-
 As a developer you have a public Developer Profile where users can see what apps you have published and basic information about you. For this profile you are able to choose your profile link, description of you, contact email and website url. The link you choose determines the url at which your profile is available. If you choose the link `i-am-developer` your profile will found at `https://jumpstarter.io/i-am-developer`.
 
 You can also set a logo for your company. Any png image is ok, but we recommend you to use one that's no more than 1070px wide.
