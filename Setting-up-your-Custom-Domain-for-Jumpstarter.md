@@ -11,13 +11,13 @@ Buy a domain  | Configuration/setup | Troubleshooting
 
 Word  | Meaning
 ------------- | -------------
-Custom Domain Name | All computers in the world have an IP-address (E.g: 192.168.0.1). A domain name is a human readable equivalent and is used to identify (one or more) IP addresses. You can buy your own domain from any registrar out there. Jumpstarter partners with [IWantMyName.com](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) 
+Custom Domain Name | All computers in the world have an IP-address (E.g: 192.168.0.1). A domain name is a human readable equivalent and is used to identify (one or more) IP addresses. You can buy your own domain from any registrar out there. Jumpstarter partners with [IWantMyName](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) 
 Top Level Domain (TLD) | Every domain has a suffix that indicates which top level domain it belongs to. (E.g: `.com` -  commercial business, `.gov` - Government agencies, `.se` - Sweden)
-Apex (also called naked, bare, or root domains) | Your plain domain name. E.g: `mydomain.com`
+Apex | Also called naked, bare, or root domain. This is your plain domain name. E.g: `mydomain.com`
 Subdomain | A subdivision of a domain. E.g: `www.mydomain.com`, `site.mydomain.com`
 DNS | The domain name system (DNS) is the way that Internet domain names are located, distributed and translated into IP-addresses.
-A record  | This is a DNS setting for a domain. The A stands for *Address*. An A record points directly to an IP-address. (E.g: `jumpstarter.io` -> `5.150.253.28`)
-CNAME record | This is a DNS setting for a domain. CNAME records can be used to alias one name to another, instead of pointing to a IP-address you point it to another domain name. CNAME stands for Canonical Name. (E.g: `jumpstarter.io`->`jump.st`)
+A record  | This is a DNS setting for a domain. The A stands for *Address*. An A record points directly to an IP-address. (E.g: `jumpstarter.io` → `5.150.253.28`)
+CNAME record | This is a DNS setting for a domain. CNAME records can be used to alias one name to another, instead of pointing to a IP-address you point it to another domain name. CNAME stands for Canonical Name. (E.g: `jumpstarter.io`→`jump.st`)
 MX record | MX Records tell email delivery applications where an email sent to your domain should be delivered. MX stands for Mail eXchange.
 Registrar | A domain name registrar is an organization or commercial entity that manages the reservation of Internet domain names. The place you buy your domain names from.
 
@@ -40,7 +40,7 @@ Pointing your existing domain name to your Jumpstarter Site requires you to make
 
 If you do not remember where the domain name is registered you can find it out by using a WHOIS lookup service like [WHOis.net](https://www.whois.net/). In the search result you will find a field named `registrar` that will tell your where the domain is registered.
 
-Login to your registrar and change the DNS settings for your domain. We do not offer A-records on Jumpstarter because of reliability and the limitations that comes with it, you can read more about that further down on this page: Why don't you offer A-pointers?
+Login to your registrar and change the DNS settings for your domain. We do not offer A-records on Jumpstarter because of reliability and the limitations that comes with it, you can read more about that further down on this page: [Why don't you offer A-pointers?](#why-dont-you-offer-a-pointersthe-limitations-of-a-records)
 
 ###Step 1. Preparations
 
@@ -58,7 +58,7 @@ empty, @ or * depending on your registrar  | 3600 (if required) | CNAME | jump.s
 
 This will tell browsers that visits your domain to send the traffic to Jumpstarter. If you run into trouble here, please refer to the documentation or support at your registrar.
 
-**NOTE:** Please note that your registrar might not allow CNAME on apex level (you can only apply CNAME records on subdomains). We have a section on this page that will help you with that: "My domain name provider doesn't allow CNAME on apex"
+**NOTE:** Please note that your registrar might not allow CNAME on apex level (you can only apply CNAME records on subdomains). We have a section on this page that will help you with that: [My domain name provider doesn't allow CNAME on apex](#my-domain-name-provider-doesnt-allow-cname-on-apex)
 
 ###Step 3. Setting up your Jumpstarter site to accept incoming traffic from your domain
 
@@ -80,28 +80,28 @@ Normally the result should be noticeable within 20 minutes but it can take up to
 
 Jumpstarter can automatically check if the DNS settings are correctly setup. To trigger the check you can click the dropdown menu for your domain under **Custom Domains**. If everything is configured correctly you will get a green check mark on your domain.
 
-If your domain doesn't work after 30 minutes you should read more in our Troubleshooting section where we explain tools and tips that will help you test further.
+If your domain doesn't work after 30 minutes you should read more in our [Troubleshooting section](#troubleshooting) where we explain tools and tips that will help you test further.
 
 ##My domain name provider doesn't allow CNAME on apex.
 
-It's common that your registrar only allows A-pointers on apex level (on your naked domain), in other words they do not allow you to set a CNAME for your domain as described above. Read more about the limitations of A-pointers and why Jumpstarter don't support it.
+It's common that your registrar only allows A-pointers on apex level (on your naked domain), in other words they do not allow you to set a CNAME for your domain as described above. Read more about the [limitations of A-pointers](#why-dont-you-offer-a-pointersthe-limitations-of-a-records) and why Jumpstarter don't support it.
 
 There are several ways to circumvent this limitation and still be able to use your domain with Jumpstarter.
 
-###Use Cloudflare and make your site faster at the same time
+####Option 1: Use Cloudflare and make your site faster at the same time
 
 Our recommended solution is to start using Cloudflare. There are a lot of benefits, your page will load faster and availability of your web site will increase, better search results and page rank, better protection from SQL injections and DDOS attacks. The best part is that it's free! Cloudflare is a Content Distribution Network and you can read more about it in our blog: How to use a CDN to speed up your web site. It also allows you to use CNAME for your apex domain. The process is simple, you will still pay for the domain at your registrar as usual but DNS settings will be done in Cloudflare.
 
 1. Signup for a free account at https://www.cloudflare.com/
 2. Follow the instructions in the signup process on Cloudflare.
-3. Setup your DNS settings in cloudflare as described above "Configure a domain for your Jumpstarter Site".
+3. Setup your DNS settings in cloudflare as described above [Configure a domain for your Jumpstarter Site](#configure-a-domain-for-your-jumpstarter-site).
 
 
-###In case your domain name provider offers ANAME.
+####Option 2: In case your domain name provider offers ANAME.
 
 Some registrars offer ANAME which is similar to CNAME. Follow the instructions on "Configure a domain for your Jumpstarter Site" but instead of a CNAME add a ANAME
 
-###Use www instead of apex as primary domain.
+####Option3: Use www instead of apex as primary domain.
 
 Most registrar offers the possibility to redirect traffic from one subdomain to another, this is also possible for your root domain. So you can always redirect traffic from `example.com` to `www.example.com`. Then create the CNAME record for `www.example.com` instead. This is how you do it:
 
