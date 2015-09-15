@@ -102,45 +102,7 @@ All Sites include a SQLite database. Contact the Support for instructions if you
 <a name="domain"></a>
 ##Custom Domains
 
-<a name="newdomain"></a>
-### Add a new domain
-
-You can add external domains to your Site (in this example we will use the domain mydomain.com). Login to Jumpstarter and simply:
-
-1. Click the Site you want to add the domain to.
-3. Enter _mydomain.com_ in the `Custom Domain` form and click `Add domain`.
-4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
-5. If you already own the domain you have to change the DNS settings at your domain name provider according to the information in Jumpstarter.
-6. You can always buy the domain from Jumpstarter via our partner [IWantMyName.com](https://iwantmyname.com/services/developer/jumpstarter-custom-domain). By using the link the domain will be automatically configured when purchased.
-
-[Back to top](#top)
-
-<a name="olddomain"/>
-### Use an existing domain
-
-Follow these instructions to use your current domain with Jumpstarter:
-
-1. Click the Site you want to add the domain to.
-3. Enter _mydomain.com_ in the `Custom Domain` form and click `Add domain`.
-4. (Optional but recommended) Add the domain again but with www: _www.mydomain.com_ and click `Add domain`
-5. If you already own the domain you have to change the DNS settings at your domain name provider according to the information in Jumpstarter.
-
-You now have to change your domain's DNS records to point to Jumpstarter.
-
-1. Login to your account at your current domain name provider
-2. Find the page for updating your domain's DNS records. This page is commonly called DNS Management, Name Server Management, or Advanced Settings.
-3. Locate the CNAME records for your domain. You may already have one or more records resembling:
-
-| Name / Host / Alias | Time to Live (TTL) | Record Type  | Value / Answer / Destination |
-| :-------------: |:-------------:| :-----:| :-----:|
-| www |	86400 |	CNAME |	mydomain.com. or @ |
-| mail | 86400 | CNAME | mydomain.com. or @ |
-
-Modify an existing CNAME record if it already exists, or add a new one. Change the "Value / Answer / Destination" to `jump.st`
-
-Note: It can take hours for your DNS changes to take affect.
-
-* [Guides for the most common domain hosts](https://support.google.com/a/topic/1615038)
+You can add external domains to your Site. Read more about it here: [Setting up your Custom Domain for Jumpstarter](https://github.com/jumpstarter-io/help/wiki/Setting-up-your-Custom-Domain-for-Jumpstarter)
 
 [Back to top](#top)
 
