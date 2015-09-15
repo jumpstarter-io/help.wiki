@@ -72,6 +72,10 @@ If you want to use `www` or any other subdomain your should add this too (add th
 
 ###Step 4. Wait
 
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/check-domain.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 Normally the result should be noticeable within 20 minutes but it can take up to 48 hours until the changes has been fully propagated to the entire Internet. 
 
 Jumpstarter can automatically check if the DNS settings are correctly setup. To trigger the check you can click the dropdown menu for your domain under **Custom Domains**. If everything is configured correctly you will get a green check mark on your domain.
