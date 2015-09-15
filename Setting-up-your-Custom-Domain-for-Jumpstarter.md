@@ -11,7 +11,7 @@ Buy a domain  | Configuration/setup | Troubleshooting
 
 Word  | Meaning
 ------------- | -------------
-Custom Domain Name | All computers in the world have an IP-address (E.g: 192.168.0.1). A domain name is a human readable equivalent and is used to identify (one or more) IP addresses. You can buy your own domain through our partner: [IWantMyName.com](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) 
+Custom Domain Name | All computers in the world have an IP-address (E.g: 192.168.0.1). A domain name is a human readable equivalent and is used to identify (one or more) IP addresses. You can buy your own domain from any registrar out there. Jumpstarter partners with [IWantMyName.com](https://iwantmyname.com/services/developer/jumpstarter-custom-domain) 
 Top Level Domain (TLD) | Every domain has a suffix that indicates which top level domain it belongs to. (E.g: `.com` -  commercial business, `.gov` - Government agencies, `.se` - Sweden)
 Apex (also called naked, bare, or root domains) | Your plain domain name. E.g: `mydomain.com`
 Subdomain | A subdivision of a domain. E.g: `www.mydomain.com`, `site.mydomain.com`
