@@ -19,7 +19,7 @@ DNS | The domain name system (DNS) is the way that Internet domain names are loc
 A record  | This is a DNS setting for a domain. The A stands for *Address*. An A record points directly to an IP-address. (E.g: `jumpstarter.io` -> `5.150.253.28`)
 CNAME record | This is a DNS setting for a domain. CNAME records can be used to alias one name to another, instead of pointing to a IP-address you point it to another domain name. CNAME stands for Canonical Name. (E.g: `jumpstarter.io`->`jump.st`)
 MX record | MX Records tell email delivery applications where an email sent to your domain should be delivered. MX stands for Mail eXchange.
-Registrar | A domain name registrar is an organization or commercial entity that manages the reservation of Internet domain names. The place you buy your domain names.
+Registrar | A domain name registrar is an organization or commercial entity that manages the reservation of Internet domain names. The place you buy your domain names from.
 
 #Buy a domain
 
