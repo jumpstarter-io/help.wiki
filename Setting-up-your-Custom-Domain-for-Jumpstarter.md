@@ -36,9 +36,9 @@ Please note that it can take up to 48 hours until the domain name changes has be
 
 #Configure a domain for your Jumpstarter Site
 
-Pointing your existing domain name to your Jumpstarter Site requires you to make changes to the DNS settings of your domain name. That is done over at your registrar, the place where you bought your domain. 
+Pointing your existing domain name to your Jumpstarter Site requires you to make changes to the DNS settings of your domain name. This is done over at your registrar, the place where you bought your domain. 
 
-If you do not know where the domain name is registered your can find it out by using a WHOIS lookup service like [WHOis.net](https://www.whois.net/). In the search result you will find a field named `registrar` that will tell your where the domain is registered.
+If you do not remember where the domain name is registered you can find it out by using a WHOIS lookup service like [WHOis.net](https://www.whois.net/). In the search result you will find a field named `registrar` that will tell your where the domain is registered.
 
 Login to your registrar and change the DNS settings for your domain. We do not offer A-records on Jumpstarter because of reliability and the limitations that comes with it, you can read more about that further down on this page: Why don't you offer A-pointers?
 
