@@ -62,6 +62,10 @@ This will tell browsers that visits your domain to send the traffic to Jumpstart
 
 ###Step 3. Setting up your Jumpstarter site to accept incoming traffic from your domain
 
+<a href="https://raw.github.com/wiki/jumpstarter-io/help/images/addomain.gif" target="blank">
+<img src="https://raw.github.com/wiki/jumpstarter-io/help/images/play.jpg"
+ alt="See it in action" title="See it in action" align="right" /></a>
+
 Login to Jumpstarter and navigate to your Site. Enter your domain in the field **Custom Domains** and press the `Add domain`-button.
 
 ###Step 4. Wait
