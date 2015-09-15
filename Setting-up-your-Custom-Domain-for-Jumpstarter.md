@@ -4,7 +4,7 @@ What do you want to do?
 
 Buy a domain  | Configuration/setup | Troubleshooting
 ------------- | ------------- | -------------
-"I want to buy a domain for my Jumpstarter Site" | ["I want to configure an existing domain for Jumpstarter"](#configure-a-domain-for-your-jumpstarter-site) | "I need help, I've changed the settings for my domain but it doesn't work"
+["I want to buy a domain for my Jumpstarter Site"](#buy-a-domain) | ["I want to configure an existing domain for Jumpstarter"](#configure-a-domain-for-your-jumpstarter-site) | ["I need help, I've changed the settings for my domain but it doesn't work"](#troubleshooting)
 
 ##Terminology
 
