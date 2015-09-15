@@ -68,6 +68,8 @@ This will tell browsers that visits your domain to send the traffic to Jumpstart
 
 Login to Jumpstarter and navigate to your Site. Enter your domain in the field **Custom Domains** and press the `Add domain`-button.
 
+If you want to use `www` or any other subdomain your should add this too (add the full url like so: `www.example.com`). You can add as many domains and subdomains to your site as you like.
+
 ###Step 4. Wait
 
 Normally the result should be noticeable within 20 minutes but it can take up to 48 hours until the changes has been fully propagated to the entire Internet. 
