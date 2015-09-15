@@ -1,4 +1,4 @@
-Setting up a custom domain on Jumpstarter is not as hard as it sounds, but if you have never done it before there is quite a bit of new terminology to swallow. This guide will help you with both understand how domain works and how to set it up so it will work on your Site on Jumpstarter.
+Setting up a custom domain on Jumpstarter is not as hard as it sounds, but if you have never done it before there is quite a bit of new terminology to swallow. This guide will help you to both understand how a domain works and how to set it up in order to properly link it to your new Jumpstarter project.
 
 What do you want to do?
 
