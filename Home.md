@@ -4,7 +4,7 @@ Welcome to the **Jumpstarter Wiki** for our users and authors. Feel free to cont
 
 | User | Author | Further Reading |
 |----------------------------|---------------------|---------------|
-| [[Getting Started]] | [Creating your first App](Creating your first App on Jumpstarter) | [[Jumpstarter Technology]]<br/>[Documentation](Documentation) |
+| [[Getting Started]]<br/>[Custom Domains](Setting up your Custom Domain for Jumpstarter) | [Creating your first App](Creating your first App on Jumpstarter) | [[Jumpstarter Technology]]<br/>[Documentation](Documentation) |
 | Everything you need to know to get up and running | Sell your themes on Jumpstarter | Interesting reads |
 
 ##Help and support
