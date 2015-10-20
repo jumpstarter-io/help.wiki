@@ -41,7 +41,7 @@ We do not want any external traffic interacting with the site while we make the 
 
 ###Step 3. Edit your wp-config.php
 
-It's time to edit your wp-config.php file. We need to make sure that Jumpstarter doesn't generate a new salt, which it's normally told to do. We also need to specify where your new database will be located. Open the wp-config.php file you just downloaded in any text editor of your choice and add the following two lines:
+It's time to edit your wp-config.php file. We need to make sure that Jumpstarter doesn't generate a new salt, which it's normally told to do. Salts are used to encrypt passwords and sessions and to avoid trouble we should not change them. We also need to specify where your new database will be located. Open the wp-config.php file you just downloaded in any text editor of your choice and add the following two lines:
 
 	/* DO NOT REMOVE: js_config_salts_set: DO NOT REMOVE */
 	define("DB_DIR", "/app/code/wp-db");
