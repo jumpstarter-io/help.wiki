@@ -15,7 +15,7 @@ Our setup that might be different from what you are used to:
 
 ##Preparations
 
-Before you start migrating to Jumpstarter we recommend you to upgrade the WordPress core and all plugins on your current host. To do so, please follow the official guide lines: [Updating WordPress](https://codex.wordpress.org/Updating_WordPress).
+Before you start migrating to Jumpstarter we recommend you to upgrade the WordPress core and all plugins to the latest official version on your current host. To do so, please follow the official guide lines: [Updating WordPress](https://codex.wordpress.org/Updating_WordPress).
 
 Once you are running the latest version of WordPress it's time to gather the essential material from your site to be moved to Jumpstarter. Every Jumpstarter site comes with a customized version of WordPress, so we do not need to move every file on your site, just the theme, your plugins and potential uploads.
 
