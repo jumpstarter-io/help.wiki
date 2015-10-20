@@ -104,7 +104,7 @@ Use your favorite (S)FTP client and connect to your Jumpstarter site. Confused? 
 
 ###Step 6. Test
 
-Use any SSH client and connect to your Jumpstarter site. Once connected run the following command: `/app/code/init`. Jumpstarter will now run the init scripts for your container and print out each step. If everything is successful you should be able to visit your containers URL and the site should look as intended. This is because the init script is temporarily taking your site out of maintenance mode. If you are happy you shall turn of the init script by pressing `CTRL+C` on your keyboard and the init script will halt. Proceed to Step 7.
+Use any SSH client and connect to your Jumpstarter site. Once connected run the following command: `/app/code/init`. Jumpstarter will now run the init scripts for your container and print out each step. If everything is successful you should be able to visit your containers URL and the site should look as intended. This is because the init script is temporarily taking your site out of maintenance mode. If you are happy you shall turn of the init script by pressing `CTRL+C` on your keyboard and the init script will halt. [Proceed to Step 7](#step-7-take-your-site-out-of-maintenance-into-normal-mode).
 
 If something is wrong the init-script will be caught in an endless loop where Jumpstarter tries over and over to start all processes. If you can't figure out what to do I recommend you to contact the support at this point.
 
