@@ -108,7 +108,7 @@ Use any SSH client and connect to your Jumpstarter site. Once connected run the 
 
 If something is wrong the init-script will be caught in an endless loop where Jumpstarter tries over and over to start all processes. If you can't figure out what to do I recommend you to contact the support at this point.
 
-###Step 7. Take your site out of maintenance into normal mode.
+###Step 7. Take your site out of Maintenance Mode into Normal Mode.
 
 Go back to Jumpstarter, login and click your Site. On the bottom right corner click the "Maintenance Mode" switch to take it back to "Normal Mode".
 
