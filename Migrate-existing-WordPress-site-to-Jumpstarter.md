@@ -11,7 +11,7 @@ Not only do Jumpstarter offer a superior architecture. We also make sure to use 
 Our setup that might be different from what you are used to:
 
 * We are using **NginX** as web server because it has strong focus on high concurrency, performance and low memory usage.
-* As database we use **SQLite**. It's the most used database in the world, it has great performance due to resource efficiency, less startup time and is better suited for web sites compared to i.e. MySQL that is built for large systems and applications. An SQLite database is stored in a single file and have some interesting properties: it's self-contained, serverless, zero-configuration, transactional.
+* As database we use **SQLite**. It's the most used database in the world, it has great performance due to resource efficiency, less startup time and is better suited for web sites compared to i.e. MySQL that is built for large systems and applications. An SQLite database is stored in a single file and have some interesting properties: it's self-contained, serverless and zero-configuration.
 
 ##Preparations
 
