@@ -21,9 +21,9 @@ Once you are running the latest version of WordPress it's time to gather the ess
 
 Go a head and save these files to your local computer:
 
-* Export your WordPress database. Prefered export type is .sql. [Follow the official instructions](https://codex.wordpress.org/Backing_Up_Your_Database).
+* Export your WordPress database. Preferred export type is .sql. [Follow the official instructions](https://codex.wordpress.org/Backing_Up_Your_Database).
 * Download the folder containing **your theme** (located in /wp-content/themes).
-* Download all **plugins** that you are using, but can't find in the oficiall Plugin Directory (located in wp-content/plugins). The other more common plugins can be install later once your site is fully migrated.
+* Download all **plugins** that you are using, but can't find in the official Plugin Directory (located in wp-content/plugins). The other more common plugins can be installed later once your site is fully migrated.
 * Download your **uploads folder** (located in /wp-content)
 * Download your **wp-config.php** (located in /)
 
@@ -46,7 +46,7 @@ It's time to edit your wp-config.php file. We need to make sure that Jumpstarter
 	/* DO NOT REMOVE: js_config_salts_set: DO NOT REMOVE */
 	define("DB_DIR", "/app/code/wp-db");
 
-Add them above any standard WordPress defines, preferrably above `define('DB_NAME', 'database_name_here');` like so:
+Add them above any standard WordPress defines, preferably above `define('DB_NAME', 'database_name_here');` like so:
 
 	<?php
 	/**
