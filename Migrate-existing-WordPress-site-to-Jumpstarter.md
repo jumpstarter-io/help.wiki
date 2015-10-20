@@ -118,4 +118,4 @@ Add your domain name in the "Custom Domain" section inside Jumpstarter. Read mor
 
 ###Step 9. Finalize
 
-Login to your WordPress with your user name and password to install the plugins you want to use and activate your theme. Then subscribe to a paid plan.
+Login to your WordPress with your user name and password to install/activate your plugins and activate your theme. Then subscribe to a paid plan.
