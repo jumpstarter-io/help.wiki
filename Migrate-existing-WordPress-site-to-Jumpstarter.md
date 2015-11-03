@@ -88,7 +88,7 @@ Use your favorite (S)FTP client and connect to your Jumpstarter site. Confused? 
 
 Go back to your Terminal or SSH client.
 
-1. Navigate to /app/code/wordpress-migration with the command `/app/code/wordpress-migration`
+1. Navigate to /app/code/wordpress-migration with the command `cd /app/code/wordpress-migration`
 4. Use the command `ls -l` to get a list of files in the folder your in. You should see sconv.py, README and dump.sql.
 5. Now, convert your dump into a SQLite database with the following command: `cat dump.sql | ./sconv.py -p | ./sconv.py -m | sqlite3 db.sqlite`
 6. If everything is successful you will get no errors and the message "MEMORY" will appear and a new file called `db.sqlite` will be created. You can check for the filename by typing: `ls -l` and make sure the `db.sqlite` is in the list.
