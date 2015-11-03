@@ -73,20 +73,24 @@ Please note that this is the trickiest part of the migration. We've put a lot of
 
 **Turning your SQL dump into a SQLite database on Jumpstarter**
 
-Use your favorite (S)FTP client and connect to your Jumpstarter site. Confused? [Read about how to connect to Jumpstarter with FTP](https://github.com/jumpstarter-io/help/wiki/Getting-Started#sftp).
-
-1. Navigate to /app/code (usually the folder you are already in once you connect). 
-2. Create a new folder, let's call it `dbtemp`.
-3. Navigate to the newly created folder and upload your .sql file.
-4. Rename your .sql file to dump.sql
-
 Use any SSH client (i.e. PuTTy if you are on Windows, use the regular Terminal if you are on Mac OS X) to connect to your Jumpstarter site. Confused? [Read about how to connect to Jumpstarter with SSH](https://github.com/jumpstarter-io/help/wiki/Getting-Started#access-your-project-via-ssh).
 
 1. Connect to your site with SSH.
-2. Write the following command to navigate to your newly created folder: `cd /app/code/dbtemp`
+2. Navigate to /app/code by using the command `cd /app/code` (usually the folder you are already in once you connect). 
 3. Download the scripts we need by running the following command: `git clone https://github.com/jumpstarter-io/wordpress-migration.git .`
-4. Use the command `ls -l` to get a list of files in the folder your in. You should see mysql2sqlite.sh, phpmyadmin2mysqldump.py, README and dump.sql.
-5. Now, convert your dump into a SQLite database with the following command: `cat dump.sql | ./phpmyadmin2mysqldump.py | ./mysql2sqlite.sh | sqlite3 db.sqlite`
+4. Keep the connection and move on to upload your MySQL dump to the same folder.
+
+Use your favorite (S)FTP client and connect to your Jumpstarter site. Confused? [Read about how to connect to Jumpstarter with FTP](https://github.com/jumpstarter-io/help/wiki/Getting-Started#sftp).
+
+1. Navigate to /app/code/wordpress-migration (usually the folder you are already in once you connect). 
+3. Upload your .sql file.
+4. Rename your .sql file to dump.sql
+
+Go back to your Terminal or SSH client.
+
+1. Navigate to /app/code/wordpress-migration with the command `/app/code/wordpress-migration`
+4. Use the command `ls -l` to get a list of files in the folder your in. You should see sconv.py, README and dump.sql.
+5. Now, convert your dump into a SQLite database with the following command: `cat dump.sql | ./sconv.py -p | ./sconv.py -m | sqlite3 db.sqlite`
 6. If everything is successful you will get no errors and the message "MEMORY" will appear and a new file called `db.sqlite` will be created. You can check for the filename by typing: `ls -l` and make sure the `db.sqlite` is in the list.
 7. Now move the database into the right location with the following command: `mv db.sqlite /app/code/wp-db/.ht.sqlite`
 
